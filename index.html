@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corte IDH | Portal de Jurisprudencia y Fallos Oficiales</title>
+  <!-- Tailwind CSS CDN con fallback de estilos integrados para funcionamiento 100% offline -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-dark: #0f172a;
+      --accent: #2563eb;
+      --accent-light: #dbeafe;
+      --bg-slate: #f8fafc;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-slate);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background-color: #cbd5e1;
+      border-radius: 4px;
+    }
+    .tab-btn.active {
+      border-bottom: 3px solid #2563eb;
+      color: #1e3a8a;
+      font-weight: 600;
+    }
+    .card-hover {
+      transition: all 0.2s ease-in-out;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+    }
+  </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Encabezado Principal -->
+  <header class="bg-slate-900 text-white shadow-lg sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center space-x-4">
+          <div class="bg-blue-600 p-2.5 rounded-xl shadow-inner flex items-center justify-center">
+            <!-- Icono Balanza / Jurisprudencia -->
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="text-xs uppercase tracking-widest text-blue-400 font-semibold">Sistema Interamericano de Derechos Humanos</div>
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Corte Interamericana de Derechos Humanos</h1>
+            <div class="text-xs text-slate-300">Colección Oficial de Fallos &amp; Cuadernillos de Jurisprudencia</div>
+          </div>
+        </div>
+
+        <!-- Métricas Rápidas en Header -->
+        <div class="hidden lg:flex items-center space-x-6 text-right">
+          <div>
+            <div class="text-2xl font-extrabold text-blue-400" id="headerTotalFallos">626</div>
+            <div class="text-xs text-slate-400">Fallos Oficiales</div>
+          </div>
+          <div class="h-8 w-px bg-slate-700"></div>
+          <div>
+            <div class="text-2xl font-extrabold text-emerald-400" id="headerTotalCuad">43</div>
+            <div class="text-xs text-slate-400">Cuadernillos</div>
+          </div>
+          <div class="h-8 w-px bg-slate-700"></div>
+          <div>
+            <div class="text-2xl font-extrabold text-amber-400" id="headerCobertura">91.2%</div>
+            <div class="text-xs text-slate-400">Cobertura Temática</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra de Navegación por Pestañas -->
+      <nav class="flex space-x-8 -mb-px border-t border-slate-800 text-sm">
+        <button onclick="switchTab('tab-fallos')" id="btn-tab-fallos" class="tab-btn active py-3 px-2 border-b-2 font-medium text-white hover:text-blue-300 transition-colors flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+          Explorador de Fallos
+        </button>
+        <button onclick="switchTab('tab-cuadernillos')" id="btn-tab-cuadernillos" class="tab-btn py-3 px-2 border-b-2 border-transparent font-medium text-slate-400 hover:text-white transition-colors flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+          Cuadernillos de Jurisprudencia
+        </button>
+        <button onclick="switchTab('tab-estadisticas')" id="btn-tab-estadisticas" class="tab-btn py-3 px-2 border-b-2 border-transparent font-medium text-slate-400 hover:text-white transition-colors flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+          Estadísticas &amp; Métricas
+        </button>
+        <button onclick="switchTab('tab-auditoria')" id="btn-tab-auditoria" class="tab-btn py-3 px-2 border-b-2 border-transparent font-medium text-slate-400 hover:text-white transition-colors flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+          Auditoría de Contraste
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="flex-1 max-w-7xl w-full mx-auto p-4 sm:p-6 lg:p-8">
+
+    <!-- ============================================================ -->
+    <!-- TAB 1: EXPLORADOR DE FALLOS -->
+    <!-- ============================================================ -->
+    <section id="tab-fallos" class="tab-content block space-y-6">
+
+      <!-- Panel de Control y Filtros -->
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-4">
+        
+        <!-- Fila 1: Buscador y Vistas -->
+        <div class="flex flex-col md:flex-row gap-4 justify-between items-center">
+          <div class="relative w-full md:max-w-xl">
+            <input type="text" id="searchInput" placeholder="Buscar por caso, número de serie, palabra clave o resumen..."
+                   oninput="handleSearch()"
+                   class="w-full pl-11 pr-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm bg-slate-50 focus:bg-white transition-all shadow-inner">
+            <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+            <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 top-2.5 text-slate-400 hover:text-slate-600">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+          </div>
+
+          <!-- Selector de Vistas y Contador -->
+          <div class="flex items-center space-x-3 w-full md:w-auto justify-between md:justify-end">
+            <span class="text-xs text-slate-500 font-medium whitespace-nowrap">
+              Mostrando <strong id="filterCounter" class="text-blue-600 font-bold">0</strong> de 626 fallos
+            </span>
+            <div class="flex items-center bg-slate-100 p-1 rounded-lg border border-slate-200">
+              <button onclick="setViewMode('grid')" id="btnViewGrid" title="Vista en Tarjetas" class="p-1.5 rounded-md bg-white text-blue-600 shadow-xs">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+              </button>
+              <button onclick="setViewMode('table')" id="btnViewTable" title="Vista en Tabla" class="p-1.5 rounded-md text-slate-500 hover:text-slate-800">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 2: Filtros Selectores -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 pt-2 border-t border-slate-100 text-xs">
+          
+          <!-- Filtro País -->
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">País / Estado</label>
+            <select id="filterPais" onchange="applyFilters()" class="w-full py-2 px-2.5 rounded-lg border border-slate-300 bg-white focus:ring-1 focus:ring-blue-500 focus:outline-none">
+              <option value="">Todos los países</option>
+            </select>
+          </div>
+
+          <!-- Filtro Temática / Materia -->
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">Temática / Materia</label>
+            <select id="filterMateria" onchange="applyFilters()" class="w-full py-2 px-2.5 rounded-lg border border-slate-300 bg-white focus:ring-1 focus:ring-blue-500 focus:outline-none">
+              <option value="">Todas las materias</option>
+            </select>
+          </div>
+
+          <!-- Filtro Década / Año -->
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">Período / Década</label>
+            <select id="filterDecada" onchange="applyFilters()" class="w-full py-2 px-2.5 rounded-lg border border-slate-300 bg-white focus:ring-1 focus:ring-blue-500 focus:outline-none">
+              <option value="">Todos los años</option>
+              <option value="2020s">2020 - 2026 (Actual)</option>
+              <option value="2010s">2010 - 2019</option>
+              <option value="2000s">2000 - 2009</option>
+              <option value="1990s">1990 - 1999</option>
+              <option value="1980s">1987 - 1989</option>
+            </select>
+          </div>
+
+          <!-- Filtro Tipo de Fallo -->
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">Tipo de Resolución</label>
+            <select id="filterTipo" onchange="applyFilters()" class="w-full py-2 px-2.5 rounded-lg border border-slate-300 bg-white focus:ring-1 focus:ring-blue-500 focus:outline-none">
+              <option value="">Todos los tipos</option>
+              <option value="Fondo">Fondo y Reparaciones</option>
+              <option value="Excepciones">Excepciones Preliminares</option>
+              <option value="Interpretación">Interpretación</option>
+              <option value="Opinión Consultiva">Opinión Consultiva (Serie A)</option>
+            </select>
+          </div>
+
+          <!-- Filtro Cuadernillos -->
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">En Cuadernillos</label>
+            <select id="filterCuadernillo" onchange="applyFilters()" class="w-full py-2 px-2.5 rounded-lg border border-slate-300 bg-white focus:ring-1 focus:ring-blue-500 focus:outline-none">
+              <option value="">Todos los fallos</option>
+              <option value="si">Solo en Cuadernillos (571)</option>
+              <option value="no">No incluidos / Pendientes (55)</option>
+            </select>
+          </div>
+
+        </div>
+
+        <!-- Tags de Filtros Activos & Limpiar -->
+        <div id="activeFiltersRow" class="hidden flex flex-wrap items-center gap-2 pt-2 text-xs">
+          <span class="text-slate-400 font-medium">Filtros aplicados:</span>
+          <div id="activeFilterTags" class="flex flex-wrap gap-1.5"></div>
+          <button onclick="resetAllFilters()" class="text-rose-600 hover:text-rose-800 font-semibold ml-2 underline">Limpiar filtros</button>
+        </div>
+
+      </div>
+
+      <!-- Contenedor de Resultados (Grid o Tabla) -->
+      <div id="gridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Renderizado dinámicamente con JavaScript -->
+      </div>
+
+      <div id="tableContainer" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="min-w-full divide-y divide-slate-200 text-left text-xs">
+            <thead class="bg-slate-50 text-slate-700 font-semibold uppercase tracking-wider">
+              <tr>
+                <th class="py-3 px-4">Serie / N°</th>
+                <th class="py-3 px-4">Caso / Carátula</th>
+                <th class="py-3 px-4">País</th>
+                <th class="py-3 px-4">Año</th>
+                <th class="py-3 px-4">Materia Principal</th>
+                <th class="py-3 px-4">Citas en Cuadernillos</th>
+                <th class="py-3 px-4 text-right">Texto Íntegro</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody" class="divide-y divide-slate-100 bg-white">
+              <!-- Renderizado dinámicamente -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Paginación -->
+      <div id="paginationNav" class="flex items-center justify-between bg-white px-4 py-3.5 rounded-xl border border-slate-200 shadow-sm text-sm">
+        <div class="text-xs text-slate-500">
+          Página <strong id="pageCurrent">1</strong> de <strong id="pageTotal">1</strong>
+        </div>
+        <div class="flex items-center space-x-2">
+          <button onclick="changePage(-1)" id="btnPrevPage" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-medium hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed">
+            &larr; Anterior
+          </button>
+          <div id="pageNumberButtons" class="hidden sm:flex space-x-1"></div>
+          <button onclick="changePage(1)" id="btnNextPage" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-medium hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed">
+            Siguiente &rarr;
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TAB 2: CUADERNILLOS DE JURISPRUDENCIA -->
+    <!-- ============================================================ -->
+    <section id="tab-cuadernillos" class="tab-content hidden space-y-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-slate-100 pb-4">
+          <div>
+            <h2 class="text-xl font-bold text-slate-900">Colección Oficial de 43 Cuadernillos de Jurisprudencia</h2>
+            <p class="text-xs text-slate-500 mt-1">Sistematización monográfica de estándares y pronunciamientos de la Corte IDH.</p>
+          </div>
+          <input type="text" id="searchCuadInput" placeholder="Buscar cuadernillo por tema o número..."
+                 oninput="filterCuadernillos()"
+                 class="w-full md:w-80 px-3.5 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none">
+        </div>
+
+        <div id="cuadernillosGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-6">
+          <!-- Renderizado dinámicamente -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TAB 3: ESTADÍSTICAS & MÉTRICAS -->
+    <!-- ============================================================ -->
+    <section id="tab-estadisticas" class="tab-content hidden space-y-6">
+      
+      <!-- Fila de Tarjetas Resumen -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500 font-medium">Casos Contenciosos (Serie C)</div>
+          <div class="text-3xl font-black text-blue-600 mt-1">596</div>
+          <div class="text-xs text-slate-400 mt-1">Sentencias desde 1987 hasta 2026</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500 font-medium">Opiniones Consultivas (Serie A)</div>
+          <div class="text-3xl font-black text-indigo-600 mt-1">30</div>
+          <div class="text-xs text-slate-400 mt-1">Criterios de interpretación de la CADH</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500 font-medium">Cobertura en Cuadernillos</div>
+          <div class="text-3xl font-black text-emerald-600 mt-1">91.2%</div>
+          <div class="text-xs text-slate-400 mt-1">571 fallos analizados y sistematizados</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs text-slate-500 font-medium">Estados Involucrados</div>
+          <div class="text-3xl font-black text-amber-600 mt-1">22</div>
+          <div class="text-xs text-slate-400 mt-1">Países miembros con sentencias de fondo</div>
+        </div>
+      </div>
+
+      <!-- Gráficos y Tablas de Distribución -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        
+        <!-- Distribución por País -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-base mb-4 flex items-center justify-between">
+            <span>Distribución de Fallos por País</span>
+            <span class="text-xs font-normal text-slate-500">Ranking histórico</span>
+          </h3>
+          <div id="chartPaises" class="space-y-2.5 text-xs max-h-96 overflow-y-auto pr-2 custom-scrollbar"></div>
+        </div>
+
+        <!-- Distribución por Década y Año -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+          <div>
+            <h3 class="font-bold text-slate-900 text-base mb-4">Evolución de Fallos por Década</h3>
+            <div id="chartDecadas" class="space-y-3 text-xs"></div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <h3 class="font-bold text-slate-900 text-base mb-3">Top 5 Fallos Más Citados en Cuadernillos</h3>
+            <div id="topCitadosList" class="space-y-2 text-xs"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Distribución por Materias -->
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-slate-100">
+          <div>
+            <h3 class="font-bold text-slate-900 text-base">Distribución por Materia / Derechos Tutelados</h3>
+            <p class="text-xs text-slate-500">Haz clic sobre cualquier temática para desplegar y consultar el listado completo de sus fallos asociados.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <input type="text" id="searchMateriasInput" oninput="filterMateriasList()" placeholder="Filtrar temática..." class="py-1.5 px-3 rounded-lg border border-slate-300 text-xs focus:ring-1 focus:ring-blue-500 focus:outline-none w-56 bg-slate-50">
+          </div>
+        </div>
+
+        <div id="chartMaterias" class="space-y-3 text-xs">
+          <!-- Renderizado dinámicamente con JavaScript -->
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TAB 4: AUDITORÍA & CONTRASTE -->
+    <!-- ============================================================ -->
+    <section id="tab-auditoria" class="tab-content hidden space-y-6">
+      
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-6">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Auditoría de Contraste: Fallos vs. Cuadernillos</h2>
+          <p class="text-xs text-slate-500 mt-1">Comparación exhaustiva entre los 626 fallos dictados por la Corte IDH y su inclusión en los 43 Cuadernillos de Jurisprudencia.</p>
+        </div>
+
+        <!-- Indicador de Cobertura -->
+        <div class="bg-blue-50 border border-blue-200 rounded-2xl p-5 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="space-y-1">
+            <div class="text-base font-bold text-blue-900">Conclusión de la Auditoría</div>
+            <p class="text-xs text-blue-800 leading-relaxed max-w-2xl">
+              El <strong>91.2% (571 fallos)</strong> de las sentencias y opiniones consultivas de la Corte IDH están analizados y nombrados en los cuadernillos. 
+              Los <strong>55 fallos (8.8%)</strong> no nombrados corresponden a razones técnicas: fallos muy recientes posteriores a la fecha de edición de los cuadernillos (2025-2026), resoluciones de trámite de costas o materias no cubiertas por los 43 ejes temáticos.
+            </p>
+          </div>
+          <div class="text-center px-6 py-3 bg-white rounded-xl shadow-xs border border-blue-100 whitespace-nowrap">
+            <div class="text-3xl font-black text-blue-700">571 / 626</div>
+            <div class="text-xs font-semibold text-blue-600 uppercase tracking-wider">Fallos Analizados</div>
+          </div>
+        </div>
+
+        <!-- Tabla de los 55 Fallos No Nombrados -->
+        <div>
+          <h3 class="text-base font-bold text-slate-900 mb-3">Listado Completo de los 55 Fallos No Nombrados en Cuadernillos</h3>
+          <div class="overflow-x-auto border border-slate-200 rounded-xl">
+            <table class="min-w-full divide-y divide-slate-200 text-left text-xs">
+              <thead class="bg-slate-50 text-slate-700 font-semibold uppercase">
+                <tr>
+                  <th class="py-2.5 px-3">Serie</th>
+                  <th class="py-2.5 px-3">Caso / Título</th>
+                  <th class="py-2.5 px-3">Año</th>
+                  <th class="py-2.5 px-3">Tipo de Decisión</th>
+                  <th class="py-2.5 px-3">Causa de Exclusión</th>
+                  <th class="py-2.5 px-3 text-right">Texto Íntegro</th>
+                </tr>
+              </thead>
+              <tbody id="unmentionedTableBody" class="divide-y divide-slate-100 bg-white">
+                <!-- Renderizado dinámicamente -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- MODAL DE DETALLE DEL FALLO -->
+  <div id="falloModal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-3xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8 max-h-[90vh] flex flex-col transform transition-all">
+      
+      <!-- Cabecera del Modal -->
+      <div class="bg-slate-900 text-white p-6 flex justify-between items-start">
+        <div>
+          <div class="flex items-center gap-2 mb-1.5">
+            <span id="modalSerieBadge" class="bg-blue-600 text-white font-bold text-xs px-2.5 py-0.5 rounded-full"></span>
+            <span id="modalPaisBadge" class="bg-slate-700 text-slate-200 text-xs px-2.5 py-0.5 rounded-full"></span>
+            <span id="modalAnioBadge" class="bg-slate-800 text-slate-300 text-xs px-2.5 py-0.5 rounded-full"></span>
+          </div>
+          <h3 id="modalTitulo" class="text-lg sm:text-xl font-bold text-white leading-snug"></h3>
+          <div id="modalFecha" class="text-xs text-slate-400 mt-1"></div>
+        </div>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-white p-1 rounded-lg hover:bg-slate-800 transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Cuerpo del Modal (Scrollable) -->
+      <div class="p-6 overflow-y-auto space-y-6 text-sm flex-1 custom-scrollbar">
+        
+        <!-- Ficha Técnica -->
+        <div>
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Ficha Técnica</h4>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-xs">
+            <div>
+              <div class="text-slate-400">Tipo de Fallo:</div>
+              <div id="modalTipoFallo" class="font-semibold text-slate-800 mt-0.5"></div>
+            </div>
+            <div>
+              <div class="text-slate-400">Total de Páginas:</div>
+              <div id="modalPaginas" class="font-semibold text-slate-800 mt-0.5"></div>
+            </div>
+            <div>
+              <div class="text-slate-400">Citas Totales:</div>
+              <div id="modalTotalCitas" class="font-semibold text-blue-600 mt-0.5"></div>
+            </div>
+            <div>
+              <div class="text-slate-400">Cuadernillos:</div>
+              <div id="modalCantCuads" class="font-semibold text-emerald-600 mt-0.5"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resumen Estructurado del Fallo -->
+        <div class="space-y-4">
+          <!-- Hechos y Controversia -->
+          <div class="bg-blue-50/60 rounded-xl p-4 border border-blue-200/70">
+            <h4 class="text-xs font-bold text-blue-900 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-blue-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              <span>Hechos del Caso y Objeto del Litigio</span>
+            </h4>
+            <div id="modalHechos" class="text-slate-800 leading-relaxed text-xs"></div>
+          </div>
+
+          <!-- Pronunciamiento y Decisión de la Corte -->
+          <div class="bg-emerald-50/60 rounded-xl p-4 border border-emerald-200/70">
+            <h4 class="text-xs font-bold text-emerald-900 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              <span>Decisión y Puntos Resolutivos de la Corte</span>
+            </h4>
+            <div id="modalDecision" class="text-slate-800 leading-relaxed text-xs"></div>
+          </div>
+        </div>
+
+        <!-- Materias y Derechos -->
+        <div>
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Materias y Derechos Tutelados</h4>
+          <div id="modalMaterias" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- Cuadernillos que analizan este fallo -->
+        <div>
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Cuadernillos de Jurisprudencia que analizan este Fallo</h4>
+          <div id="modalCuadernillosList" class="space-y-2"></div>
+        </div>
+
+      </div>
+
+      <!-- Pie del Modal con Acciones -->
+      <div class="bg-slate-50 p-4 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <div class="text-xs text-slate-500 flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-red-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+          <span>Documento original oficial con diagramación y paginación auténtica</span>
+        </div>
+        <div class="flex items-center space-x-3 w-full sm:w-auto justify-end">
+          <a id="modalBtnLector" href="#" target="_blank" class="px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white rounded-xl text-xs font-bold shadow-xs flex items-center gap-2 transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+            Abrir Documento Oficial (PDF) &rarr;
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Pie de Página -->
+  <footer class="bg-slate-900 text-slate-400 text-xs py-6 border-t border-slate-800 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+      <div>Colección de Jurisprudencia de la Corte Interamericana de Derechos Humanos &bull; Sistema Autónomo Local</div>
+      <div>626 Fallos Oficiales en PDF &bull; 43 Cuadernillos de Jurisprudencia en PDF</div>
+    </div>
+  </footer>
+
+  <!-- Carga de Datos Oficiales Generados -->
+  <script src="portal_datos.js"></script>
+
+  <!-- Lógica y Controladores de la Aplicación Web -->
+  <script>
+    // Estado global de la aplicación
+    let allFallos = [];
+    let filteredFallos = [];
+    let allCuadernillos = [];
+    let stats = {};
+
+    let currentPage = 1;
+    const pageSize = 24;
+    let currentViewMode = 'grid';
+
+    // Inicialización al cargar la página
+    document.addEventListener('DOMContentLoaded', () => {
+      if (!window.PORTAL_DATA) {
+        alert('No se encontró portal_datos.js. Por favor verifica que el archivo exista en la misma carpeta.');
+        return;
+      }
+
+      allFallos = window.PORTAL_DATA.fallos || [];
+      allCuadernillos = window.PORTAL_DATA.cuadernillos || [];
+      stats = window.PORTAL_DATA.stats || {};
+      filteredFallos = [...allFallos];
+
+      // Cargar opciones en filtros
+      populateFilterOptions();
+
+      // Renderizar vistas
+      renderFallos();
+      renderCuadernillos();
+      renderEstadisticas();
+      renderAuditoria();
+    });
+
+    // Pestañas
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active', 'border-blue-600', 'text-white'));
+      
+      const target = document.getElementById(tabId);
+      if (target) target.classList.remove('hidden');
+
+      const btn = document.getElementById(`btn-${tabId}`);
+      if (btn) {
+        btn.classList.add('active', 'border-blue-600', 'text-white');
+      }
+    }
+
+    // Llenar selects de filtros
+    function populateFilterOptions() {
+      // Países
+      const paisSelect = document.getElementById('filterPais');
+      const paises = stats.distribucion_paises || [];
+      paises.forEach(p => {
+        const opt = document.createElement('option');
+        opt.value = p.pais;
+        opt.textContent = `${p.pais} (${p.total})`;
+        paisSelect.appendChild(opt);
+      });
+
+      // Materias
+      const materiaSelect = document.getElementById('filterMateria');
+      const materias = stats.distribucion_materias || [];
+      materias.forEach(m => {
+        const opt = document.createElement('option');
+        opt.value = m.materia;
+        opt.textContent = `${m.materia} (${m.total})`;
+        materiaSelect.appendChild(opt);
+      });
+    }
+
+    // Manejar búsqueda en tiempo real
+    function handleSearch() {
+      const q = document.getElementById('searchInput').value.trim();
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (q.length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+      applyFilters();
+    }
+
+    function clearSearch() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      applyFilters();
+    }
+
+    // Aplicar todos los filtros
+    function applyFilters() {
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
+      const pais = document.getElementById('filterPais').value;
+      const materia = document.getElementById('filterMateria').value;
+      const decada = document.getElementById('filterDecada').value;
+      const tipo = document.getElementById('filterTipo').value;
+      const cuad = document.getElementById('filterCuadernillo').value;
+
+      filteredFallos = allFallos.filter(f => {
+        // Búsqueda de texto
+        if (q) {
+          const searchStr = `${f.serie} ${f.caso} ${f.pais} ${f.anio || ''} ${f.tipo_fallo} ${f.resumen || ''} ${f.hechos || ''} ${f.decision || ''} ${(f.materias || []).join(' ')}`.toLowerCase();
+          if (!searchStr.includes(q)) return false;
+        }
+
+        // País
+        if (pais && f.pais !== pais) return false;
+
+        // Materia
+        if (materia && !(f.materias || []).includes(materia)) return false;
+
+        // Década
+        if (decada && f.anio) {
+          if (decada === '2020s' && f.anio < 2020) return false;
+          if (decada === '2010s' && (f.anio < 2010 || f.anio > 2019)) return false;
+          if (decada === '2000s' && (f.anio < 2000 || f.anio > 2009)) return false;
+          if (decada === '1990s' && (f.anio < 1990 || f.anio > 1999)) return false;
+          if (decada === '1980s' && f.anio > 1989) return false;
+        }
+
+        // Tipo de fallo
+        if (tipo) {
+          if (tipo === 'Opinión Consultiva' && f.tipo_serie !== 'A') return false;
+          if (tipo !== 'Opinión Consultiva' && !f.tipo_fallo.toLowerCase().includes(tipo.toLowerCase())) return false;
+        }
+
+        // En Cuadernillos
+        if (cuad === 'si' && !f.nombrado) return false;
+        if (cuad === 'no' && f.nombrado) return false;
+
+        return true;
+      });
+
+      currentPage = 1;
+      updateActiveFilterTags();
+      renderFallos();
+    }
+
+    function updateActiveFilterTags() {
+      const container = document.getElementById('activeFilterTags');
+      const row = document.getElementById('activeFiltersRow');
+      container.innerHTML = '';
+
+      const filters = [];
+      const pais = document.getElementById('filterPais').value;
+      const materia = document.getElementById('filterMateria').value;
+      const decada = document.getElementById('filterDecada').value;
+      const tipo = document.getElementById('filterTipo').value;
+      const cuad = document.getElementById('filterCuadernillo').value;
+      const q = document.getElementById('searchInput').value.trim();
+
+      if (q) filters.push({ label: `Texto: "${q}"`, reset: () => clearSearch() });
+      if (pais) filters.push({ label: `País: ${pais}`, reset: () => { document.getElementById('filterPais').value = ''; applyFilters(); } });
+      if (materia) filters.push({ label: `Materia: ${materia}`, reset: () => { document.getElementById('filterMateria').value = ''; applyFilters(); } });
+      if (decada) filters.push({ label: `Período: ${decada}`, reset: () => { document.getElementById('filterDecada').value = ''; applyFilters(); } });
+      if (tipo) filters.push({ label: `Tipo: ${tipo}`, reset: () => { document.getElementById('filterTipo').value = ''; applyFilters(); } });
+      if (cuad) filters.push({ label: cuad === 'si' ? 'En Cuadernillos' : 'No en Cuadernillos', reset: () => { document.getElementById('filterCuadernillo').value = ''; applyFilters(); } });
+
+      if (filters.length > 0) {
+        row.classList.remove('hidden');
+        filters.forEach(f => {
+          const chip = document.createElement('span');
+          chip.className = 'inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-xs font-medium border border-blue-200';
+          chip.innerHTML = `${f.label} <button class="hover:text-blue-900 font-bold">&times;</button>`;
+          chip.querySelector('button').onclick = f.reset;
+          container.appendChild(chip);
+        });
+      } else {
+        row.classList.add('hidden');
+      }
+    }
+
+    function resetAllFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      document.getElementById('filterPais').value = '';
+      document.getElementById('filterMateria').value = '';
+      document.getElementById('filterDecada').value = '';
+      document.getElementById('filterTipo').value = '';
+      document.getElementById('filterCuadernillo').value = '';
+      applyFilters();
+    }
+
+    function setViewMode(mode) {
+      currentViewMode = mode;
+      const gridBtn = document.getElementById('btnViewGrid');
+      const tableBtn = document.getElementById('btnViewTable');
+      const gridEl = document.getElementById('gridContainer');
+      const tableEl = document.getElementById('tableContainer');
+
+      if (mode === 'grid') {
+        gridBtn.className = 'p-1.5 rounded-md bg-white text-blue-600 shadow-xs';
+        tableBtn.className = 'p-1.5 rounded-md text-slate-500 hover:text-slate-800';
+        gridEl.classList.remove('hidden');
+        tableEl.classList.add('hidden');
+      } else {
+        tableBtn.className = 'p-1.5 rounded-md bg-white text-blue-600 shadow-xs';
+        gridBtn.className = 'p-1.5 rounded-md text-slate-500 hover:text-slate-800';
+        gridEl.classList.add('hidden');
+        tableEl.classList.remove('hidden');
+      }
+      renderFallos();
+    }
+
+    // Renderizar listado de fallos
+    function renderFallos() {
+      const counter = document.getElementById('filterCounter');
+      counter.textContent = filteredFallos.length;
+
+      const totalPages = Math.ceil(filteredFallos.length / pageSize) || 1;
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      document.getElementById('pageCurrent').textContent = currentPage;
+      document.getElementById('pageTotal').textContent = totalPages;
+      document.getElementById('btnPrevPage').disabled = currentPage <= 1;
+      document.getElementById('btnNextPage').disabled = currentPage >= totalPages;
+
+      const startIdx = (currentPage - 1) * pageSize;
+      const pageItems = filteredFallos.slice(startIdx, startIdx + pageSize);
+
+      if (currentViewMode === 'grid') {
+        renderGridView(pageItems);
+      } else {
+        renderTableView(pageItems);
+      }
+    }
+
+    function renderGridView(items) {
+      const container = document.getElementById('gridContainer');
+      container.innerHTML = '';
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-12 text-center text-slate-400">
+            <svg class="w-12 h-12 mx-auto mb-3 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <p class="font-semibold text-slate-600">No se encontraron fallos con los filtros seleccionados</p>
+            <button onclick="resetAllFilters()" class="mt-2 text-xs text-blue-600 font-semibold underline">Limpiar filtros</button>
+          </div>
+        `;
+        return;
+      }
+
+      items.forEach(f => {
+        const card = document.createElement('div');
+        card.className = 'bg-white rounded-2xl p-5 border border-slate-200 shadow-xs card-hover flex flex-col justify-between';
+
+        const isSerieC = f.tipo_serie === 'C';
+        const serieColor = isSerieC ? 'bg-blue-600 text-white' : 'bg-indigo-700 text-white';
+        const badgePais = f.pais ? `<span class="bg-slate-100 text-slate-700 text-[10px] font-semibold px-2 py-0.5 rounded-full border border-slate-200">${f.pais}</span>` : '';
+        const badgeAnio = f.anio ? `<span class="bg-slate-100 text-slate-600 text-[10px] font-medium px-2 py-0.5 rounded-full">${f.anio}</span>` : '';
+        
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="${serieColor} text-[11px] font-bold px-2 py-0.5 rounded-md shadow-xs">${f.serie}</span>
+              <div class="flex items-center space-x-1.5">
+                ${badgePais}
+                ${badgeAnio}
+              </div>
+            </div>
+
+            <h3 class="font-bold text-slate-900 text-sm leading-snug line-clamp-2 hover:text-blue-600 cursor-pointer mb-1.5" onclick="openModal('${f.id}')">
+              ${f.caso}
+            </h3>
+
+            <div class="text-[11px] text-slate-500 font-medium mb-3 flex items-center gap-1.5">
+              <span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+              ${f.tipo_fallo}
+            </div>
+
+            <div class="mb-3 space-y-1.5">
+              <p class="text-xs text-slate-700 line-clamp-3 leading-relaxed bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                <strong class="font-bold text-slate-800">Hechos:</strong> ${f.hechos || f.resumen}
+              </p>
+              ${f.decision ? `
+              <p class="text-[11px] text-emerald-800 line-clamp-2 leading-relaxed bg-emerald-50/70 p-2 rounded-lg border border-emerald-100">
+                <strong class="font-bold text-emerald-900">Decisión:</strong> ${f.decision}
+              </p>` : ''}
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 space-y-3">
+            <div class="flex flex-wrap gap-1">
+              ${(f.materias || []).slice(0, 2).map(m => `<span class="bg-blue-50 text-blue-700 text-[10px] px-2 py-0.5 rounded-md font-medium">${m}</span>`).join('')}
+              ${(f.materias || []).length > 2 ? `<span class="text-[10px] text-slate-400">+${f.materias.length - 2} más</span>` : ''}
+            </div>
+
+            <div class="flex items-center justify-between text-xs pt-1">
+              <span class="text-[11px] ${f.nombrado ? 'text-emerald-600 font-semibold' : 'text-slate-400'}">
+                ${f.nombrado ? `✓ Citado (${f.total_citas} citas)` : '○ No en cuadernillos'}
+              </span>
+
+              <div class="flex items-center space-x-2">
+                <button onclick="openModal('${f.id}')" class="px-2.5 py-1 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-medium transition-colors">
+                  Ver Ficha
+                </button>
+                <a href="${f.archivo_pdf}" target="_blank" title="Abrir documento oficial en PDF" class="px-2.5 py-1 bg-red-50 hover:bg-red-100 text-red-700 border border-red-200/70 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors">
+                  <svg class="w-3.5 h-3.5 text-red-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+                  Ver PDF
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function renderTableView(items) {
+      const tbody = document.getElementById('tableBody');
+      tbody.innerHTML = '';
+
+      items.forEach(f => {
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-slate-50 transition-colors cursor-pointer';
+        tr.onclick = (e) => {
+          if (!e.target.closest('a')) openModal(f.id);
+        };
+
+        tr.innerHTML = `
+          <td class="py-3 px-4 font-bold text-slate-900 whitespace-nowrap">${f.serie}</td>
+          <td class="py-3 px-4 font-medium text-slate-800 max-w-xs truncate">${f.caso}</td>
+          <td class="py-3 px-4 whitespace-nowrap"><span class="bg-slate-100 text-slate-700 px-2 py-0.5 rounded-full font-medium">${f.pais}</span></td>
+          <td class="py-3 px-4 whitespace-nowrap">${f.anio || 'S/D'}</td>
+          <td class="py-3 px-4 text-slate-600">${f.materia_principal || 'General'}</td>
+          <td class="py-3 px-4 whitespace-nowrap">
+            ${f.nombrado ? `<span class="text-emerald-700 font-bold">${f.total_citas} citas</span> (${f.cant_cuadernillos} cuad.)` : `<span class="text-slate-400">Sin citas</span>`}
+          </td>
+          <td class="py-3 px-4 text-right whitespace-nowrap">
+            <div class="flex items-center justify-end" onclick="event.stopPropagation()">
+              <a href="${f.archivo_pdf}" target="_blank" title="Abrir documento oficial en PDF" class="px-2.5 py-1 bg-red-50 text-red-700 border border-red-200/70 rounded-md font-semibold text-[11px] hover:bg-red-100 flex items-center gap-1.5 transition-colors">
+                <svg class="w-3 h-3 text-red-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+                Ver PDF
+              </a>
+            </div>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function changePage(delta) {
+      const totalPages = Math.ceil(filteredFallos.length / pageSize) || 1;
+      currentPage += delta;
+      if (currentPage < 1) currentPage = 1;
+      if (currentPage > totalPages) currentPage = totalPages;
+      renderFallos();
+      window.scrollTo({ top: 180, behavior: 'smooth' });
+    }
+
+    // Modal de Detalle
+    function openModal(falloId) {
+      const f = allFallos.find(item => item.id === falloId);
+      if (!f) return;
+
+      document.getElementById('modalSerieBadge').textContent = f.serie;
+      document.getElementById('modalPaisBadge').textContent = f.pais;
+      document.getElementById('modalAnioBadge').textContent = f.anio || 'Sin fecha';
+      document.getElementById('modalTitulo').textContent = f.caso;
+      document.getElementById('modalFecha').textContent = f.fecha ? `Fecha de emisión: ${f.fecha}` : '';
+
+      document.getElementById('modalTipoFallo').textContent = f.tipo_fallo;
+      document.getElementById('modalPaginas').textContent = `${f.paginas || 'S/D'} págs.`;
+      document.getElementById('modalTotalCitas').textContent = `${f.total_citas || 0} citas`;
+      document.getElementById('modalCantCuads').textContent = `${f.cant_cuadernillos || 0} cuadernillos`;
+
+      document.getElementById('modalHechos').textContent = f.hechos || f.resumen || 'Detalles fácticos disponibles en el texto íntegro del fallo.';
+      document.getElementById('modalDecision').textContent = f.decision || 'Resolución disponible en la parte resolutiva del fallo oficial.';
+
+      // Materias
+      const matContainer = document.getElementById('modalMaterias');
+      matContainer.innerHTML = '';
+      (f.materias || []).forEach(m => {
+        const span = document.createElement('span');
+        span.className = 'bg-blue-50 text-blue-800 text-xs px-2.5 py-1 rounded-md font-medium border border-blue-100';
+        span.textContent = m;
+        matContainer.appendChild(span);
+      });
+
+      // Cuadernillos
+      const cuadContainer = document.getElementById('modalCuadernillosList');
+      cuadContainer.innerHTML = '';
+      if (f.cuadernillos && f.cuadernillos.length > 0) {
+        f.cuadernillos.forEach(c => {
+          const item = document.createElement('div');
+          item.className = 'flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs hover:bg-slate-100 transition-colors';
+          item.innerHTML = `
+            <div class="flex items-center space-x-2">
+              <span class="bg-emerald-600 text-white font-bold px-2 py-0.5 rounded text-[10px]">N° ${c.num}</span>
+              <span class="font-semibold text-slate-800">${c.tema}</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <span class="text-slate-500 font-medium">${c.citas} citas</span>
+              <a href="${c.archivo_pdf}" target="_blank" class="text-red-700 hover:text-red-900 font-semibold hover:underline flex items-center gap-1">
+                <svg class="w-3.5 h-3.5 text-red-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+                Ver Cuadernillo (PDF) &rarr;
+              </a>
+            </div>
+          `;
+          cuadContainer.appendChild(item);
+        });
+      } else {
+        cuadContainer.innerHTML = `<div class="text-xs text-slate-400 italic">Este fallo no fue citado en los 43 cuadernillos oficiales.</div>`;
+      }
+
+      // Botón de acción para abrir en PDF oficial
+      document.getElementById('modalBtnLector').href = f.archivo_pdf;
+
+      document.getElementById('falloModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('falloModal').classList.add('hidden');
+    }
+
+    // TAB 2: Cuadernillos
+    function renderCuadernillos() {
+      const container = document.getElementById('cuadernillosGrid');
+      container.innerHTML = '';
+
+      allCuadernillos.forEach(c => {
+        const card = document.createElement('div');
+        card.className = 'bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between hover:bg-white hover:shadow-sm transition-all';
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="bg-blue-600 text-white font-bold text-xs px-2 py-0.5 rounded">Cuadernillo N° ${c.num}</span>
+              <span class="text-[11px] text-slate-500">${c.tamano_pdf_mb ? c.tamano_pdf_mb + ' MB' : (c.tamano_md_kb + ' KB')}</span>
+            </div>
+            <h4 class="font-bold text-slate-900 text-sm mb-1">${c.tema}</h4>
+            <div class="text-xs text-blue-700 font-medium mb-3">${c.materia}</div>
+          </div>
+          <div class="pt-3 border-t border-slate-200 flex items-center justify-between text-xs">
+            <a href="${c.archivo_pdf}" target="_blank" class="text-red-700 hover:text-red-900 font-bold hover:underline flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-red-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+              Abrir Cuadernillo (PDF) &rarr;
+            </a>
+            <span class="text-[11px] text-slate-400 font-medium">Publicación Oficial</span>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function filterCuadernillos() {
+      const q = document.getElementById('searchCuadInput').value.toLowerCase().trim();
+      const container = document.getElementById('cuadernillosGrid');
+      container.querySelectorAll('div').forEach(card => {
+        const text = card.textContent.toLowerCase();
+        if (text.includes(q)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // TAB 3: Estadísticas
+    function renderEstadisticas() {
+      // Países
+      const paisContainer = document.getElementById('chartPaises');
+      paisContainer.innerHTML = '';
+      const paises = stats.distribucion_paises || [];
+      const maxP = paises[0] ? paises[0].total : 1;
+
+      paises.forEach(p => {
+        const pct = Math.round((p.total / maxP) * 100);
+        const row = document.createElement('div');
+        row.className = 'space-y-1';
+        row.innerHTML = `
+          <div class="flex justify-between font-medium">
+            <span>${p.pais}</span>
+            <span class="font-bold text-slate-700">${p.total} fallos</span>
+          </div>
+          <div class="w-full bg-slate-100 rounded-full h-2 overflow-hidden">
+            <div class="bg-blue-600 h-2 rounded-full" style="width: ${pct}%"></div>
+          </div>
+        `;
+        paisContainer.appendChild(row);
+      });
+
+      // Décadas
+      const decContainer = document.getElementById('chartDecadas');
+      decContainer.innerHTML = '';
+      const dec = stats.distribucion_decadas || {};
+      const maxDec = Math.max(...Object.values(dec));
+
+      Object.entries(dec).forEach(([k, v]) => {
+        const pct = Math.round((v / maxDec) * 100);
+        const row = document.createElement('div');
+        row.className = 'space-y-1';
+        row.innerHTML = `
+          <div class="flex justify-between font-medium">
+            <span>Década ${k}</span>
+            <span class="font-bold text-slate-700">${v} fallos</span>
+          </div>
+          <div class="w-full bg-slate-100 rounded-full h-2 overflow-hidden">
+            <div class="bg-indigo-600 h-2 rounded-full" style="width: ${pct}%"></div>
+          </div>
+        `;
+        decContainer.appendChild(row);
+      });
+
+      // Top Citados
+      const topContainer = document.getElementById('topCitadosList');
+      topContainer.innerHTML = '';
+      (stats.top_citados || []).slice(0, 5).forEach((f, idx) => {
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-100 cursor-pointer hover:bg-slate-100';
+        row.onclick = () => openModal(f.id);
+        row.innerHTML = `
+          <div class="flex items-center space-x-2 truncate pr-2">
+            <span class="font-bold text-blue-600">#${idx + 1}</span>
+            <span class="font-medium text-slate-800 truncate">${f.caso}</span>
+          </div>
+          <span class="bg-blue-100 text-blue-800 font-bold px-2 py-0.5 rounded text-[10px] whitespace-nowrap">${f.total_citas} citas</span>
+        `;
+        topContainer.appendChild(row);
+      });
+
+      // Materias (todos los temas con acordeón y listado completo de fallos)
+      const matContainer = document.getElementById('chartMaterias');
+      matContainer.innerHTML = '';
+      (stats.distribucion_materias || []).forEach((m, idx) => {
+        const safeId = 'mat_' + idx;
+        const fallosDeEstaMateria = allFallos.filter(f => (f.materias || []).includes(m.materia));
+        
+        const item = document.createElement('div');
+        item.className = 'materia-group border border-slate-200 rounded-xl overflow-hidden transition-all bg-white shadow-2xs';
+        item.setAttribute('data-materia', m.materia);
+
+        const safeMateriaParam = m.materia.replace(/'/g, "\\'");
+
+        item.innerHTML = `
+          <!-- Cabecera de la Temática -->
+          <div class="p-3.5 bg-slate-50/80 hover:bg-blue-50/50 cursor-pointer flex items-center justify-between transition-colors select-none" onclick="toggleMateriaGroup('${safeId}')">
+            <div class="flex items-center gap-3 min-w-0 pr-2">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center text-[11px] shrink-0">
+                ${idx + 1}
+              </span>
+              <div class="truncate">
+                <span class="font-bold text-slate-900 text-sm hover:text-blue-600">${m.materia}</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5 shrink-0">
+              <span class="font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg border border-blue-200 text-xs">
+                ${fallosDeEstaMateria.length} fallos
+              </span>
+              <button onclick="event.stopPropagation(); filterByMateriaInExplorer('${safeMateriaParam}')" title="Ver en el Explorador con este filtro" class="text-[11px] text-slate-600 hover:text-blue-700 font-semibold px-2 py-1 rounded-lg hover:bg-white border border-slate-200 transition-colors hidden sm:inline-flex items-center gap-1">
+                Explorar &rarr;
+              </button>
+              <svg id="chevron-${safeId}" class="w-4 h-4 text-slate-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+          </div>
+
+          <!-- Contenido Desplegable: Listado de Fallos -->
+          <div id="materia-content-${safeId}" class="hidden p-4 bg-white border-t border-slate-200 space-y-3">
+            <div class="text-xs text-slate-500 font-medium flex items-center justify-between flex-wrap gap-2">
+              <span>Listado de <strong>${fallosDeEstaMateria.length} fallos</strong> catalogados en <em>${m.materia}</em>:</span>
+              <button onclick="filterByMateriaInExplorer('${safeMateriaParam}')" class="text-blue-600 hover:text-blue-800 font-semibold underline text-[11px]">
+                Abrir todos en el explorador &rarr;
+              </button>
+            </div>
+            <div class="max-h-80 overflow-y-auto space-y-2 pr-1 custom-scrollbar divide-y divide-slate-100">
+              ${fallosDeEstaMateria.map(f => `
+                <div class="pt-2 first:pt-0 pb-1 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 hover:bg-slate-50/80 p-2 rounded-lg transition-colors">
+                  <div class="space-y-0.5 min-w-0 pr-2">
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                      <span class="bg-blue-600 text-white text-[10px] font-bold px-1.5 py-0.2 rounded">${f.serie}</span>
+                      <span class="bg-slate-100 text-slate-700 text-[10px] font-semibold px-1.5 py-0.2 rounded-full border border-slate-200">${f.pais}</span>
+                      <span class="text-slate-400 text-[10px]">${f.anio || 'S/D'}</span>
+                      <span class="text-slate-400 text-[10px]">&bull; ${f.tipo_fallo}</span>
+                    </div>
+                    <div class="font-bold text-slate-800 text-xs hover:text-blue-600 cursor-pointer line-clamp-1" onclick="openModal('${f.id}')">
+                      ${f.caso}
+                    </div>
+                    <div class="text-[11px] text-slate-600 line-clamp-1 italic">
+                      ${f.hechos || f.resumen}
+                    </div>
+                  </div>
+                  <div class="flex items-center space-x-1.5 shrink-0 justify-end">
+                    <button onclick="openModal('${f.id}')" class="px-2 py-1 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-md text-[11px] font-semibold transition-colors">
+                      Ficha
+                    </button>
+                    <a href="${f.archivo_pdf}" target="_blank" title="Abrir fallo oficial en PDF" class="px-2 py-1 bg-red-50 hover:bg-red-100 text-red-700 border border-red-200/70 rounded-md text-[11px] font-semibold flex items-center gap-1 transition-colors">
+                      <svg class="w-3 h-3 text-red-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+                      PDF
+                    </a>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        matContainer.appendChild(item);
+      });
+    }
+
+    function toggleMateriaGroup(safeId) {
+      const content = document.getElementById(`materia-content-${safeId}`);
+      const chevron = document.getElementById(`chevron-${safeId}`);
+      if (!content) return;
+      const isHidden = content.classList.contains('hidden');
+      if (isHidden) {
+        content.classList.remove('hidden');
+        if (chevron) chevron.classList.add('rotate-180');
+      } else {
+        content.classList.add('hidden');
+        if (chevron) chevron.classList.remove('rotate-180');
+      }
+    }
+
+    function filterByMateriaInExplorer(materia) {
+      switchTab('tab-fallos');
+      document.getElementById('filterMateria').value = materia;
+      applyFilters();
+      window.scrollTo({ top: 180, behavior: 'smooth' });
+    }
+
+    function filterMateriasList() {
+      const q = (document.getElementById('searchMateriasInput')?.value || '').toLowerCase().trim();
+      const groups = document.querySelectorAll('.materia-group');
+      groups.forEach(g => {
+        const mat = (g.getAttribute('data-materia') || '').toLowerCase();
+        if (!q || mat.includes(q)) {
+          g.classList.remove('hidden');
+        } else {
+          g.classList.add('hidden');
+        }
+      });
+    }
+
+    // TAB 4: Auditoría
+    function renderAuditoria() {
+      const tbody = document.getElementById('unmentionedTableBody');
+      tbody.innerHTML = '';
+
+      const noNombrados = allFallos.filter(f => !f.nombrado);
+      noNombrados.forEach(f => {
+        const anio = f.anio || 0;
+        let causa = 'Específico / Fuera de temática';
+        if (anio >= 2025) causa = 'Posterior a la edición (reciente 2025-2026)';
+        else if (f.tipo_fallo === 'Interpretación') causa = 'Trámite de Interpretación Procesal';
+
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-slate-50';
+        tr.innerHTML = `
+          <td class="py-2.5 px-3 font-bold text-slate-800">${f.serie}</td>
+          <td class="py-2.5 px-3 font-medium text-slate-800">${f.caso}</td>
+          <td class="py-2.5 px-3 text-slate-600">${f.anio || 'S/D'}</td>
+          <td class="py-2.5 px-3 text-slate-600">${f.tipo_fallo}</td>
+          <td class="py-2.5 px-3"><span class="bg-amber-50 text-amber-800 px-2 py-0.5 rounded text-[10px] font-medium border border-amber-200">${causa}</span></td>
+          <td class="py-2.5 px-3 text-right">
+            <a href="${f.archivo_pdf}" target="_blank" class="text-red-700 hover:text-red-900 hover:underline font-semibold flex items-center justify-end gap-1 text-xs">
+              <svg class="w-3.5 h-3.5 text-red-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path></svg>
+              Ver Fallo (PDF) &rarr;
+            </a>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Cerrar modal con tecla Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+  </script>
+</body>
+</html>

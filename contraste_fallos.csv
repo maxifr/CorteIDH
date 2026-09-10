@@ -1,0 +1,627 @@
+﻿serie,numero,tipo_serie,caso,anio,tipo_fallo,nombrado,total_citas,cant_cuadernillos,cuadernillos_list,archivo_pdf,archivo_md
+Serie C No. 1,1,C,Caso Velásquez Rodríguez Vs. Honduras,1987,Excepciones Preliminares,SI,42,15,"6, 12, 14, 15, 16, 18, 27, 29, 30, 32, 33, 34, 36, 37, 39",seriec_001.pdf,seriec_001.md
+Serie C No. 2,2,C,Caso Fairén Garbi y Solís Corrales Vs. Honduras,1987,Excepciones Preliminares,SI,8,4,"15, 27, 29, 33",seriec_002.pdf,seriec_002.md
+Serie C No. 3,3,C,Caso Godínez Cruz Vs. Honduras,1987,Excepciones Preliminares,SI,18,4,"6, 14, 27, 29",seriec_003.pdf,seriec_003.md
+Serie C No. 4,4,C,Caso Velásquez Rodríguez Vs. Honduras,1988,Fondo,SI,41,15,"6, 12, 14, 15, 16, 18, 27, 29, 30, 32, 33, 34, 36, 37, 39",seriec_004.pdf,seriec_004.md
+Serie C No. 5,5,C,Caso Godínez Cruz Vs. Honduras,1989,Fondo,SI,14,4,"6, 14, 27, 29",seriec_005.pdf,seriec_005.md
+Serie C No. 6,6,C,Caso Fairén Garbi y Solís Corrales Vs. Honduras,1989,Fondo,SI,9,4,"15, 27, 29, 33",seriec_006.pdf,seriec_006.md
+Serie C No. 7,7,C,Caso Velásquez Rodríguez Vs. Honduras,1989,Reparaciones y Costas,SI,24,15,"6, 12, 14, 15, 16, 18, 27, 29, 30, 32, 33, 34, 36, 37, 39",seriec_007.pdf,seriec_007.md
+Serie C No. 8,8,C,Caso Godínez Cruz Vs. Honduras,1989,Reparaciones y Costas,SI,7,4,"6, 14, 27, 29",seriec_008.pdf,seriec_008.md
+Serie C No. 9,9,C,Caso Velásquez Rodríguez Vs. Honduras,1990,Interpretación,SI,59,15,"6, 12, 14, 15, 16, 18, 27, 29, 30, 32, 33, 34, 36, 37, 39",seriec_009.pdf,seriec_009.md
+Serie C No. 10,10,C,Caso Godínez Cruz Vs. Honduras,1990,Interpretación,SI,18,4,"6, 14, 27, 29",seriec_010.pdf,seriec_010.md
+Serie C No. 11,11,C,Caso Aloeboetoe y otros Vs. Surinam,1991,Excepciones Preliminares,SI,3,3,"10, 16, 32",seriec_011.pdf,seriec_011.md
+Serie C No. 12,12,C,Caso Gangaram Panday Vs. Surinam,1991,Excepciones Preliminares,SI,2,2,"8, 27",seriec_012.pdf,seriec_012.md
+Serie C No. 13,13,C,Caso Neira Alegría y otros Vs. Perú,1991,Excepciones Preliminares,SI,8,4,"9, 26, 29, 33",seriec_013.pdf,seriec_013.md
+Serie C No. 14,14,C,Caso Cayara Vs. Perú,1993,Excepciones Preliminares,SI,3,2,"27, 33",seriec_014.pdf,seriec_014.md
+Serie C No. 15,15,C,Caso Aloeboetoe y otros Vs. Surinam,1993,Reparaciones y Costas,SI,2,2,"10, 32",seriec_015.pdf,seriec_015.md
+Serie C No. 16,16,C,Caso Gangaram Panday Vs. Surinam,1994,Fondo y Reparaciones,SI,2,2,"8, 27",seriec_016.pdf,seriec_016.md
+Serie C No. 17,17,C,Caso Caballero Delgado y Santana Vs. Colombia,1992,Excepciones Preliminares,SI,2,2,"27, 33",seriec_017.pdf,seriec_017.md
+Serie C No. 18,18,C,Caso Maqueda Vs. Argentina,1994,Excepciones Preliminares,NO,0,0,,seriec_018.pdf,seriec_018.md
+Serie C No. 19,19,C,Caso El Amparo Vs.  Venezuela,1995,Excepciones Preliminares,SI,32,14,"7, 8, 12, 13, 16, 18, 20, 21, 23, 24, 26, 33, 34, 38",seriec_019.pdf,seriec_019.md
+Serie C No. 20,20,C,Caso Neira Alegría y otros Vs.Perú,1995,Fondo,SI,10,3,"9, 26, 33",seriec_020.pdf,seriec_020.md
+Serie C No. 21,21,C,Caso Genie Lacayo Vs. Nicaragua,1995,Excepciones Preliminares,SI,24,5,"12, 33, 35, 38, 40",seriec_021.pdf,seriec_021.md
+Serie C No. 22,22,C,Caso Caballero Delgado y Santana Vs. Colombia,1995,Fondo,SI,2,2,"27, 33",seriec_022.pdf,seriec_022.md
+Serie C No. 23,23,C,Caso  de la “Panel Blanca” (Paniagua Morales y otros) Vs. Guatemala,1996,Excepciones Preliminares,SI,21,6,"7, 13, 15, 27, 33, 34",seriec_023.pdf,seriec_023.md
+Serie C No. 24,24,C,Caso Castillo Páez Vs.Perú,1996,Excepciones Preliminares,SI,1,1,33,seriec_024.pdf,seriec_024.md
+Serie C No. 25,25,C,Caso Loayza Tamayo Vs. Perú,1996,Excepciones Preliminares,SI,26,7,"6, 9, 10, 12, 13, 34, 36",seriec_025.pdf,seriec_025.md
+Serie C No. 26,26,C,Caso Garrido y Baigorria Vs. Argentina,1996,Fondo,SI,3,2,"32, 34",seriec_026.pdf,seriec_026.md
+Serie C No. 27,27,C,Caso Blake Vs. Guatemala,1996,Excepciones Preliminares,SI,61,5,"6, 12, 15, 29, 34",seriec_027.pdf,seriec_027.md
+Serie C No. 28,28,C,Caso El Amparo Vs. Venezuela,1996,Reparaciones y Costas,SI,32,14,"7, 8, 12, 13, 16, 18, 20, 21, 23, 24, 26, 33, 34, 38",seriec_028.pdf,seriec_028.md
+Serie C No. 29,29,C,Caso Neira Alegría y otros Vs.  Perú,1996,Reparaciones y Costas,SI,11,3,"9, 26, 33",seriec_029.pdf,seriec_029.md
+Serie C No. 30,30,C,Caso Genie Lacayo Vs. Nicaragua,1997,Excepciones Preliminares,SI,11,3,"12, 33, 35",seriec_030.pdf,seriec_030.md
+Serie C No. 31,31,C,Caso Caballero Delgado y Santana Vs. Colombia,1997,Reparaciones y Costas,SI,2,2,"27, 33",seriec_031.pdf,seriec_031.md
+Serie C No. 32,32,C,Caso  de los “ Niños de la Calle” (Villagrán Morales y otros) Vs. Guatemala,1997,Excepciones Preliminares,SI,1,1,33,seriec_032.pdf,seriec_032.md
+Serie C No. 33,33,C,Caso Loayza Tamayo Vs. Perú,1997,Fondo,SI,13,7,"6, 9, 10, 12, 13, 34, 36",seriec_033.pdf,seriec_033.md
+Serie C No. 34,34,C,Caso Castillo Páez Vs. Perú,1997,Fondo,SI,7,4,"10, 13, 33, 34",seriec_034.pdf,seriec_034.md
+Serie C No. 35,35,C,Caso Suárez Rosero Vs. Ecuador,1997,Fondo,SI,5,5,"8, 9, 10, 12, 34",seriec_035.pdf,seriec_035.md
+Serie C No. 36,36,C,Caso Blake Vs. Guatemala,1998,Excepciones Preliminares,SI,15,5,"6, 12, 15, 29, 34",seriec_036.pdf,seriec_036.md
+Serie C No. 37,37,C,Caso  de la “Panel Blanca” (Paniagua Morales y otros) Vs. Guatemala,1998,Fondo,SI,10,5,"7, 13, 15, 33, 34",seriec_037.pdf,seriec_037.md
+Serie C No. 38,38,C,Caso Benavides Cevallos Vs. Ecuador,1998,Fondo y Reparaciones,NO,0,0,,seriec_038.pdf,seriec_038.md
+Serie C No. 39,39,C,Caso Garrido y Baigorria  Vs. Argentina,1998,Reparaciones y Costas,SI,2,2,"32, 34",seriec_039.pdf,seriec_039.md
+Serie C No. 40,40,C,Caso Cantoral Benavides Vs. Perú,1998,Excepciones Preliminares,SI,28,6,"8, 9, 10, 12, 15, 32",seriec_040.pdf,seriec_040.md
+Serie C No. 41,41,C,Caso Castillo Petruzzi y otros Vs. Perú,1998,Excepciones Preliminares,SI,14,5,"8, 12, 15, 27, 33",seriec_041.pdf,seriec_041.md
+Serie C No. 42,42,C,Caso Loayza Tamayo Vs. Perú,1998,Reparaciones y Costas,SI,19,7,"6, 9, 10, 12, 13, 34, 36",seriec_042.pdf,seriec_042.md
+Serie C No. 43,43,C,Caso Castillo Páez Vs. Perú,1998,Reparaciones y Costas,SI,11,4,"10, 13, 33, 34",seriec_043.pdf,seriec_043.md
+Serie C No. 44,44,C,Caso Suárez Rosero Vs.  Ecuador,1999,Reparaciones y Costas,SI,11,5,"8, 9, 10, 12, 34",seriec_044.pdf,seriec_044.md
+Serie C No. 45,45,C,Caso Genie Lacayo Vs. Nicaragua,1997,Fondo y Reparaciones,SI,17,3,"12, 33, 35",seriec_045.pdf,seriec_045.md
+Serie C No. 46,46,C,Caso El Amparo Vs. Venezuela,1997,Interpretación,SI,32,14,"7, 8, 12, 13, 16, 18, 20, 21, 23, 24, 26, 33, 34, 38",seriec_046.pdf,seriec_046.md
+Serie C No. 47,47,C,Caso Loayza Tamayo Vs. Perú,1998,Interpretación,SI,26,7,"6, 9, 10, 12, 13, 34, 36",seriec_047.pdf,seriec_047.md
+Serie C No. 48,48,C,Caso Blake Vs. Guatemala,1999,Reparaciones y Costas,SI,30,5,"6, 12, 15, 29, 34",seriec_048.pdf,seriec_048.md
+Serie C No. 49,49,C,Caso Cesti Hurtado Vs. Perú,1999,Excepciones Preliminares,NO,0,0,,seriec_049.pdf,seriec_049.md
+Serie C No. 50,50,C,Caso Durand y Ugarte Vs. Perú,1999,Excepciones Preliminares,SI,9,6,"8, 12, 15, 26, 31, 33",seriec_050.pdf,seriec_050.md
+Serie C No. 51,51,C,Caso Suárez Rosero Vs. Ecuador,1999,Interpretación,SI,11,5,"8, 9, 10, 12, 34",seriec_051.pdf,seriec_051.md
+Serie C No. 52,52,C,Caso Castillo Petruzzi y otros Vs. Perú,1999,Fondo y Reparaciones,SI,11,5,"8, 12, 15, 27, 33",seriec_052.pdf,seriec_052.md
+Serie C No. 53,53,C,Caso Loayza Tamayo Vs. Perú,1999,Interpretación,SI,26,7,"6, 9, 10, 12, 13, 34, 36",seriec_053.pdf,seriec_053.md
+Serie C No. 54,54,C,Caso Ivcher Bronstein Vs. Perú,1999,Sentencia Contenciosa,SI,16,4,"12, 16, 23, 33",seriec_054.pdf,seriec_054.md
+Serie C No. 55,55,C,Caso del Tribunal Constitucional Vs. Perú,1999,Interpretación,SI,60,12,"1, 7, 8, 12, 13, 20, 22, 32, 33, 34, 37, 39",seriec_055.pdf,seriec_055.md
+Serie C No. 56,56,C,Caso Cesti Hurtado Vs. Perú,1999,Fondo,SI,1,1,9,seriec_056.pdf,seriec_056.md
+Serie C No. 57,57,C,Caso Blake Vs. Guatemala,1999,Interpretación,SI,23,5,"6, 12, 15, 29, 34",seriec_057.pdf,seriec_057.md
+Serie C No. 58,58,C,Caso del Caracazo Vs. Venezuela,1999,Fondo,NO,0,0,,seriec_058.pdf,seriec_058.md
+Serie C No. 59,59,C,Caso Castillo Petruzzi y otros Vs. Perú,1999,Fondo,SI,14,5,"8, 12, 15, 27, 33",seriec_059.pdf,seriec_059.md
+Serie C No. 60,60,C,Caso Loayza Tamayo Vs. Perú,1999,Excepciones Preliminares,SI,26,7,"6, 9, 10, 12, 13, 34, 36",seriec_060.pdf,seriec_060.md
+Serie C No. 61,61,C,Caso Baena Ricardo y otros Vs. Panamá,1999,Excepciones Preliminares,SI,26,7,"12, 22, 26, 27, 30, 32, 33",seriec_061.pdf,seriec_061.md
+Serie C No. 62,62,C,Caso Cesti Hurtado Vs. Perú,1999,Interpretación,NO,0,0,,seriec_062.pdf,seriec_062.md
+Serie C No. 63,63,C,Caso de los “Niños de la Calle” (Villagrán Morales y otros) Vs.,1997,Fondo,SI,32,11,"5, 7, 10, 12, 15, 21, 29, 30, 33, 34, 38",seriec_063.pdf,seriec_063.md
+Serie C No. 64,64,C,Caso Trujillo Oroza Vs. Bolivia,2000,Fondo,SI,4,2,"15, 39",seriec_064.pdf,seriec_064.md
+Serie C No. 65,65,C,Caso Cesti Hurtado Vs. Perú,2000,Interpretación,NO,0,0,,seriec_065.pdf,seriec_065.md
+Serie C No. 66,66,C,Caso de la Comunidad Mayagna (Sumo) Awas Tingni Vs. Nicaragua,2000,Excepciones Preliminares,SI,12,4,"11, 30, 35, 40",seriec_066.pdf,seriec_066.md
+Serie C No. 67,67,C,Caso Las Palmeras Vs. Colombia,2000,Excepciones Preliminares,SI,2,2,"13, 33",seriec_067.pdf,seriec_067.md
+Serie C No. 68,68,C,Caso Durand y Ugarte Vs. Perú,2000,Fondo,SI,10,6,"8, 12, 15, 26, 31, 33",seriec_068.pdf,seriec_068.md
+Serie C No. 69,69,C,Caso Cantoral Benavides Vs. Perú,2000,Fondo,SI,19,6,"8, 9, 10, 12, 15, 32",seriec_069.pdf,seriec_069.md
+Serie C No. 70,70,C,Caso Bámaca Velásquez Vs. Guatemala,2000,Fondo,SI,29,9,"6, 7, 10, 11, 13, 15, 31, 34, 38",seriec_070.pdf,seriec_070.md
+Serie C No. 71,71,C,Caso del Tribunal Constitucional Vs. Perú,2001,Fondo y Reparaciones,SI,27,12,"1, 7, 8, 12, 13, 20, 22, 32, 33, 34, 37, 39",seriec_071.pdf,seriec_071.md
+Serie C No. 72,72,C,Caso Baena Ricardo y otros Vs. Panamá,2001,Fondo y Reparaciones,SI,25,7,"12, 22, 26, 27, 30, 32, 33",seriec_072.pdf,seriec_072.md
+Serie C No. 73,73,C,Caso “La Última Tentación de Cristo” (Olmedo Bustos y otros) Vs.,2001,Fondo y Reparaciones,SI,6,2,"16, 32",seriec_073.pdf,seriec_073.md
+Serie C No. 74,74,C,Caso Ivcher Bronstein Vs. Perú,2001,Reparaciones y Costas,SI,13,4,"12, 16, 23, 33",seriec_074.pdf,seriec_074.md
+Serie C No. 75,75,C,Caso Barrios Altos Vs. Perú,2001,Interpretación,SI,9,6,"7, 12, 13, 15, 31, 36",seriec_075.pdf,seriec_075.md
+Serie C No. 76,76,C,Caso de la “Panel Blanca” (Paniagua Morales y otros) Vs. Guatemala,2001,Reparaciones y Costas,SI,17,6,"7, 13, 15, 32, 33, 34",seriec_076.pdf,seriec_076.md
+Serie C No. 77,77,C,Caso de los “Niños de la Calle” (Villagrán Morales y otros) Vs.,2001,Reparaciones y Costas,SI,27,11,"5, 7, 10, 12, 15, 21, 29, 30, 33, 34, 38",seriec_077.pdf,seriec_077.md
+Serie C No. 78,78,C,Caso Cesti Hurtado Vs. Perú,2001,Reparaciones y Costas,NO,0,0,,seriec_078.pdf,seriec_078.md
+Serie C No. 79,79,C,Caso de la Comunidad Mayagna (Sumo) Awas Tingni,2001,Fondo y Reparaciones,SI,15,4,"11, 30, 35, 40",seriec_079.pdf,seriec_079.md
+Serie C No. 80,80,C,Caso Hilaire Vs. Trinidad y Tobago,2001,Excepciones Preliminares,SI,27,7,"1, 8, 9, 13, 32, 33, 34",seriec_080.pdf,seriec_080.md
+Serie C No. 81,81,C,Caso Benjamin y otros Vs. Trinidad y Tobago,2001,Excepciones Preliminares,SI,29,8,"1, 7, 8, 9, 13, 32, 33, 34",seriec_081.pdf,seriec_081.md
+Serie C No. 82,82,C,Caso Constantine y otros Vs. Trinidad y Tobago,2001,Excepciones Preliminares,SI,29,7,"1, 8, 9, 13, 32, 33, 34",seriec_082.pdf,seriec_082.md
+Serie C No. 83,83,C,Caso Barrios Altos Vs.Perú,2001,Excepciones Preliminares,NO,0,0,,seriec_083.pdf,seriec_083.md
+Serie C No. 84,84,C,Caso Ivcher Bronstein Vs. Perú,2001,Interpretación,SI,17,4,"12, 16, 23, 33",seriec_084.pdf,seriec_084.md
+Serie C No. 85,85,C,Caso Cantos Vs. Argentina,2001,Excepciones Preliminares,SI,8,5,"4, 8, 12, 33, 39",seriec_085.pdf,seriec_085.md
+Serie C No. 86,86,C,Caso Cesti Hurtado Vs. Perú,2001,Excepciones Preliminares,NO,0,0,,seriec_086.pdf,seriec_086.md
+Serie C No. 87,87,C,Caso Barrios Altos Vs. Perú,2001,Reparaciones y Costas,SI,11,6,"7, 12, 13, 15, 31, 36",seriec_087.pdf,seriec_087.md
+Serie C No. 88,88,C,Caso Cantoral Benavides Vs. Perú,2001,Excepciones Preliminares,SI,17,6,"8, 9, 10, 12, 15, 32",seriec_088.pdf,seriec_088.md
+Serie C No. 89,89,C,Caso Durand y Ugarte Vs. Perú,2001,Excepciones Preliminares,SI,10,6,"8, 12, 15, 26, 31, 33",seriec_089.pdf,seriec_089.md
+Serie C No. 90,90,C,Caso Las Palmeras Vs. Colombia,2001,Fondo,SI,2,2,"13, 33",seriec_090.pdf,seriec_090.md
+Serie C No. 91,91,C,Caso Bámaca Velásquez Vs. Guatemala,2002,Reparaciones y Costas,SI,31,10,"6, 7, 10, 11, 13, 15, 17, 31, 34, 38",seriec_091.pdf,seriec_091.md
+Serie C No. 92,92,C,Caso Trujillo Oroza Vs. Bolivia,2002,Excepciones Preliminares,SI,12,2,"15, 39",seriec_092.pdf,seriec_092.md
+Serie C No. 93,93,C,Caso de los 19 Comerciantes Vs. Colombia,2002,Sentencia Contenciosa,SI,12,6,"6, 10, 12, 13, 15, 32",seriec_093.pdf,seriec_093.md
+Serie C No. 94,94,C,"Caso Hilaire, Constantine y Benjamin y otros Vs. Trinidad y Tobago",2002,Fondo y Reparaciones,SI,17,6,"1, 8, 9, 13, 33, 34",seriec_094.pdf,seriec_094.md
+Serie C No. 95,95,C,Caso del Caracazo Vs. Venezuela,2002,Reparaciones y Costas,NO,0,0,,seriec_095.pdf,seriec_095.md
+Serie C No. 96,96,C,Caso Las Palmeras Vs. Colombia,2001,Excepciones Preliminares,SI,2,2,"13, 33",seriec_096.pdf,seriec_096.md
+Serie C No. 97,97,C,Caso Cantos Vs. Argentina,2002,Fondo y Reparaciones,SI,7,5,"4, 8, 12, 33, 39",seriec_097.pdf,seriec_097.md
+Serie C No. 98,98,C,Caso “Cinco Pensionistas” Vs. Perú,2003,Fondo y Reparaciones,SI,2,2,"22, 26",seriec_098.pdf,seriec_098.md
+Serie C No. 99,99,C,Caso Juan Humberto Sánchez Vs. Honduras,2003,Fondo y Reparaciones,SI,29,6,"8, 9, 12, 13, 15, 29",seriec_099.pdf,seriec_099.md
+Serie C No. 100,100,C,Caso Bulacio Vs. Argentina,2003,Fondo y Reparaciones,SI,10,6,"5, 8, 13, 25, 29, 32",seriec_100.pdf,seriec_100.md
+Serie C No. 101,101,C,Caso Myrna Mack Chang Vs. Guatemala,2003,Fondo y Reparaciones,SI,27,6,"12, 13, 15, 30, 31, 34",seriec_101.pdf,seriec_101.md
+Serie C No. 102,102,C,Caso Juan Humberto Sánchez Vs. Honduras,2003,"Excepciones Preliminares, Fondo y Reparaciones",SI,22,6,"8, 9, 12, 13, 15, 29",seriec_102.pdf,seriec_102.md
+Serie C No. 103,103,C,Caso Maritza Urrutia Vs. Guatemala,2003,Fondo y Reparaciones,SI,19,6,"10, 12, 13, 15, 31, 34",seriec_103.pdf,seriec_103.md
+Serie C No. 104,104,C,Caso Baena Ricardo y otros Vs. Panamá,2003,Excepciones Preliminares,SI,26,7,"12, 22, 26, 27, 30, 32, 33",seriec_104.pdf,seriec_104.md
+Serie C No. 105,105,C,Caso Masacre Plan de Sánchez Vs. Guatemala,2004,Fondo,SI,19,7,"3, 4, 11, 15, 31, 32, 34",seriec_105.pdf,seriec_105.md
+Serie C No. 106,106,C,Caso Molina Theissen Vs. Guatemala,2004,Fondo,SI,10,4,"7, 31, 32, 34",seriec_106.pdf,seriec_106.md
+Serie C No. 107,107,C,Caso Herrera Ulloa Vs. Costa Rica,2004,"Excepciones Preliminares, Fondo y Reparaciones",SI,52,7,"12, 16, 23, 26, 31, 33, 41",seriec_107.pdf,seriec_107.md
+Serie C No. 108,108,C,Caso Molina Theissen Vs. Guatemala,2004,Reparaciones y Costas,SI,21,4,"7, 31, 32, 34",seriec_108.pdf,seriec_108.md
+Serie C No. 109,109,C,Caso 19 Comerciantes Vs. Colombia,2004,Reparaciones y Costas,SI,12,7,"6, 10, 12, 13, 15, 16, 32",seriec_109.pdf,seriec_109.md
+Serie C No. 110,110,C,Caso de los Hermanos Gómez Paquiyauri Vs. Perú,2004,Fondo y Reparaciones,SI,10,4,"5, 13, 15, 32",seriec_110.pdf,seriec_110.md
+Serie C No. 111,111,C,Caso Ricardo Canese Vs. Paraguay,2004,Fondo y Reparaciones,SI,31,4,"12, 16, 26, 40",seriec_111.pdf,seriec_111.md
+Serie C No. 112,112,C,Caso “Instituto de Reeducación del Menor” Vs. Paraguay,2004,"Excepciones Preliminares, Fondo y Reparaciones",SI,51,9,"5, 9, 10, 13, 22, 23, 30, 32, 40",seriec_112.pdf,seriec_112.md
+Serie C No. 113,113,C,Caso Alfonso Martín del Campo Dodd Vs.,2004,Excepciones Preliminares,SI,2,2,"24, 33",seriec_113.pdf,seriec_113.md
+Serie C No. 114,114,C,Caso Tibi Vs. Ecuador,2004,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,4,"9, 10, 12, 23",seriec_114.pdf,seriec_114.md
+Serie C No. 115,115,C,Caso De La Cruz Flores Vs. Perú,2004,Fondo y Reparaciones,SI,1,1,9,seriec_115.pdf,seriec_115.md
+Serie C No. 116,116,C,Caso Masacre Plan de Sánchez Vs. Guatemala,2004,Sentencia Contenciosa,SI,24,7,"3, 4, 11, 15, 31, 32, 34",seriec_116.pdf,seriec_116.md
+Serie C No. 117,117,C,Caso Carpio Nicolle y otros Vs. Guatemala,2004,Fondo y Reparaciones,SI,15,6,"7, 12, 15, 31, 34, 38",seriec_117.pdf,seriec_117.md
+Serie C No. 118,118,C,Caso de las Hermanas Serrano Cruz Vs. El Salvador,2004,Excepciones Preliminares,SI,14,7,"6, 12, 13, 15, 18, 32, 33",seriec_118.pdf,seriec_118.md
+Serie C No. 119,119,C,Caso Lori Berenson Mejía Vs. Perú,2004,Reparaciones y Costas,SI,4,1,12,seriec_119.pdf,seriec_119.md
+Serie C No. 120,120,C,Caso de las Hermanas Serrano Cruz Vs. El Salvador,2005,Fondo y Reparaciones,SI,24,7,"6, 12, 13, 15, 18, 32, 33",seriec_120.pdf,seriec_120.md
+Serie C No. 121,121,C,Caso Huilca Tecse Vs. Perú,2005,Fondo y Reparaciones,SI,8,5,"22, 26, 29, 30, 32",seriec_121.pdf,seriec_121.md
+Serie C No. 122,122,C,Caso de la “Masacre de Mapiripán”  Vs. Colombia,2005,Excepciones Preliminares,SI,5,5,"4, 5, 12, 32, 40",seriec_122.pdf,seriec_122.md
+Serie C No. 123,123,C,Caso Caesar Vs. Trinidad y Tobago,2005,Fondo y Reparaciones,SI,5,4,"9, 10, 32, 33",seriec_123.pdf,seriec_123.md
+Serie C No. 124,124,C,Caso de la Comunidad Moiwana Vs. Suriname,2005,"Excepciones Preliminares, Fondo y Reparaciones",SI,22,10,"3, 7, 10, 11, 13, 15, 27, 32, 33, 40",seriec_124.pdf,seriec_124.md
+Serie C No. 125,125,C,Caso Comunidad indígena Yakye Axa Vs. Paraguay,2005,Fondo y Reparaciones,SI,50,10,"5, 11, 13, 21, 22, 26, 28, 30, 32, 40",seriec_125.pdf,seriec_125.md
+Serie C No. 126,126,C,Caso Fermín Ramírez Vs. Guatemala,2005,Fondo y Reparaciones,SI,25,7,"1, 7, 12, 31, 32, 34, 38",seriec_126.pdf,seriec_126.md
+Serie C No. 127,127,C,Caso Yatama Vs. Nicaragua,2005,"Excepciones Preliminares, Fondo y Reparaciones",SI,33,8,"11, 12, 14, 20, 26, 32, 33, 35",seriec_127.pdf,seriec_127.md
+Serie C No. 128,128,C,Caso Lori Berenson Mejía Vs. Perú,2005,Fondo y Reparaciones,SI,4,1,12,seriec_128.pdf,seriec_128.md
+Serie C No. 129,129,C,CASO ACOSTA CALDERÓN VS. ECUADOR,2003,Fondo,SI,3,1,2,seriec_129.pdf,seriec_129.md
+Serie C No. 130,130,C,CASO DE LAS NIÑAS YEAN Y BOSICO,2003,Excepciones Preliminares,SI,9,6,"2, 5, 14, 22, 30, 33",seriec_130.pdf,seriec_130.md
+Serie C No. 131,131,C,Caso de las Hermanas Serrano Cruz Vs. El Salvador,2005,Fondo y Reparaciones,SI,38,7,"6, 12, 13, 15, 18, 32, 33",seriec_131.pdf,seriec_131.md
+Serie C No. 132,132,C,CASO GUTIÉRREZ SOLER VS. COLOMBIA,2004,Sentencia Contenciosa,SI,5,1,10,seriec_132.pdf,seriec_132.md
+Serie C No. 133,133,C,Caso Raxcacó Reyes Vs. Guatemala,2005,Fondo y Reparaciones,SI,29,6,"1, 9, 14, 28, 32, 34",seriec_133.pdf,seriec_133.md
+Serie C No. 134,134,C,CASO DE LA “MASACRE DE MAPIRIPÁN”,2003,Sentencia Contenciosa,SI,25,9,"3, 4, 5, 12, 15, 17, 30, 32, 40",seriec_134.pdf,seriec_134.md
+Serie C No. 135,135,C,Caso Palamara Iribarne  Vs. Chile,2005,Reparaciones y Costas,SI,16,5,"12, 13, 16, 32, 37",seriec_135.pdf,seriec_135.md
+Serie C No. 136,136,C,Caso Gómez Palomino Vs. Perú,2005,Fondo y Reparaciones,SI,6,3,"6, 13, 15",seriec_136.pdf,seriec_136.md
+Serie C No. 137,137,C,CASO GARCÍA ASTO Y RAMÍREZ ROJAS,2004,Sentencia Contenciosa,SI,2,1,12,seriec_137.pdf,seriec_137.md
+Serie C No. 138,138,C,CASO BLANCO ROMERO Y OTROS VS. VENEZUELA,2004,Interpretación,NO,0,0,,seriec_138.pdf,seriec_138.md
+Serie C No. 139,139,C,Caso Ximenes Lopes Vs. República Federativa del Brasil,2005,Sentencia Contenciosa,SI,107,12,"5, 10, 12, 13, 14, 21, 22, 28, 30, 32, 36, 42",seriec_139.pdf,seriec_139.md
+Serie C No. 140,140,C,CASO DE LA MASACRE DE PUEBLO BELLO,,Sentencia Contenciosa,SI,11,8,"3, 6, 10, 12, 13, 15, 16, 30",seriec_140.pdf,seriec_140.md
+Serie C No. 141,141,C,Caso López Álvarez Vs. Honduras,2006,Fondo y Reparaciones,SI,26,8,"8, 9, 11, 16, 22, 26, 29, 32",seriec_141.pdf,seriec_141.md
+Serie C No. 142,142,C,Caso Comunidad indígena Yakye Axa Vs. Paraguay,2006,Fondo y Reparaciones,SI,48,10,"5, 11, 13, 21, 22, 26, 28, 30, 32, 40",seriec_142.pdf,seriec_142.md
+Serie C No. 143,143,C,Caso Raxcacó Reyes Vs. Guatemala,2006,Fondo y Reparaciones,SI,70,4,"1, 9, 32, 34",seriec_143.pdf,seriec_143.md
+Serie C No. 144,144,C,Caso Acevedo Jaramillo y otros Vs. Perú,2006,"Excepciones Preliminares, Fondo y Reparaciones",SI,2,2,"13, 22",seriec_144.pdf,seriec_144.md
+Serie C No. 145,145,C,Caso de la Comunidad Moiwana vs. Surinam,2006,Excepciones Preliminares,SI,35,10,"3, 7, 10, 11, 13, 15, 27, 32, 33, 40",seriec_145.pdf,seriec_145.md
+Serie C No. 146,146,C,Caso Comunidad Indígena Sawhoyamaxa Vs. Paraguay,2006,Fondo y Reparaciones,SI,41,10,"4, 5, 11, 21, 22, 26, 28, 30, 32, 40",seriec_146.pdf,seriec_146.md
+Serie C No. 147,147,C,Caso Baldeón García Vs. Perú,2006,Fondo y Reparaciones,SI,5,3,"10, 30, 37",seriec_147.pdf,seriec_147.md
+Serie C No. 148,148,C,CASO DE LAS MASACRES DE ITUANGO VS. COLOMBIA,2004,Sentencia Contenciosa,SI,19,10,"3, 4, 5, 10, 13, 15, 17, 22, 30, 34",seriec_148.pdf,seriec_148.md
+Serie C No. 149,149,C,CASO XIMENES LOPES VS. BRASIL,,Sentencia Contenciosa,SI,88,12,"5, 10, 12, 13, 14, 21, 22, 28, 30, 32, 36, 42",seriec_149.pdf,seriec_149.md
+Serie C No. 150,150,C,Caso Montero Aranguren y otros (Retén de Catia) Vs. Venezuela,2006,Fondo y Reparaciones,SI,17,7,"9, 10, 21, 24, 25, 26, 32",seriec_150.pdf,seriec_150.md
+Serie C No. 151,151,C,Caso Claude Reyes y otros Vs. Chile,2006,Fondo y Reparaciones,SI,15,5,"12, 13, 16, 23, 26",seriec_151.pdf,seriec_151.md
+Serie C No. 152,152,C,CASO SERVELLÓN GARCÍA Y OTROS VS. HONDURAS,,Sentencia Contenciosa,SI,11,5,"5, 8, 25, 26, 29",seriec_152.pdf,seriec_152.md
+Serie C No. 153,153,C,Caso Goiburú y otros Vs. Paraguay,2006,Fondo y Reparaciones,SI,38,5,"6, 15, 34, 36, 40",seriec_153.pdf,seriec_153.md
+Serie C No. 154,154,C,Caso Almonacid Arellano y otros Vs. Chile,2006,"Excepciones Preliminares, Fondo y Reparaciones",SI,29,7,"7, 12, 13, 15, 32, 33, 36",seriec_154.pdf,seriec_154.md
+Serie C No. 155,155,C,CASO VARGAS ARECO VS. PARAGUAY,2005,Sentencia Contenciosa,SI,18,2,"5, 40",seriec_155.pdf,seriec_155.md
+Serie C No. 156,156,C,Caso de las Niñas Yean y Bosico Vs. República Dominicana,2006,"Excepciones Preliminares, Fondo y Reparaciones",SI,14,5,"2, 5, 14, 22, 33",seriec_156.pdf,seriec_156.md
+Serie C No. 157,157,C,Caso Acevedo Jaramillo y otros Vs. Perú,2006,"Excepciones Preliminares, Fondo y Reparaciones",SI,2,2,"13, 22",seriec_157.pdf,seriec_157.md
+Serie C No. 158,158,C,Caso Trabajadores Cesados del Congreso,2006,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"7, 13, 33",seriec_158.pdf,seriec_158.md
+Serie C No. 159,159,C,Caso de la Masacre de Pueblo Bello Vs. Colombia,2006,Fondo y Reparaciones,SI,15,8,"3, 6, 10, 12, 13, 15, 16, 30",seriec_159.pdf,seriec_159.md
+Serie C No. 160,160,C,Caso del Penal Miguel Castro Castro Vs. Perú,2006,Fondo y Reparaciones,SI,26,9,"4, 9, 10, 15, 25, 26, 28, 31, 32",seriec_160.pdf,seriec_160.md
+Serie C No. 161,161,C,Caso Nogueira de Carvalho y otro Vs. Brasil,2006,Excepciones Preliminares,SI,16,2,"30, 36",seriec_161.pdf,seriec_161.md
+Serie C No. 162,162,C,Caso La Cantuta Vs. Perú,2006,Fondo y Reparaciones,SI,9,6,"7, 12, 15, 31, 32, 36",seriec_162.pdf,seriec_162.md
+Serie C No. 163,163,C,Caso de la Masacre de La Rochela Vs. Colombia,2007,Fondo y Reparaciones,SI,14,6,"10, 12, 15, 25, 28, 31",seriec_163.pdf,seriec_163.md
+Serie C No. 164,164,C,Caso Bueno Alves Vs. Argentina,2007,Fondo y Reparaciones,SI,8,5,"4, 9, 10, 24, 32",seriec_164.pdf,seriec_164.md
+Serie C No. 165,165,C,Caso Escué Zapata Vs. Colombia,2007,Fondo y Reparaciones,SI,5,3,"5, 20, 21",seriec_165.pdf,seriec_165.md
+Serie C No. 167,167,C,CASO CANTORAL HUAMANÍ Y GARCÍA SANTA CRUZ VS. PERÚ,2006,Fondo y Reparaciones,SI,5,4,"12, 22, 29, 30",seriec_167.pdf,seriec_167.md
+Serie C No. 168,168,C,CASO GARCÍA PRIETO Y OTRO,2006,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,1,18,seriec_168.pdf,seriec_168.md
+Serie C No. 169,169,C,Caso Boyce y otros vs. Barbados,2007,Fondo y Reparaciones,SI,9,4,"1, 7, 9, 32",seriec_169.pdf,seriec_169.md
+Serie C No. 170,170,C,Caso Chaparro Álvarez y Lapo Íñiguez vs. Ecuador,2007,"Excepciones Preliminares, Fondo y Reparaciones",SI,7,5,"8, 9, 12, 26, 30",seriec_170.pdf,seriec_170.md
+Serie C No. 171,171,C,CASO Albán Cornejo y otros,,Fondo y Reparaciones,SI,8,4,"10, 12, 22, 28",seriec_171.pdf,seriec_171.md
+Serie C No. 172,172,C,Caso del Pueblo Saramaka vs. Surinam,2007,"Excepciones Preliminares, Fondo y Reparaciones",SI,23,6,"11, 22, 26, 30, 32, 33",seriec_172.pdf,seriec_172.md
+Serie C No. 173,173,C,CASO LA CANTUTA VS. PERÚ,2006,Fondo y Reparaciones,SI,13,7,"7, 12, 14, 15, 31, 32, 36",seriec_173.pdf,seriec_173.md
+Serie C No. 174,174,C,CASO TRABAJADORES CESADOS DEL CONGRESO,2006,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"7, 13, 33",seriec_174.pdf,seriec_174.md
+Serie C No. 175,175,C,Caso de la masacre de La Rochela vs. Colombia,2008,Fondo y Reparaciones,SI,14,6,"10, 12, 15, 25, 28, 31",seriec_175.pdf,seriec_175.md
+Serie C No. 176,176,C,Caso Cantoral Huamaní y García Santa Cruz vs. Perú,2008,Fondo y Reparaciones,SI,8,4,"12, 22, 29, 30",seriec_176.pdf,seriec_176.md
+Serie C No. 177,177,C,CASO KIMEL VS. ARGENTINA,2007,Fondo y Reparaciones,SI,18,2,"16, 26",seriec_177.pdf,seriec_177.md
+Serie C No. 178,178,C,CASO ESCUÉ ZAPATA VS. COLOMBIA,2007,Fondo y Reparaciones,SI,7,2,"20, 21",seriec_178.pdf,seriec_178.md
+Serie C No. 179,179,C,Caso Salvador Chiriboga,2008,Fondo,SI,14,5,"13, 22, 26, 32, 43",seriec_179.pdf,seriec_179.md
+Serie C No. 180,180,C,Caso Yvon Neptune vs. Haití,2006,Fondo y Reparaciones,SI,3,2,"8, 12",seriec_180.pdf,seriec_180.md
+Serie C No. 181,181,C,CASO DEL PENAL MIGUEL CASTRO CASTRO VS. PERÚ,2006,Fondo y Reparaciones,SI,15,8,"4, 9, 10, 15, 25, 28, 31, 32",seriec_181.pdf,seriec_181.md
+Serie C No. 182,182,C,Caso Apitz Barbera y otros (“Corte Primera de lo Contencioso,2008,Fondo y Reparaciones,SI,13,7,"12, 13, 14, 20, 29, 33, 37",seriec_182.pdf,seriec_182.md
+Serie C No. 183,183,C,CASO ALBÁN CORNEJO Y OTROS VS. ECUADOR,2007,Fondo y Reparaciones,SI,13,4,"10, 12, 22, 28",seriec_183.pdf,seriec_183.md
+Serie C No. 184,184,C,CASO CASTAÑEDA GUTMAN VS. ESTADOS UNIDOS MEXICANOS,2007,"Excepciones Preliminares, Fondo y Reparaciones",SI,21,5,"13, 20, 24, 26, 33",seriec_184.pdf,seriec_184.md
+Serie C No. 185,185,C,CASO DEL PUEBLO SARAMAKA  VS. SURINAM,2007,"Excepciones Preliminares, Fondo y Reparaciones",SI,71,6,"11, 22, 26, 30, 32, 33",seriec_185.pdf,seriec_185.md
+Serie C No. 186,186,C,Caso Heliodoro Portugal vs. Panamá,2008,"Excepciones Preliminares, Fondo y Reparaciones",SI,27,2,"6, 27",seriec_186.pdf,seriec_186.md
+Serie C No. 187,187,C,Caso Bayarri vs. Argentina,2008,Fondo y Reparaciones,SI,2,2,"9, 13",seriec_187.pdf,seriec_187.md
+Serie C No. 188,188,C,"En el caso García Prieto y Otro,",2008,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_188.pdf,seriec_188.md
+Serie C No. 189,189,C,Caso Chaparro Álvarez y Lapo Íñiguez vs. Ecuador,2008,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,5,"8, 9, 12, 26, 30",seriec_189.pdf,seriec_189.md
+Serie C No. 190,190,C,CASO TIU TOJÍN VS. GUATEMALA,2007,Fondo y Reparaciones,SI,14,4,"11, 12, 31, 34",seriec_190.pdf,seriec_190.md
+Serie C No. 191,191,C,"En el caso Ticona Estrada y otros,",2007,Fondo y Reparaciones,SI,30,3,"13, 34, 39",seriec_191.pdf,seriec_191.md
+Serie C No. 192,192,C,Caso Valle Jaramillo y otros Vs. Colombia,2008,Fondo y Reparaciones,SI,9,4,"12, 16, 29, 30",seriec_192.pdf,seriec_192.md
+Serie C No. 193,193,C,CASO TRISTÁN DONOSO VS. PANAMÁ,,Fondo y Reparaciones,SI,35,5,"7, 12, 16, 27, 38",seriec_193.pdf,seriec_193.md
+Serie C No. 194,194,C,Caso Ríos y otros vs. Venezuela,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,3,"4, 10, 16",seriec_194.pdf,seriec_194.md
+Serie C No. 195,195,C,CASO PEROZO Y OTROS VS. VENEZUELA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,3,"4, 10, 16",seriec_195.pdf,seriec_195.md
+Serie C No. 196,196,C,CASO KAWAS FERNÁNDEZ VS. HONDURAS,2008,Fondo y Reparaciones,SI,21,5,"10, 12, 29, 30, 32",seriec_196.pdf,seriec_196.md
+Serie C No. 197,197,C,CASO REVERÓN TRUJILLO VS. VENEZUELA,2008,Fondo y Reparaciones,SI,13,5,"13, 20, 28, 29, 37",seriec_197.pdf,seriec_197.md
+Serie C No. 198,198,C,CASO ACEVEDO BUENDÍA Y OTROS,2009,Fondo y Reparaciones,SI,6,4,"12, 13, 22, 33",seriec_198.pdf,seriec_198.md
+Serie C No. 199,199,C,Caso Ticona Estrada y otros Vs. Bolivia,2009,Fondo y Reparaciones,SI,58,3,"13, 34, 39",seriec_199.pdf,seriec_199.md
+Serie C No. 200,200,C,Caso Valle Jaramillo y otros Vs. Colombia,2009,Fondo y Reparaciones,SI,19,6,"12, 16, 25, 26, 29, 30",seriec_200.pdf,seriec_200.md
+Serie C No. 201,201,C,Caso Valle Jaramillo y otros Vs. Colombia,2009,Fondo y Reparaciones,SI,16,4,"12, 16, 29, 30",seriec_201.pdf,seriec_201.md
+Serie C No. 202,202,C,CASO ANZUALDO CASTRO VS. PERÚ,2008,Fondo y Reparaciones,SI,17,7,"6, 12, 13, 15, 24, 32, 34",seriec_202.pdf,seriec_202.md
+Serie C No. 203,203,C,CASO GARIBALDI VS. BRASIL,2007,"Excepciones Preliminares, Fondo y Reparaciones",SI,48,2,"12, 36",seriec_203.pdf,seriec_203.md
+Serie C No. 204,204,C,CASO DACOSTA CADOGAN VS. BARBADOS,2008,"Excepciones Preliminares, Fondo y Reparaciones",SI,5,3,"1, 12, 32",seriec_204.pdf,seriec_204.md
+Serie C No. 205,205,C,CASO GONZÁLEZ Y OTRAS (“CAMPO ALGODONERO”) VS. MÉXICO,2007,Fondo y Reparaciones,SI,237,28,"3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 21, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 38, 40",seriec_205.pdf,seriec_205.md
+Serie C No. 206,206,C,CASO ACEVEDO BUENDÍA Y OTROS,2009,Fondo y Reparaciones,SI,14,6,"12, 13, 22, 25, 26, 33",seriec_206.pdf,seriec_206.md
+Serie C No. 207,207,C,CASO USÓN RAMÍREZ VS. VENEZUELA,2009,Fondo y Reparaciones,SI,11,4,"12, 13, 16, 26",seriec_207.pdf,seriec_207.md
+Serie C No. 208,208,C,CASO ESCHER Y OTROS VS. BRASIL,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,36,4,"12, 25, 26, 36",seriec_208.pdf,seriec_208.md
+Serie C No. 209,209,C,CASO RADILLA PACHECO VS. ESTADOS UNIDOS MEXICANOS,2008,"Excepciones Preliminares, Fondo y Reparaciones",SI,56,7,"6, 7, 12, 13, 24, 32, 33",seriec_209.pdf,seriec_209.md
+Serie C No. 210,210,C,CASO ACEVEDO BUENDÍA Y OTROS,2009,Fondo y Reparaciones,SI,6,3,"13, 22, 33",seriec_210.pdf,seriec_210.md
+Serie C No. 211,211,C,CASO DE LA MASACRE DE LAS DOS ERRES VS. GUATEMALA∗,2008,Fondo y Reparaciones,SI,49,8,"4, 5, 12, 15, 17, 30, 32, 34",seriec_211.pdf,seriec_211.md
+Serie C No. 212,212,C,CASO CHITAY NECH Y OTROS VS. GUATEMALA,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,63,9,"3, 5, 6, 11, 13, 20, 31, 34, 35",seriec_212.pdf,seriec_212.md
+Serie C No. 213,213,C,CASO MANUEL CEPEDA VARGAS VS. COLOMBIA,2010,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,5,"12, 15, 16, 20, 32",seriec_213.pdf,seriec_213.md
+Serie C No. 214,214,C,CASO COMUNIDAD INDÍGENA XÁKMOK KÁSEK VS. PARAGUAY,2010,Fondo y Reparaciones,SI,47,11,"4, 5, 10, 11, 13, 14, 21, 22, 28, 32, 40",seriec_214.pdf,seriec_214.md
+Serie C No. 215,215,C,CASO FERNÁNDEZ ORTEGA Y OTROS VS. MÉXICO,2010,Fondo y Reparaciones,SI,104,8,"4, 7, 10, 11, 12, 24, 31, 32",seriec_215.pdf,seriec_215.md
+Serie C No. 216,216,C,CASO ROSENDO CANTÚ Y OTRA VS. MÉXICO,2010,Fondo y Reparaciones,SI,78,8,"4, 5, 10, 11, 13, 14, 24, 32",seriec_216.pdf,seriec_216.md
+Serie C No. 217,217,C,CASO IBSEN CÁRDENAS E IBSEN PEÑA VS. BOLIVIA,2009,Fondo y Reparaciones,SI,33,4,"6, 12, 15, 39",seriec_217.pdf,seriec_217.md
+Serie C No. 218,218,C,CASO VÉLEZ LOOR VS. PANAMÁ,2010,"Excepciones Preliminares, Fondo y Reparaciones",SI,68,12,"2, 8, 9, 10, 12, 22, 27, 28, 31, 32, 33, 34",seriec_218.pdf,seriec_218.md
+Serie C No. 219,219,C,CASO GOMES LUND Y OTROS (“GUERRILHA DO ARAGUAIA”) VS. BRASIL,2010,"Excepciones Preliminares, Fondo y Reparaciones",SI,57,9,"6, 7, 12, 13, 15, 16, 23, 32, 36",seriec_219.pdf,seriec_219.md
+Serie C No. 220,220,C,CASO CABRERA GARCÍA Y MONTIEL FLORES VS. MÉXICO,2010,Fondo y Reparaciones,SI,35,7,"7, 8, 12, 24, 25, 32, 33",seriec_220.pdf,seriec_220.md
+Serie C No. 221,221,C,CASO GELMAN VS. URUGUAY,2009,Fondo y Reparaciones,SI,62,14,"4, 5, 6, 7, 8, 12, 13, 15, 16, 17, 18, 32, 36, 38",seriec_221.pdf,seriec_221.md
+Serie C No. 222,222,C,CASO SALVADOR CHIRIBOGA VS. ECUADOR,2000,Reparaciones y Costas,SI,11,5,"13, 22, 26, 32, 43",seriec_222.pdf,seriec_222.md
+Serie C No. 223,223,C,CASO ABRILL ALOSILLA Y OTROS VS. PERÚ,2009,Fondo y Reparaciones,NO,0,0,,seriec_223.pdf,seriec_223.md
+Serie C No. 224,224,C,CASO FERNÁNDEZ ORTEGA Y OTROS VS. MÉXICO,2010,Fondo y Reparaciones,SI,162,8,"4, 7, 10, 11, 12, 24, 31, 32",seriec_224.pdf,seriec_224.md
+Serie C No. 225,225,C,CASO ROSENDO CANTÚ Y OTRA VS. MÉXICO,2010,Interpretación,SI,151,8,"4, 5, 10, 11, 13, 14, 24, 32",seriec_225.pdf,seriec_225.md
+Serie C No. 226,226,C,CASO VERA VERA Y OTRA VS. ECUADOR,2009,Fondo y Reparaciones,SI,8,6,"9, 10, 12, 22, 26, 28",seriec_226.pdf,seriec_226.md
+Serie C No. 227,227,C,CASO CHOCRÓN CHOCRÓN VS. VENEZUELA,2010,Fondo y Reparaciones,SI,3,2,"12, 37",seriec_227.pdf,seriec_227.md
+Serie C No. 228,228,C,CASO MEJÍA IDROVO VS. ECUADOR,2010,"Excepciones Preliminares, Fondo y Reparaciones",SI,3,1,13,seriec_228.pdf,seriec_228.md
+Serie C No. 229,229,C,CASO TORRES MILLACURA Y OTROS VS. ARGENTINA,2009,Fondo y Reparaciones,SI,1,1,8,seriec_229.pdf,seriec_229.md
+Serie C No. 230,230,C,CASO SALVADOR CHIRIBOGA VS. ECUADOR,2009,Interpretación,SI,15,5,"13, 22, 26, 32, 43",seriec_230.pdf,seriec_230.md
+Serie C No. 231,231,C,CASO GRANDE VS. ARGENTINA,2009,Excepciones Preliminares,SI,68,25,"3, 5, 6, 8, 9, 10, 11, 14, 16, 17, 18, 19, 20, 25, 26, 27, 28, 29, 31, 32, 33, 34, 36, 41, 42",seriec_231.pdf,seriec_231.md
+Serie C No. 232,232,C,CASO CONTRERAS Y OTROS VS. EL SALVADOR,2009,Fondo y Reparaciones,SI,52,11,"5, 6, 8, 10, 12, 15, 17, 18, 21, 32, 34",seriec_232.pdf,seriec_232.md
+Serie C No. 233,233,C,CASO LÓPEZ MENDOZA VS. VENEZUELA,2010,Fondo y Reparaciones,SI,10,4,"12, 20, 23, 26",seriec_233.pdf,seriec_233.md
+Serie C No. 234,234,C,CASO BARBANI DUARTE Y OTROS,2011,Fondo y Reparaciones,SI,9,3,"12, 13, 38",seriec_234.pdf,seriec_234.md
+Serie C No. 235,235,C,CASO ABRILL ALOSILLA Y OTROS VS. PERÚ,2011,Fondo y Reparaciones,NO,0,0,,seriec_235.pdf,seriec_235.md
+Serie C No. 236,236,C,CASO FLEURY Y OTROS VS. HAITÍ,2010,Fondo y Reparaciones,SI,18,7,"8, 9, 23, 25, 26, 30, 32",seriec_236.pdf,seriec_236.md
+Serie C No. 237,237,C,CASO FAMILIA BARRIOS VS. VENEZUELA,2009,Fondo y Reparaciones,SI,2,2,"5, 10",seriec_237.pdf,seriec_237.md
+Serie C No. 238,238,C,CASO FONTEVECCHIA Y D’AMICO VS. ARGENTINA,2009,Fondo y Reparaciones,SI,15,3,"16, 26, 32",seriec_238.pdf,seriec_238.md
+Serie C No. 239,239,C,CASO ATALA RIFFO Y NIÑAS VS. CHILE,2009,Fondo y Reparaciones,SI,36,7,"4, 5, 7, 12, 14, 19, 32",seriec_239.pdf,seriec_239.md
+Serie C No. 240,240,C,CASO GONZÁLEZ MEDINA Y FAMILIARES,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"6, 15, 33",seriec_240.pdf,seriec_240.md
+Serie C No. 241,241,C,CASO PACHECO TERUEL Y OTROS VS. HONDURAS,2009,Fondo y Reparaciones,SI,10,7,"8, 9, 22, 25, 26, 29, 32",seriec_241.pdf,seriec_241.md
+Serie C No. 242,242,C,CASO FORNERON E HIJA VS. ARGENTINA,2010,Fondo y Reparaciones,SI,14,4,"5, 12, 13, 32",seriec_242.pdf,seriec_242.md
+Serie C No. 243,243,C,CASO BARBANI DUARTE Y OTROS,2011,Fondo y Reparaciones,SI,11,3,"12, 13, 38",seriec_243.pdf,seriec_243.md
+Serie C No. 244,244,C,CASO DÍAZ PEÑA VS. VENEZUELA,2009,Fondo y Reparaciones,SI,2,1,9,seriec_244.pdf,seriec_244.md
+Serie C No. 245,245,C,"En el Caso del Pueblo Indígena Kichwa de Sarayaku,",2009,Fondo y Reparaciones,SI,14,4,"11, 23, 32, 43",seriec_245.pdf,seriec_245.md
+Serie C No. 246,246,C,CASO FURLAN Y FAMILIARES VS. ARGENTINA,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,29,11,"5, 10, 12, 13, 14, 22, 26, 28, 32, 33, 42",seriec_246.pdf,seriec_246.md
+Serie C No. 247,247,C,CASO PALMA MENDOZA Y OTROS  VS. ECUADOR,2009,Fondo,NO,0,0,,seriec_247.pdf,seriec_247.md
+Serie C No. 248,248,C,CASO VÉLEZ RESTREPO Y FAMILIARES,2009,Fondo y Reparaciones,SI,9,5,"5, 10, 16, 30, 33",seriec_248.pdf,seriec_248.md
+Serie C No. 249,249,C,CASO UZCÁTEGUI Y OTROS VS. VENEZUELA,2009,Fondo y Reparaciones,SI,2,2,"12, 16",seriec_249.pdf,seriec_249.md
+Serie C No. 250,250,C,CASO MASACRES DE RÍO NEGRO VS. GUATEMALA,2009,Fondo y Reparaciones,SI,65,10,"3, 4, 5, 10, 11, 12, 26, 31, 32, 34",seriec_250.pdf,seriec_250.md
+Serie C No. 251,251,C,CASO NADEGE DORZEMA Y OTROS VS. REPÚBLICA DOMINICANA,2009,Fondo y Reparaciones,SI,25,11,"2, 8, 10, 13, 14, 19, 21, 22, 25, 28, 32",seriec_251.pdf,seriec_251.md
+Serie C No. 252,252,C,CASO MASACRES DE EL MOZOTE Y LUGARES ALEDAÑOS VS. EL SALVADOR,2009,Fondo y Reparaciones,SI,40,11,"3, 4, 5, 7, 12, 15, 17, 18, 22, 31, 32",seriec_252.pdf,seriec_252.md
+Serie C No. 253,253,C,CASO GUDIEL ÁLVAREZ Y OTROS (“DIARIO MILITAR”) VS. GUATEMALA,2009,Fondo y Reparaciones,SI,68,9,"4, 5, 6, 7, 12, 15, 30, 31, 34",seriec_253.pdf,seriec_253.md
+Serie C No. 254,254,C,CASO ATALA RIFFO Y NIÑAS VS. CHILE,2012,Fondo y Reparaciones,SI,40,7,"4, 5, 7, 12, 14, 19, 32",seriec_254.pdf,seriec_254.md
+Serie C No. 255,255,C,CASO MOHAMED VS. ARGENTINA,2009,Fondo y Reparaciones,SI,6,4,"12, 13, 26, 32",seriec_255.pdf,seriec_255.md
+Serie C No. 256,256,C,"En el caso Castillo González y otros,",2009,Fondo,SI,1,1,30,seriec_256.pdf,seriec_256.md
+Serie C No. 257,257,C,CASO ARTAVIA MURILLO Y OTROS (“FECUNDACIÓN IN VITRO”) VS. COSTA RICA,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,38,9,"4, 14, 21, 22, 26, 28, 33, 41, 42",seriec_257.pdf,seriec_257.md
+Serie C No. 258,258,C,CASO GARCÍA Y FAMILIARES VS. GUATEMALA,2009,Fondo y Reparaciones,SI,38,6,"5, 6, 26, 30, 31, 34",seriec_258.pdf,seriec_258.md
+Serie C No. 259,259,C,CASO MASACRE DE SANTO DOMINGO VS. COLOMBIA,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,6,"5, 7, 10, 12, 17, 33",seriec_259.pdf,seriec_259.md
+Serie C No. 260,260,C,CASO MENDOZA Y OTROS VS. ARGENTINA,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,87,16,"1, 5, 7, 8, 9, 12, 20, 22, 23, 26, 28, 31, 32, 33, 34, 39",seriec_260.pdf,seriec_260.md
+Serie C No. 261,261,C,CASO SUÁREZ PERALTA VS. ECUADOR,2009,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,5,"7, 10, 12, 22, 28",seriec_261.pdf,seriec_261.md
+Serie C No. 262,262,C,CASO GUDIEL ÁLVAREZ Y OTROS (“DIARIO MILITAR”) VS. GUATEMALA,2012,Fondo y Reparaciones,SI,78,9,"4, 5, 6, 7, 12, 15, 30, 31, 34",seriec_262.pdf,seriec_262.md
+Serie C No. 263,263,C,CASO MASACRE DE SANTO DOMINGO VS. COLOMBIA,2012,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,5,"5, 7, 10, 12, 33",seriec_263.pdf,seriec_263.md
+Serie C No. 264,264,C,CASO MASACRES DE EL MOZOTE Y LUGARES ALEDAÑOS VS. EL SALVADOR,2012,Fondo y Reparaciones,SI,43,10,"3, 4, 5, 7, 12, 15, 18, 22, 31, 32",seriec_264.pdf,seriec_264.md
+Serie C No. 265,265,C,CASO MÉMOLI VS. ARGENTINA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,18,4,"12, 16, 23, 33",seriec_265.pdf,seriec_265.md
+Serie C No. 266,266,C,CASO DE LA CORTE SUPREMA DE JUSTICIA (QUINTANA COELLO Y OTROS) VS.,,Fondo y Reparaciones,SI,4,3,"12, 20, 37",seriec_266.pdf,seriec_266.md
+Serie C No. 267,267,C,CASO GARCÍA LUCERO y OTRAS Vs. CHILE,,Fondo y Reparaciones,SI,5,5,"10, 12, 13, 15, 33",seriec_267.pdf,seriec_267.md
+Serie C No. 268,268,C,CASO DEL TRIBUNAL CONSTITUCIONAL (CAMBA CAMPOS Y OTROS) VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,3,"12, 20, 37",seriec_268.pdf,seriec_268.md
+Serie C No. 269,269,C,CASO LUNA LÓPEZ VS. HONDURAS,,Fondo y Reparaciones,SI,10,4,"23, 29, 30, 32",seriec_269.pdf,seriec_269.md
+Serie C No. 270,270,C,CASO DE LAS COMUNIDADES AFRODESCENDIENTES DESPLAZADAS DE LA CUENCA DEL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,17,7,"3, 5, 10, 11, 12, 14, 32",seriec_270.pdf,seriec_270.md
+Serie C No. 271,271,C,CASO GUTIÉRREZ Y FAMILIA VS. ARGENTINA,,Fondo y Reparaciones,SI,8,5,"12, 23, 25, 30, 37",seriec_271.pdf,seriec_271.md
+Serie C No. 272,272,C,CASO FAMILIA PACHECO TINEO VS. ESTADO PLURINACIONAL DE BOLIVIA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,34,5,"2, 5, 10, 32, 39",seriec_272.pdf,seriec_272.md
+Serie C No. 273,273,C,CASO GARCÍA CRUZ Y SÁNCHEZ SILVESTRE,,Fondo y Reparaciones,SI,12,1,24,seriec_273.pdf,seriec_273.md
+Serie C No. 274,274,C,CASO OSORIO RIVERA Y FAMILIARES VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,5,5,"6, 12, 15, 17, 33",seriec_274.pdf,seriec_274.md
+Serie C No. 275,275,C,CASO J. VS. PERÚ**,,Fondo y Reparaciones,SI,20,6,"4, 8, 9, 10, 12, 26",seriec_275.pdf,seriec_275.md
+Serie C No. 276,276,C,CASO LIAKAT ALI ALIBUX VS. SURINAME,,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,6,"7, 12, 13, 26, 33, 34",seriec_276.pdf,seriec_276.md
+Serie C No. 277,277,C,CASO VELIZ FRANCO Y OTROS VS. GUATEMALA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,56,7,"4, 5, 10, 12, 14, 33, 34",seriec_277.pdf,seriec_277.md
+Serie C No. 278,278,C,CASO BREWER CARÍAS VS. VENEZUELA,2012,Excepciones Preliminares,SI,2,1,33,seriec_278.pdf,seriec_278.md
+Serie C No. 279,279,C,CASO NORÍN CATRIMÁN Y OTROS,,Fondo y Reparaciones,SI,28,9,"7, 8, 11, 12, 14, 16, 25, 26, 32",seriec_279.pdf,seriec_279.md
+Serie C No. 280,280,C,CASO DE LA CORTE SUPREMA DE JUSTICIA (QUINTANA COELLO Y OTROS) VS.,2013,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,3,"12, 20, 37",seriec_280.pdf,seriec_280.md
+Serie C No. 281,281,C,CASO HERMANOS LANDAETA MEJÍAS Y OTROS VS. VENEZUELA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,15,7,"5, 8, 9, 12, 13, 21, 25",seriec_281.pdf,seriec_281.md
+Serie C No. 282,282,C,CASO DE PERSONAS DOMINICANAS Y HAITIANAS EXPULSADAS VS. REPÚBLICA,2014,"Excepciones Preliminares, Fondo y Reparaciones",SI,27,9,"2, 5, 7, 13, 14, 25, 26, 32, 33",seriec_282.pdf,seriec_282.md
+Serie C No. 283,283,C,CASO DEFENSOR DE DERECHOS HUMANOS Y OTROS VS. GUATEMALA*,,"Excepciones Preliminares, Fondo y Reparaciones",SI,56,12,"3, 4, 6, 12, 21, 23, 25, 29, 30, 32, 33, 34",seriec_283.pdf,seriec_283.md
+Serie C No. 284,284,C,CASO DE LOS PUEBLOS INDÍGENAS KUNA DE MADUNGANDÍ Y EMBERÁ DE BAYANO Y,,"Excepciones Preliminares, Fondo y Reparaciones",SI,19,4,"11, 13, 27, 33",seriec_284.pdf,seriec_284.md
+Serie C No. 285,285,C,CASO ROCHAC HERNÁNDEZ Y OTROS VS. EL SALVADOR,,Fondo y Reparaciones,SI,24,8,"5, 6, 7, 8, 12, 15, 18, 32",seriec_285.pdf,seriec_285.md
+Serie C No. 286,286,C,"En el Caso Tarazona Arrieta y otros,",,Fondo y Reparaciones,SI,1,1,12,seriec_286.pdf,seriec_286.md
+Serie C No. 287,287,C,CASO RODRÍGUEZ VERA Y OTROS (DESAPARECIDOS DEL PALACIO DE JUSTICIA),,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,6,"6, 8, 12, 15, 26, 32",seriec_287.pdf,seriec_287.md
+Serie C No. 288,288,C,CASO ARGÜELLES Y OTROS VS. ARGENTINA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,6,"8, 12, 20, 26, 33, 37",seriec_288.pdf,seriec_288.md
+Serie C No. 289,289,C,CASO ESPINOZA GONZÁLES VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,31,8,"4, 8, 9, 10, 12, 14, 25, 26",seriec_289.pdf,seriec_289.md
+Serie C No. 290,290,C,CASO OSORIO RIVERA Y FAMILIARES VS. PERÚ,2013,"Excepciones Preliminares, Fondo y Reparaciones",SI,5,4,"6, 12, 15, 33",seriec_290.pdf,seriec_290.md
+Serie C No. 291,291,C,CASO J. VS. PERÚ,2013,Fondo y Reparaciones,NO,0,0,,seriec_291.pdf,seriec_291.md
+Serie C No. 292,292,C,CASO CRUZ SÁNCHEZ Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,11,5,"12, 21, 25, 26, 33",seriec_292.pdf,seriec_292.md
+Serie C No. 293,293,C,CASO GRANIER Y OTROS (RADIO CARACAS TELEVISIÓN) VS. VENEZUELA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,28,8,"10, 11, 12, 14, 16, 26, 32, 34",seriec_293.pdf,seriec_293.md
+Serie C No. 294,294,C,CASO ARGÜELLES Y OTROS VS. ARGENTINA,2014,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,6,"8, 12, 20, 26, 33, 37",seriec_294.pdf,seriec_294.md
+Serie C No. 295,295,C,CASO ESPINOZA GONZÁLES VS. PERÚ,2014,"Excepciones Preliminares, Fondo y Reparaciones",SI,50,8,"4, 8, 9, 10, 12, 14, 25, 26",seriec_295.pdf,seriec_295.md
+Serie C No. 296,296,C,CASO CANALES HUAPAYA Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,1,1,33,seriec_296.pdf,seriec_296.md
+Serie C No. 297,297,C,CASO WONG HO WING** VS. PERÚ,2010,Fondo y Reparaciones,SI,14,7,"1, 8, 10, 12, 13, 32, 33",seriec_297.pdf,seriec_297.md
+Serie C No. 298,298,C,CASO GONZALES LLUY Y OTROS VS. ECUADOR*,,"Excepciones Preliminares, Fondo y Reparaciones",SI,46,8,"5, 10, 12, 14, 21, 22, 28, 32",seriec_298.pdf,seriec_298.md
+Serie C No. 299,299,C,CASO COMUNIDAD CAMPESINA DE SANTA BÁRBARA VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"6, 12, 13",seriec_299.pdf,seriec_299.md
+Serie C No. 300,300,C,"En el Caso Omar Humberto Maldonado Vargas y otros,",,Fondo y Reparaciones,SI,8,3,"10, 13, 15",seriec_300.pdf,seriec_300.md
+Serie C No. 301,301,C,CASO GALINDO CÁRDENAS Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,7,3,"8, 26, 31",seriec_301.pdf,seriec_301.md
+Serie C No. 302,302,C,CASO LÓPEZ LONE Y OTROS VS. HONDURAS,,Fondo y Reparaciones,SI,35,9,"7, 12, 13, 16, 20, 25, 26, 29, 37",seriec_302.pdf,seriec_302.md
+Serie C No. 303,303,C,CASO RUANO TORRES Y OTROS VS. EL SALVADOR,,Fondo y Reparaciones,SI,17,4,"7, 12, 13, 18",seriec_303.pdf,seriec_303.md
+Serie C No. 304,304,C,CASO COMUNIDAD GARÍFUNA DE PUNTA PIEDRA Y SUS MIEMBROS VS.,,"Excepciones Preliminares, Fondo y Reparaciones",SI,35,7,"7, 11, 21, 22, 29, 32, 43",seriec_304.pdf,seriec_304.md
+Serie C No. 305,305,C,"En el Caso Comunidad Garífuna Triunfo de la Cruz y sus miembros,",,Fondo y Reparaciones,SI,30,5,"11, 22, 26, 29, 43",seriec_305.pdf,seriec_305.md
+Serie C No. 306,306,C,CASO GARCÍA IBARRA Y OTROS VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,7,4,"5, 12, 21, 25",seriec_306.pdf,seriec_306.md
+Serie C No. 307,307,C,CASO VELÁSQUEZ PAIZ Y OTROS VS. GUATEMALA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,46,8,"4, 12, 14, 21, 32, 33, 34, 36",seriec_307.pdf,seriec_307.md
+Serie C No. 308,308,C,CASO QUISPIALAYA VILCAPOMA VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,4,"9, 10, 12, 32",seriec_308.pdf,seriec_308.md
+Serie C No. 309,309,C,CASO PUEBLOS KALIÑA Y LOKONO VS. SURINAM,,Fondo y Reparaciones,SI,20,8,"11, 13, 16, 22, 23, 26, 32, 43",seriec_309.pdf,seriec_309.md
+Serie C No. 310,310,C,CASO DUQUE VS. COLOMBIA1,,"Excepciones Preliminares, Fondo y Reparaciones",SI,22,7,"13, 14, 19, 32, 33, 37, 41",seriec_310.pdf,seriec_310.md
+Serie C No. 311,311,C,CASO MALDONADO ORDOÑEZ VS. GUATEMALA,,Fondo y Reparaciones,SI,23,6,"12, 13, 23, 32, 33, 34",seriec_311.pdf,seriec_311.md
+Serie C No. 312,312,C,CASO CHINCHILLA SANDOVAL VS. GUATEMALA,,Fondo y Reparaciones,SI,42,10,"7, 9, 13, 14, 21, 28, 31, 32, 34, 42",seriec_312.pdf,seriec_312.md
+Serie C No. 313,313,C,CASO WONG HO WING VS. PERÚ,2015,"Excepciones Preliminares, Fondo y Reparaciones",SI,66,10,"1, 2, 8, 10, 12, 13, 31, 32, 33, 36",seriec_313.pdf,seriec_313.md
+Serie C No. 314,314,C,CASO TENORIO ROCA Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,5,3,"6, 7, 33",seriec_314.pdf,seriec_314.md
+Serie C No. 315,315,C,CASO FLOR FREIRE VS. ECUADOR,,Fondo y Reparaciones,SI,24,5,"12, 13, 14, 19, 32",seriec_315.pdf,seriec_315.md
+Serie C No. 316,316,C,CASO HERRERA ESPINOZA Y OTROS VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,3,"12, 25, 26",seriec_316.pdf,seriec_316.md
+Serie C No. 317,317,C,CASO LÓPEZ LONE Y OTROS VS. HONDURAS,2015,Fondo y Reparaciones,SI,37,9,"7, 12, 13, 16, 20, 25, 26, 29, 37",seriec_317.pdf,seriec_317.md
+Serie C No. 318,318,C,CASO TRABAJADORES DE LA HACIENDA BRASIL VERDE VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,14,11,"4, 5, 12, 13, 14, 15, 22, 23, 32, 33, 34",seriec_318.pdf,seriec_318.md
+Serie C No. 319,319,C,CASO POLLO RIVERA Y OTROS VS. PERÚ,,Fondo y Reparaciones,SI,7,4,"8, 9, 12, 26",seriec_319.pdf,seriec_319.md
+Serie C No. 320,320,C,CASO QUISPIALAYA VILCAPOMA VS. PERÚ,2015,"Excepciones Preliminares, Fondo y Reparaciones",SI,12,4,"9, 10, 12, 32",seriec_320.pdf,seriec_320.md
+Serie C No. 321,321,C,CASO CANALES HUAPAYA Y OTROS VS. PERÚ,2015,"Excepciones Preliminares, Fondo y Reparaciones",SI,1,1,33,seriec_321.pdf,seriec_321.md
+Serie C No. 322,322,C,CASO DUQUE VS. COLOMBIA1,2016,"Excepciones Preliminares, Fondo y Reparaciones",SI,41,7,"13, 14, 19, 32, 33, 37, 41",seriec_322.pdf,seriec_322.md
+Serie C No. 323,323,C,CASO GALINDO CÁRDENAS Y OTROS VS. PERÚ,2015,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,3,"8, 26, 31",seriec_323.pdf,seriec_323.md
+Serie C No. 324,324,C,CASO COMUNIDAD CAMPESINA DE SANTA BÁRBARA VS. PERÚ,2015,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"6, 12, 13",seriec_324.pdf,seriec_324.md
+Serie C No. 325,325,C,CASO YARCE Y OTRAS VS. COLOMBIA,,Fondo y Reparaciones,SI,22,12,"3, 4, 5, 8, 12, 17, 21, 22, 26, 30, 32, 33",seriec_325.pdf,seriec_325.md
+Serie C No. 326,326,C,CASO GÓMEZ MURILLO Y OTROS VS. COSTA RICA,,Supervisión de Cumplimiento,SI,2,1,41,seriec_326.pdf,seriec_326.md
+Serie C No. 327,327,C,CASO VALENCIA HINOJOSA Y OTRA VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,5,"21, 25, 33, 35, 37",seriec_327.pdf,seriec_327.md
+Serie C No. 328,328,C,CASO MIEMBROS DE LA ALDEA CHICHUPAC Y COMUNIDADES VECINAS DEL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,45,12,"3, 5, 6, 7, 11, 12, 13, 14, 31, 32, 33, 34",seriec_328.pdf,seriec_328.md
+Serie C No. 329,329,C,CASO I.V.* VS. BOLIVIA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,49,8,"4, 13, 14, 22, 28, 32, 33, 39",seriec_329.pdf,seriec_329.md
+Serie C No. 330,330,C,CASO ANDRADE SALMÓN VS. BOLIVIA,,Fondo y Reparaciones,SI,23,5,"7, 8, 12, 23, 39",seriec_330.pdf,seriec_330.md
+Serie C No. 331,331,C,CASO ZEGARRA MARÍN VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,5,2,"12, 23",seriec_331.pdf,seriec_331.md
+Serie C No. 332,332,C,CASO VÁSQUEZ DURAND Y OTROS VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,4,"6, 15, 17, 33",seriec_332.pdf,seriec_332.md
+Serie C No. 333,333,C,CASO FAVELA NOVA BRASILIA VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,21,9,"4, 10, 12, 13, 21, 25, 32, 33, 37",seriec_333.pdf,seriec_333.md
+Serie C No. 334,334,C,CASO ACOSTA Y OTROS VS. NICARAGUA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,87,18,"1, 2, 4, 8, 10, 12, 14, 21, 23, 24, 25, 26, 30, 32, 33, 35, 36, 37",seriec_334.pdf,seriec_334.md
+Serie C No. 335,335,C,CASO POLLO RIVERA Y OTROS VS. PERÚ,2016,"Excepciones Preliminares, Fondo y Reparaciones",SI,14,4,"8, 9, 12, 26",seriec_335.pdf,seriec_335.md
+Serie C No. 336,336,C,CASO I.V. VS. BOLIVIA,2016,"Excepciones Preliminares, Fondo y Reparaciones",SI,1,1,39,seriec_336.pdf,seriec_336.md
+Serie C No. 337,337,C,CASO TRABAJADORES DE LA HACIENDA BRASIL VERDE VS. BRASIL,2016,"Excepciones Preliminares, Fondo y Reparaciones",SI,29,11,"4, 5, 12, 13, 14, 15, 22, 23, 32, 33, 34",seriec_337.pdf,seriec_337.md
+Serie C No. 338,338,C,CASO ORTIZ HERNÁNDEZ Y OTROS VS. VENEZUELA,,Fondo y Reparaciones,SI,7,3,"10, 21, 25",seriec_338.pdf,seriec_338.md
+Serie C No. 339,339,C,CASO GUTIÉRREZ HERNÁNDEZ Y OTROS VS. GUATEMALA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,23,3,"4, 33, 34",seriec_339.pdf,seriec_339.md
+Serie C No. 340,340,C,CASO LAGOS DEL CAMPO VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,30,7,"13, 16, 22, 26, 32, 33, 34",seriec_340.pdf,seriec_340.md
+Serie C No. 341,341,C,CASO VEREDA LA ESPERANZA VS. COLOMBIA,,Fondo y Reparaciones,SI,8,6,"6, 7, 12, 15, 32, 33",seriec_341.pdf,seriec_341.md
+Serie C No. 342,342,C,CASO PACHECO LEÓN Y OTROS VS. HONDURAS,,Fondo y Reparaciones,SI,11,6,"10, 12, 20, 21, 29, 32",seriec_342.pdf,seriec_342.md
+Serie C No. 343,343,C,CASO YARCE Y OTRAS VS. COLOMBIA,2016,Fondo y Reparaciones,SI,57,12,"3, 4, 5, 8, 12, 17, 21, 22, 26, 30, 32, 33",seriec_343.pdf,seriec_343.md
+Serie C No. 344,344,C,CASO TRABAJADORES CESADOS DE PETROPERÚ Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,3,"12, 13, 22",seriec_344.pdf,seriec_344.md
+Serie C No. 345,345,C,CASO FAVELA NOVA BRASILIA VS. BRASIL,2017,"Excepciones Preliminares, Fondo y Reparaciones",SI,9,8,"4, 10, 12, 13, 21, 25, 32, 37",seriec_345.pdf,seriec_345.md
+Serie C No. 346,346,C,CASO PUEBLO INDÍGENA XUCURU Y SUS MIEMBROS VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,5,"10, 11, 26, 32, 33",seriec_346.pdf,seriec_346.md
+Serie C No. 347,347,C,CASO ZEGARRA MARÍN VS. PERÚ,2017,"Excepciones Preliminares, Fondo y Reparaciones",SI,23,2,"12, 23",seriec_347.pdf,seriec_347.md
+Serie C No. 348,348,C,CASO SAN MIGUEL SOSA Y OTRAS VS. VENEZUELA,,Fondo y Reparaciones,SI,17,8,"7, 13, 14, 16, 20, 22, 23, 37",seriec_348.pdf,seriec_348.md
+Serie C No. 349,349,C,CASO POBLETE VILCHES Y OTROS VS. CHILE,,Fondo y Reparaciones,SI,36,10,"10, 12, 13, 14, 21, 22, 28, 32, 34, 42",seriec_349.pdf,seriec_349.md
+Serie C No. 350,350,C,"CASO V.R.P., V.P.C.* Y OTROS VS. NICARAGUA",,"Excepciones Preliminares, Fondo y Reparaciones",SI,57,9,"4, 7, 12, 13, 14, 23, 32, 33, 35",seriec_350.pdf,seriec_350.md
+Serie C No. 351,351,C,CASO RAMÍREZ ESCOBAR Y OTROS VS. GUATEMALA,,Fondo y Reparaciones,SI,67,10,"4, 5, 8, 9, 10, 14, 19, 23, 32, 34",seriec_351.pdf,seriec_351.md
+Serie C No. 352,352,C,CASO CARVAJAL CARVAJAL Y OTROS VS. COLOMBIA,,Fondo y Reparaciones,SI,11,6,"3, 5, 12, 16, 23, 32",seriec_352.pdf,seriec_352.md
+Serie C No. 353,353,C,CASO HERZOG Y OTROS VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,88,5,"7, 15, 16, 33, 36",seriec_353.pdf,seriec_353.md
+Serie C No. 354,354,C,CASO AMRHEIN Y OTROS VS. COSTA RICA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,35,6,"8, 10, 12, 26, 33, 41",seriec_354.pdf,seriec_354.md
+Serie C No. 355,355,C,CASO MUNÁRRIZ ESCOBAR Y OTROS VS. PERÚ,,Fondo y Reparaciones,SI,1,1,6,seriec_355.pdf,seriec_355.md
+Serie C No. 356,356,C,CASO COC MAX Y OTROS (MASACRE DE XAMÁN) VS. GUATEMALA,,Fondo y Reparaciones,SI,29,6,"5, 11, 21, 31, 32, 34",seriec_356.pdf,seriec_356.md
+Serie C No. 357,357,C,CASO GUTIÉRREZ HERNÁNDEZ Y OTROS VS. GUATEMALA,2017,"Excepciones Preliminares, Fondo y Reparaciones",SI,29,3,"4, 33, 34",seriec_357.pdf,seriec_357.md
+Serie C No. 358,358,C,CASO TRABAJADORES CESADOS DE PETROPERÚ Y OTROS VS. PERÚ,2017,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,3,"12, 13, 22",seriec_358.pdf,seriec_358.md
+Serie C No. 359,359,C,CASO CUSCUL PIVARAL Y OTROS VS. GUATEMALA,,Fondo y Reparaciones,SI,54,9,"4, 10, 14, 21, 22, 28, 32, 33, 34",seriec_359.pdf,seriec_359.md
+Serie C No. 360,360,C,CASO TERRONES SILVA Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,4,"6, 12, 13, 32",seriec_360.pdf,seriec_360.md
+Serie C No. 361,361,C,CASO ESCALERAS MEJÍA Y OTROS VS. HONDURAS,,Supervisión de Cumplimiento,SI,16,6,"12, 20, 26, 29, 30, 32",seriec_361.pdf,seriec_361.md
+Serie C No. 362,362,C,CASO LÓPEZ SOTO Y OTROS VS. VENEZUELA,,Fondo y Reparaciones,SI,16,4,"4, 10, 13, 14",seriec_362.pdf,seriec_362.md
+Serie C No. 363,363,C,CASO ISAZA URIBE Y OTROS VS. COLOMBIA,,Fondo y Reparaciones,SI,9,5,"6, 9, 13, 14, 22",seriec_363.pdf,seriec_363.md
+Serie C No. 364,364,C,,,Fondo,SI,2,2,"12, 32",seriec_364.pdf,seriec_364.md
+Serie C No. 365,365,C,CASO CARVAJAL CARVAJAL Y OTROS VS. COLOMBIA,2018,Fondo y Reparaciones,SI,16,6,"3, 5, 12, 16, 23, 32",seriec_365.pdf,seriec_365.md
+Serie C No. 366,366,C,CASO LAGOS DEL CAMPO VS. PERÚ,2017,"Excepciones Preliminares, Fondo y Reparaciones",SI,58,7,"13, 16, 22, 26, 32, 33, 34",seriec_366.pdf,seriec_366.md
+Serie C No. 367,367,C,CASO VEREDA LA ESPERANZA VS. COLOMBIA,2017,Fondo y Reparaciones,SI,13,6,"6, 7, 12, 15, 32, 33",seriec_367.pdf,seriec_367.md
+Serie C No. 368,368,C,CASO OMEARA CARRASCAL Y OTROS VS. COLOMBIA,,Fondo y Reparaciones,SI,2,2,"3, 10",seriec_368.pdf,seriec_368.md
+Serie C No. 369,369,C,CASO TRUEBA ARCINIEGA Y OTROS VS. MÉXICO,,Supervisión de Cumplimiento,SI,2,1,24,seriec_369.pdf,seriec_369.md
+Serie C No. 370,370,C,CASO ALVARADO ESPINOZA Y OTROS VS. MÉXICO,,Fondo y Reparaciones,SI,44,7,"3, 6, 15, 23, 24, 25, 32",seriec_370.pdf,seriec_370.md
+Serie C No. 371,371,C,CASO MUJERES VÍCTIMAS DE TORTURA SEXUAL EN ATENCO VS. MÉXICO,,Fondo y Reparaciones,SI,77,9,"4, 10, 12, 14, 24, 25, 26, 32, 33",seriec_371.pdf,seriec_371.md
+Serie C No. 372,372,C,CASO ÓRDENES GUERRA Y OTROS VS. CHILE,,Fondo y Reparaciones,SI,5,3,"7, 15, 26",seriec_372.pdf,seriec_372.md
+Serie C No. 373,373,C,CASO COLINDRES SCHONENBERG VS. EL SALVADOR,2019,Fondo y Reparaciones,SI,11,5,"7, 12, 18, 20, 37",seriec_373.pdf,seriec_373.md
+Serie C No. 374,374,C,CASO VILLASEÑOR VELARDE Y OTROS VS. GUATEMALA,2019,Fondo y Reparaciones,SI,10,2,"34, 37",seriec_374.pdf,seriec_374.md
+Serie C No. 375,375,C,CASO MUELLE FLORES VS. PERÚ,2019,"Excepciones Preliminares, Fondo y Reparaciones",SI,12,7,"12, 13, 22, 28, 32, 33, 42",seriec_375.pdf,seriec_375.md
+Serie C No. 376,376,C,CASO MARTÍNEZ CORONADO VS. GUATEMALA,,Fondo y Reparaciones,SI,12,3,"1, 12, 34",seriec_376.pdf,seriec_376.md
+Serie C No. 377,377,C,CASO ARROM SUHURT Y OTROS VS. PARAGUAY,2019,Fondo,SI,6,2,"6, 40",seriec_377.pdf,seriec_377.md
+Serie C No. 378,378,C,CASO CUSCUL PIVARAL Y OTROS VS. GUATEMALA,2018,"Excepciones Preliminares, Fondo y Reparaciones",SI,60,9,"4, 10, 14, 21, 22, 28, 32, 33, 34",seriec_378.pdf,seriec_378.md
+Serie C No. 379,379,C,CASO LÓPEZ SOTO Y OTROS VS. VENEZUELA,2018,"Excepciones Preliminares, Fondo y Reparaciones",SI,37,4,"4, 10, 13, 14",seriec_379.pdf,seriec_379.md
+Serie C No. 380,380,C,CASO ÁLVAREZ RAMOS VS. VENEZUELA,,Fondo y Reparaciones,SI,26,5,"12, 16, 23, 26, 37",seriec_380.pdf,seriec_380.md
+Serie C No. 381,381,C,CASO ALVARADO ESPINOZA Y OTROS VS. MÉXICO,2018,Fondo y Reparaciones,SI,54,7,"3, 6, 15, 23, 24, 25, 32",seriec_381.pdf,seriec_381.md
+Serie C No. 382,382,C,CASO GORIGOITÍA VS. ARGENTINA,,Fondo y Reparaciones,SI,4,2,"12, 33",seriec_382.pdf,seriec_382.md
+Serie C No. 383,383,C,CASO RICO VS. ARGENTINA,,Fondo,SI,5,3,"12, 33, 37",seriec_383.pdf,seriec_383.md
+Serie C No. 384,384,C,CASO RUIZ FUENTES Y OTRA VS. GUATEMALA**,,Fondo y Reparaciones,SI,110,4,"1, 31, 33, 34",seriec_384.pdf,seriec_384.md
+Serie C No. 385,385,C,CASO PERRONE Y PRECKEL VS. ARGENTINA,,Excepciones Preliminares,SI,41,3,"1, 33, 34",seriec_385.pdf,seriec_385.md
+Serie C No. 386,386,C,CASO VALENZUELA ÁVILA VS. GUATEMALA,,Fondo y Reparaciones,SI,38,3,"1, 32, 34",seriec_386.pdf,seriec_386.md
+Serie C No. 387,387,C,CASO RODRÍGUEZ REVOLORIO Y OTROS VS. GUATEMALA,,Fondo y Reparaciones,SI,34,6,"1, 9, 12, 28, 32, 34",seriec_387.pdf,seriec_387.md
+Serie C No. 388,388,C,CASO ROSADIO VILLAVICENCIO VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,3,"8, 12, 26",seriec_388.pdf,seriec_388.md
+Serie C No. 389,389,C,CASO OMEARA CARRASCAL Y OTROS VS. COLOMBIA,2018,Fondo y Reparaciones,SI,6,2,"3, 10",seriec_389.pdf,seriec_389.md
+Serie C No. 390,390,C,CASO GIRÓN Y OTRO VS. GUATEMALA,,Fondo y Reparaciones,SI,28,10,"1, 7, 9, 12, 13, 20, 32, 33, 34, 37",seriec_390.pdf,seriec_390.md
+Serie C No. 391,391,C,"En el Caso Romero Feris Vs. Argentina,",,Fondo y Reparaciones,SI,8,2,"8, 26",seriec_391.pdf,seriec_391.md
+Serie C No. 392,392,C,"En el Caso Díaz Loreto y otros Vs. Venezuela,",,"Excepciones Preliminares, Fondo y Reparaciones",SI,3,1,25,seriec_392.pdf,seriec_392.md
+Serie C No. 393,393,C,CASO GÓMEZ VIRULA Y OTROS VS. GUATEMALA,2019,Fondo y Reparaciones,SI,11,3,"6, 21, 34",seriec_393.pdf,seriec_393.md
+Serie C No. 394,394,C,CASO ASOCIACIÓN NACIONAL DE CESANTES Y JUBILADOS DE LA SUPERINTENDENCIA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,17,5,"12, 13, 21, 22, 32",seriec_394.pdf,seriec_394.md
+Serie C No. 395,395,C,CASO HERNÁNDEZ VS. ARGENTINA,,Fondo y Reparaciones,SI,474,41,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43",seriec_395.pdf,seriec_395.md
+Serie C No. 396,396,C,CASO LÓPEZ Y OTROS VS. ARGENTINA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,416,40,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43",seriec_396.pdf,seriec_396.md
+Serie C No. 397,397,C,CASO JENKINS VS. ARGENTINA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,3,"8, 12, 26",seriec_397.pdf,seriec_397.md
+Serie C No. 398,398,C,CASO MONTESINOS MEJÍA VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,4,"8, 9, 12, 32",seriec_398.pdf,seriec_398.md
+Serie C No. 399,399,C,CASO CARRANZA ALARCÓN VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,7,4,"8, 12, 32, 33",seriec_399.pdf,seriec_399.md
+Serie C No. 400,400,C,CASO COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA,,Fondo y Reparaciones,SI,37,6,"11, 20, 22, 28, 32, 43",seriec_400.pdf,seriec_400.md
+Serie C No. 401,401,C,CASO NOGUERA Y OTRA VS. PARAGUAY,,Fondo y Reparaciones,SI,20,4,"5, 21, 28, 40",seriec_401.pdf,seriec_401.md
+Serie C No. 402,402,C,CASO AZUL ROJAS MARÍN Y OTRA VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,39,8,"7, 8, 10, 12, 14, 19, 32, 33",seriec_402.pdf,seriec_402.md
+Serie C No. 403,403,C,CASO ROCHE AZAÑA Y OTROS VS. NICARAGUA,,Fondo y Reparaciones,SI,13,5,"2, 12, 21, 25, 35",seriec_403.pdf,seriec_403.md
+Serie C No. 404,404,C,CASO SPOLTORE VS. ARGENTINA,,Fondo y Reparaciones,SI,5,4,"12, 22, 28, 33",seriec_404.pdf,seriec_404.md
+Serie C No. 405,405,C,CASO GUZMÁN ALBARRACÍN Y OTRAS VS. ECUADOR,,Fondo y Reparaciones,SI,16,7,"4, 5, 10, 12, 14, 21, 32",seriec_405.pdf,seriec_405.md
+Serie C No. 406,406,C,CASO PETRO URREGO VS. COLOMBIA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,5,"7, 12, 20, 23, 26",seriec_406.pdf,seriec_406.md
+Serie C No. 407,407,C,CASO EMPLEADOS DE LA FÁBRICA DE FUEGOS EN SANTO ANTÔNIO DE JESUS Y,,"Excepciones Preliminares, Fondo y Reparaciones",SI,17,5,"5, 14, 22, 32, 33",seriec_407.pdf,seriec_407.md
+Serie C No. 408,408,C,CASO VALLE AMBROSIO Y OTRO VS. ARGENTINA,,Fondo y Reparaciones,SI,2,1,12,seriec_408.pdf,seriec_408.md
+Serie C No. 409,409,C,CASO URRUTIA LAUBREAUX VS. CHILE,,"Excepciones Preliminares, Fondo y Reparaciones",SI,11,5,"7, 12, 16, 26, 37",seriec_409.pdf,seriec_409.md
+Serie C No. 410,410,C,CASO ACOSTA MARTÍNEZ Y OTROS VS. ARGENTINA,,Fondo y Reparaciones,SI,8,5,"8, 14, 26, 32, 36",seriec_410.pdf,seriec_410.md
+Serie C No. 411,411,C,CASO FERNÁNDEZ PRIETO Y TUMBEIRO VS. ARGENTINA,,Fondo y Reparaciones,SI,9,4,"7, 8, 26, 32",seriec_411.pdf,seriec_411.md
+Serie C No. 412,412,C,CASO MARTÍNEZ ESQUIVIA VS. COLOMBIA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,3,"20, 33, 37",seriec_412.pdf,seriec_412.md
+Serie C No. 413,413,C,CASO ASOCIACIÓN NACIONAL DE CESANTES Y JUBILADOS DE LA,2019,"Excepciones Preliminares, Fondo y Reparaciones",SI,13,5,"12, 13, 21, 22, 32",seriec_413.pdf,seriec_413.md
+Serie C No. 414,414,C,CASO ROSADIO VILLAVICENCIO VS. PERÚ,2019,"Excepciones Preliminares, Fondo y Reparaciones",SI,18,3,"8, 12, 26",seriec_414.pdf,seriec_414.md
+Serie C No. 415,415,C,CASO OLIVARES MUÑOZ Y OTROS VS. VENEZUELA,,Fondo y Reparaciones,SI,17,6,"7, 9, 12, 21, 25, 32",seriec_415.pdf,seriec_415.md
+Serie C No. 416,416,C,CASO ALMEIDA VS. ARGENTINA,,Fondo y Reparaciones,SI,6,3,"15, 32, 36",seriec_416.pdf,seriec_416.md
+Serie C No. 417,417,C,CASO MOTA ABARULLO Y OTROS VS. VENEZUELA,,Fondo y Reparaciones,SI,9,4,"5, 8, 9, 32",seriec_417.pdf,seriec_417.md
+Serie C No. 418,418,C,CASO ROCHE AZAÑA Y OTROS VS. NICARAGUA,2020,Fondo y Reparaciones,SI,33,5,"2, 12, 21, 25, 35",seriec_418.pdf,seriec_418.md
+Serie C No. 419,419,C,CASO CASA NINA VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,22,4,"7, 20, 32, 37",seriec_419.pdf,seriec_419.md
+Serie C No. 420,420,C,CASO COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA,2020,Fondo y Reparaciones,SI,39,6,"11, 20, 22, 28, 32, 43",seriec_420.pdf,seriec_420.md
+Serie C No. 421,421,C,CASO CORDERO BERNAL VS. PERÚ,,Fondo,SI,6,3,"13, 23, 37",seriec_421.pdf,seriec_421.md
+Serie C No. 422,422,C,"En el Caso Vicky Hernández y otras Vs. Honduras,",,Fondo y Reparaciones,SI,47,6,"10, 12, 19, 21, 29, 32",seriec_422.pdf,seriec_422.md
+Serie C No. 423,423,C,CASO GUACHALÁ CHIMBO Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,48,11,"6, 7, 8, 12, 13, 14, 21, 22, 28, 32, 42",seriec_423.pdf,seriec_423.md
+Serie C No. 424,424,C,"CASO GUERRERO, MOLINA Y OTROS VS. VENEZUELA",,Fondo y Reparaciones,SI,5,3,"10, 12, 14",seriec_424.pdf,seriec_424.md
+Serie C No. 425,425,C,CASO MOYA SOLÍS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,5,4,"12, 23, 33, 37",seriec_425.pdf,seriec_425.md
+Serie C No. 426,426,C,CASO GRIJALVA BUENO VS. ECUADOR,,Fondo y Reparaciones,SI,6,4,"12, 15, 16, 23",seriec_426.pdf,seriec_426.md
+Serie C No. 427,427,C,CASO EMPLEADOS DE LA FÁBRICA DE FUEGOS EN SANTO ANTÔNIO DE JESUS Y,2020,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_427.pdf,seriec_427.md
+Serie C No. 428,428,C,CASO MARTÍNEZ ESQUIVIA VS. COLOMBIA,2020,"Excepciones Preliminares, Fondo y Reparaciones",SI,28,3,"20, 33, 37",seriec_428.pdf,seriec_428.md
+Serie C No. 429,429,C,CASO RÍOS AVALOS Y OTRO VS. PARAGUAY,,Fondo y Reparaciones,SI,12,4,"7, 13, 37, 40",seriec_429.pdf,seriec_429.md
+Serie C No. 430,430,C,CASO VILLARROEL MERINO Y OTROS VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,2,"8, 26",seriec_430.pdf,seriec_430.md
+Serie C No. 431,431,C,CASO BEDOYA LIMA Y OTRA VS. COLOMBIA,,Fondo y Reparaciones,SI,16,5,"4, 10, 12, 16, 23",seriec_431.pdf,seriec_431.md
+Serie C No. 432,432,C,CASO DE LOS BUZOS MISKITOS (LEMOTH MORRIS Y OTROS) VS. HONDURAS,,Sentencia Contenciosa,SI,59,9,"5, 11, 14, 21, 22, 28, 29, 32, 42",seriec_432.pdf,seriec_432.md
+Serie C No. 433,433,C,CASO CASA NINA VS. PERÚ,2020,"Excepciones Preliminares, Fondo y Reparaciones",SI,33,4,"7, 20, 32, 37",seriec_433.pdf,seriec_433.md
+Serie C No. 434,434,C,CASO GARZÓN GUZMÁN Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,1,1,23,seriec_434.pdf,seriec_434.md
+Serie C No. 435,435,C,CASO BARBOSA DE SOUZA Y OTROS VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,80,6,"4, 7, 12, 14, 32, 36",seriec_435.pdf,seriec_435.md
+Serie C No. 436,436,C,CASO GONZÁLEZ Y OTROS VS. VENEZUELA,,Fondo y Reparaciones,SI,268,28,"3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 21, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 38, 40",seriec_436.pdf,seriec_436.md
+Serie C No. 437,437,C,CASO FAMILIA JULIEN GRISONAS VS. ARGENTINA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,1,1,26,seriec_437.pdf,seriec_437.md
+Serie C No. 438,438,C,CASO CUYA LAVY Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,5,2,"31, 37",seriec_438.pdf,seriec_438.md
+Serie C No. 439,439,C,CASO VERA ROJAS Y OTROS VS. CHILE,,"Excepciones Preliminares, Fondo y Reparaciones",SI,46,10,"5, 7, 10, 14, 21, 22, 28, 32, 33, 42",seriec_439.pdf,seriec_439.md
+Serie C No. 440,440,C,CASO PUEBLOS INDÍGENAS MAYA KAQCHIKEL DE SUMPANGO,,Fondo y Reparaciones,SI,28,4,"11, 16, 22, 34",seriec_440.pdf,seriec_440.md
+Serie C No. 441,441,C,CASO MANUELA* Y OTROS VS. EL SALVADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,54,8,"4, 7, 10, 12, 18, 22, 26, 33",seriec_441.pdf,seriec_441.md
+Serie C No. 442,442,C,CASO MASACRE DE LA ALDEA LOS JOSEFINOS VS. GUATEMALA,,Fondo y Reparaciones,SI,42,8,"3, 5, 6, 10, 12, 13, 15, 34",seriec_442.pdf,seriec_442.md
+Serie C No. 443,443,C,CASO PROFESORES DE CHAÑARAL Y OTRAS MUNICIPALIDADES VS. CHILE,,Fondo y Reparaciones,SI,4,4,"12, 13, 22, 42",seriec_443.pdf,seriec_443.md
+Serie C No. 444,444,C,CASO MAIDANIK Y OTROS VS. URUGUAY,,Fondo y Reparaciones,SI,54,7,"4, 6, 7, 10, 12, 15, 38",seriec_444.pdf,seriec_444.md
+Serie C No. 445,445,C,CASO EXTRABAJADORES DEL ORGANISMO JUDICIAL VS. GUATEMALA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,18,4,"7, 12, 22, 34",seriec_445.pdf,seriec_445.md
+Serie C No. 446,446,C,CASO PALACIO URRUTIA Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,29,6,"7, 8, 16, 22, 26, 32",seriec_446.pdf,seriec_446.md
+Serie C No. 447,447,C,CASO DIGNA OCHOA Y FAMILIARES VS. MÉXICO*,,"Excepciones Preliminares, Fondo y Reparaciones",SI,13,5,"4, 12, 15, 21, 32",seriec_447.pdf,seriec_447.md
+Serie C No. 448,448,C,CASO FEDERACIÓN NACIONAL DE TRABAJADORES MARÍTIMOS Y PORTUARIOS,,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,4,"12, 13, 22, 42",seriec_448.pdf,seriec_448.md
+Serie C No. 449,449,C,CASO PAVEZ PAVEZ VS. CHILE,,Fondo y Reparaciones,SI,34,7,"7, 8, 13, 14, 19, 22, 26",seriec_449.pdf,seriec_449.md
+Serie C No. 450,450,C,CASO CASIERRA QUIÑONEZ Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,9,4,"7, 15, 25, 32",seriec_450.pdf,seriec_450.md
+Serie C No. 451,451,C,CASO MOYA CHACÓN Y OTRO VS. COSTA RICA*,,"Excepciones Preliminares, Fondo y Reparaciones",SI,43,4,"16, 23, 26, 41",seriec_451.pdf,seriec_451.md
+Serie C No. 452,452,C,CASO MOVILLA GALARCIO Y OTROS VS. COLOMBIA,,Fondo y Reparaciones,SI,11,5,"6, 10, 12, 15, 32",seriec_452.pdf,seriec_452.md
+Serie C No. 453,453,C,CASO GUEVARA DÍAZ VS. COSTA RICA,,Fondo y Reparaciones,SI,33,4,"14, 22, 41, 42",seriec_453.pdf,seriec_453.md
+Serie C No. 454,454,C,CASO SALES PIMENTA VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,65,5,"6, 12, 15, 32, 36",seriec_454.pdf,seriec_454.md
+Serie C No. 455,455,C,CASO INTEGRANTES Y MILITANTES DE LA UNIÓN PATRIÓTICA VS. COLOMBIA,2022,"Excepciones Preliminares, Fondo y Reparaciones",SI,15,7,"3, 5, 15, 16, 20, 32, 33",seriec_455.pdf,seriec_455.md
+Serie C No. 456,456,C,CASO CUYA LAVY Y OTROS VS. PERÚ,2021,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,2,"31, 37",seriec_456.pdf,seriec_456.md
+Serie C No. 457,457,C,CASO PUEBLOS INDÍGENAS MAYA KAQCHIKEL DE SUMPANGO,2021,Fondo y Reparaciones,SI,30,4,"11, 16, 22, 34",seriec_457.pdf,seriec_457.md
+Serie C No. 458,458,C,CASO MASACRE DE LA ALDEA LOS JOSEFINOS VS. GUATEMALA,2021,Fondo y Reparaciones,SI,43,8,"3, 5, 6, 10, 12, 13, 15, 34",seriec_458.pdf,seriec_458.md
+Serie C No. 459,459,C,CASO EXTRABAJADORES DEL ORGANISMO JUDICIAL VS. GUATEMALA,2021,"Excepciones Preliminares, Fondo y Reparaciones",SI,20,4,"7, 12, 22, 34",seriec_459.pdf,seriec_459.md
+Serie C No. 460,460,C,CASO PROFESORES DE CHAÑARAL Y OTRAS MUNICIPALIDADES VS. CHILE,2021,Fondo y Reparaciones,SI,6,4,"12, 13, 22, 42",seriec_460.pdf,seriec_460.md
+Serie C No. 461,461,C,CASO MANUELA Y OTROS VS. EL SALVADOR,2021,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_461.pdf,seriec_461.md
+Serie C No. 462,462,C,CASO DERAS GARCÍA Y OTROS VS. HONDURAS,,Fondo y Reparaciones,SI,18,4,"15, 16, 29, 32",seriec_462.pdf,seriec_462.md
+Serie C No. 463,463,C,CASO HABBAL Y OTROS VS. ARGENTINA,,Excepciones Preliminares,SI,8,4,"2, 12, 26, 33",seriec_463.pdf,seriec_463.md
+Serie C No. 464,464,C,CASO MINA CUERO VS. ECUADOR,,Fondo y Reparaciones,SI,9,2,"20, 22",seriec_464.pdf,seriec_464.md
+Serie C No. 465,465,C,CASO BENITES CABRERA Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,3,"22, 32, 33",seriec_465.pdf,seriec_465.md
+Serie C No. 466,466,C,CASO HUACÓN BAIDAL Y OTROS VS. ECUADOR,,Sentencia Contenciosa,NO,0,0,,seriec_466.pdf,seriec_466.md
+Serie C No. 467,467,C,CASO FLORES BEDREGAL Y OTRAS VS. BOLIVIA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,33,5,"6, 13, 15, 16, 39",seriec_467.pdf,seriec_467.md
+Serie C No. 468,468,C,CASO CORTEZ ESPINOZA VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,3,"8, 9, 26",seriec_468.pdf,seriec_468.md
+Serie C No. 469,469,C,CASO VALENCIA CAMPOS Y OTROS VS. BOLIVIA,,Fondo y Reparaciones,SI,46,11,"4, 8, 10, 21, 22, 25, 26, 28, 32, 33, 39",seriec_469.pdf,seriec_469.md
+Serie C No. 470,470,C,CASO TZOMPAXTLE TECPILE Y OTROS VS. MÉXICO,,Fondo y Reparaciones,SI,12,8,"7, 8, 9, 10, 12, 23, 26, 32",seriec_470.pdf,seriec_470.md
+Serie C No. 471,471,C,CASO AROCA PALMA Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,7,5,"9, 10, 12, 15, 21",seriec_471.pdf,seriec_471.md
+Serie C No. 472,472,C,CASO BISSOON Y OTRO VS. TRINIDAD Y TOBAGO,,Fondo y Reparaciones,SI,2,2,"8, 9",seriec_472.pdf,seriec_472.md
+Serie C No. 473,473,C,CASO LEGUIZAMÓN ZAVÁN Y OTROS VS. PARAGUAY,,Fondo y Reparaciones,SI,15,4,"16, 21, 23, 32",seriec_473.pdf,seriec_473.md
+Serie C No. 474,474,C,CASO BRÍTEZ ARCE Y OTROS VS. ARGENTINA,,Fondo y Reparaciones,SI,18,6,"4, 10, 21, 22, 28, 32",seriec_474.pdf,seriec_474.md
+Serie C No. 475,475,C,CASO ANGULO LOSADA VS. BOLIVIA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,32,8,"4, 5, 10, 13, 14, 32, 33, 39",seriec_475.pdf,seriec_475.md
+Serie C No. 476,476,C,CASO DIAL Y OTRO VS. TRINIDAD Y TOBAGO,,Fondo y Reparaciones,SI,10,4,"1, 8, 9, 12",seriec_476.pdf,seriec_476.md
+Serie C No. 477,477,C,CASO NISSEN PESSOLANI VS. PARAGUAY,,Fondo y Reparaciones,SI,13,7,"7, 12, 13, 20, 22, 23, 37",seriec_477.pdf,seriec_477.md
+Serie C No. 478,478,C,CASO MAIDANIK Y OTROS VS. URUGUAY,2021,Fondo y Reparaciones,SI,87,7,"4, 6, 7, 10, 12, 15, 38",seriec_478.pdf,seriec_478.md
+Serie C No. 479,479,C,CASO FAMILIA JULIEN GRISONAS VS. ARGENTINA,2021,"Excepciones Preliminares, Fondo y Reparaciones",SI,1,1,26,seriec_479.pdf,seriec_479.md
+Serie C No. 480,480,C,CASO FEDERACIÓN NACIONAL DE TRABAJADORES MARÍTIMOS Y PORTUARIOS,2022,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,4,"12, 13, 22, 42",seriec_480.pdf,seriec_480.md
+Serie C No. 481,481,C,CASO BARAONA BRAY VS. CHILE,,"Excepciones Preliminares, Fondo y Reparaciones",SI,38,6,"7, 13, 16, 23, 26, 33",seriec_481.pdf,seriec_481.md
+Serie C No. 482,482,C,CASO GARCÍA RODRÍGUEZ Y OTRO VS. MÉXICO,,"Excepciones Preliminares, Fondo y Reparaciones",SI,13,9,"7, 8, 9, 10, 12, 23, 26, 32, 33",seriec_482.pdf,seriec_482.md
+Serie C No. 483,483,C,CASO AGUINAGA AILLÓN VS. ECUADOR,,Fondo y Reparaciones,SI,13,4,"12, 13, 22, 37",seriec_483.pdf,seriec_483.md
+Serie C No. 484,484,C,CASO OLIVERA FUENTES VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,21,5,"8, 12, 14, 19, 33",seriec_484.pdf,seriec_484.md
+Serie C No. 485,485,C,CASO HENDRIX VS. GUATEMALA,,Fondo,SI,13,2,"14, 34",seriec_485.pdf,seriec_485.md
+Serie C No. 486,486,C,CASO SCOT COCHRAN VS. COSTA RICA,,Excepciones Preliminares,SI,13,4,"2, 12, 33, 41",seriec_486.pdf,seriec_486.md
+Serie C No. 487,487,C,CASO ÁLVAREZ VS. ARGENTINA,,Fondo y Reparaciones,SI,259,30,"3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 29, 30, 31, 32, 33, 34, 35, 37, 40",seriec_487.pdf,seriec_487.md
+Serie C No. 488,488,C,CASO COMUNIDAD INDÍGENA MAYA Q’EQCHI’ AGUA CALIENTE VS. GUATEMALA,,Fondo y Reparaciones,SI,12,4,"11, 16, 26, 34",seriec_488.pdf,seriec_488.md
+Serie C No. 489,489,C,CASO LÓPEZ SOSA VS. PARAGUAY,,Fondo y Reparaciones,SI,3,2,"9, 10",seriec_489.pdf,seriec_489.md
+Serie C No. 490,490,C,CASO BOLESO VS. ARGENTINA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,1,1,33,seriec_490.pdf,seriec_490.md
+Serie C No. 491,491,C,CASO TABARES TORO Y OTROS VS. COLOMBIA,,Fondo y Reparaciones,SI,3,3,"6, 10, 32",seriec_491.pdf,seriec_491.md
+Serie C No. 492,492,C,CASO NÚÑEZ NARANJO Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,2,1,6,seriec_492.pdf,seriec_492.md
+Serie C No. 493,493,C,CASO MEZA VS. ECUADOR,,Fondo y Reparaciones,NO,0,0,,seriec_493.pdf,seriec_493.md
+Serie C No. 494,494,C,CASO MARÍA Y OTROS VS. ARGENTINA,,Fondo y Reparaciones,SI,20,6,"4, 5, 10, 12, 13, 32",seriec_494.pdf,seriec_494.md
+Serie C No. 495,495,C,CASO GUZMÁN MEDINA Y OTROS VS. COLOMBIA,,Fondo y Reparaciones,SI,4,3,"6, 10, 15",seriec_495.pdf,seriec_495.md
+Serie C No. 496,496,C,CASO COMUNIDAD GARÍFUNA DE SAN JUAN Y SUS MIEMBROS VS. HONDURAS,,"Excepciones Preliminares, Fondo y Reparaciones",SI,19,8,"10, 11, 13, 16, 21, 29, 32, 33",seriec_496.pdf,seriec_496.md
+Serie C No. 497,497,C,CASO BENDEZÚ TUNCAR VS. PERÚ,,Excepciones Preliminares,SI,1,1,33,seriec_497.pdf,seriec_497.md
+Serie C No. 498,498,C,CASO VALENCIA CAMPOS Y OTROS VS. BOLIVIA,2022,Fondo y Reparaciones,SI,55,11,"4, 8, 10, 21, 22, 25, 26, 28, 32, 33, 39",seriec_498.pdf,seriec_498.md
+Serie C No. 499,499,C,CASO NISSEN PESSOLANI VS. PARAGUAY,2022,"Excepciones Preliminares, Fondo y Reparaciones",SI,36,7,"7, 12, 13, 20, 22, 23, 37",seriec_499.pdf,seriec_499.md
+Serie C No. 500,500,C,CASO LEGUIZAMÓN ZAVÁN Y OTROS VS. PARAGUAY,2022,Fondo y Reparaciones,SI,26,4,"16, 21, 23, 32",seriec_500.pdf,seriec_500.md
+Serie C No. 501,501,C,CASO MINA CUERO VS. ECUADOR,2022,Fondo y Reparaciones,SI,14,2,"20, 22",seriec_501.pdf,seriec_501.md
+Serie C No. 502,502,C,CASO SALES PIMENTA VS. BRASIL,2022,"Excepciones Preliminares, Fondo y Reparaciones",SI,89,5,"6, 12, 15, 32, 36",seriec_502.pdf,seriec_502.md
+Serie C No. 503,503,C,CASO BAPTISTE Y OTROS VS. HAITÍ,,Fondo y Reparaciones,SI,4,4,"6, 21, 32, 36",seriec_503.pdf,seriec_503.md
+Serie C No. 504,504,C,CASO RODRÍGUEZ PACHECO Y OTRA VS. VENEZUELA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,17,5,"4, 13, 22, 28, 32",seriec_504.pdf,seriec_504.md
+Serie C No. 505,505,C,CASO CÓRDOBA VS. PARAGUAY,,Fondo y Reparaciones,SI,3,2,"5, 13",seriec_505.pdf,seriec_505.md
+Serie C No. 506,506,C,CASO MIEMBROS DE LA CORPORACIÓN COLECTIVO DE ABOGADOS,,"Excepciones Preliminares, Fondo y Reparaciones",SI,31,14,"3, 4, 7, 10, 13, 15, 16, 21, 23, 25, 26, 30, 32, 33",seriec_506.pdf,seriec_506.md
+Serie C No. 507,507,C,CASO TAVARES PEREIRA Y OTROS VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,79,7,"16, 25, 28, 32, 33, 36, 37",seriec_507.pdf,seriec_507.md
+Serie C No. 508,508,C,CASO HONORATO Y OTROS VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,56,6,"21, 25, 32, 33, 36, 37",seriec_508.pdf,seriec_508.md
+Serie C No. 509,509,C,CASO CAJAHUANCA VÁSQUEZ VS. PERÚ,,Excepciones Preliminares,SI,7,4,"13, 23, 33, 37",seriec_509.pdf,seriec_509.md
+Serie C No. 510,510,C,CASO VITERI UNGARETTI Y OTROS VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,24,9,"3, 7, 8, 10, 16, 22, 23, 33, 36",seriec_510.pdf,seriec_510.md
+Serie C No. 511,511,C,CASO HABITANTES DE LA OROYA VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,67,11,"5, 10, 13, 16, 21, 22, 26, 28, 32, 33, 43",seriec_511.pdf,seriec_511.md
+Serie C No. 512,512,C,CASO OLIVERA FUENTES VS. PERÚ,2023,"Excepciones Preliminares, Fondo y Reparaciones",SI,43,6,"8, 12, 14, 19, 29, 33",seriec_512.pdf,seriec_512.md
+Serie C No. 513,513,C,CASO BENITES CABRERA Y OTROS VS. PERÚ,2022,"Excepciones Preliminares, Fondo y Reparaciones",SI,10,3,"22, 32, 33",seriec_513.pdf,seriec_513.md
+Serie C No. 514,514,C,CASO GUTIÉRREZ NAVAS Y OTROS VS. HONDURAS,,Fondo y Reparaciones,SI,16,6,"7, 10, 13, 20, 22, 37",seriec_514.pdf,seriec_514.md
+Serie C No. 515,515,C,CASO INTEGRANTES Y MILITANTES DE LA UNIÓN PATRIÓTICA VS. COLOMBIA,2022,"Excepciones Preliminares, Fondo y Reparaciones",SI,14,7,"3, 5, 15, 16, 20, 32, 33",seriec_515.pdf,seriec_515.md
+Serie C No. 516,516,C,CASO ASOCIACIÓN CIVIL MEMORIA ACTIVA VS. ARGENTINA,,Fondo y Reparaciones,SI,27,6,"10, 13, 16, 21, 26, 32",seriec_516.pdf,seriec_516.md
+Serie C No. 517,517,C,CASO AGUIRRE MAGAÑA VS. EL SALVADOR,,Fondo y Reparaciones,SI,10,3,"13, 18, 42",seriec_517.pdf,seriec_517.md
+Serie C No. 518,518,C,CASO YANGALI IPARRAGUIRRE VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",SI,3,2,"13, 33",seriec_518.pdf,seriec_518.md
+Serie C No. 519,519,C,CASO VEGA GONZÁLEZ Y OTROS VS. CHILE,,"Excepciones Preliminares, Fondo y Reparaciones",SI,13,7,"6, 7, 10, 15, 21, 32, 33",seriec_519.pdf,seriec_519.md
+Serie C No. 520,520,C,CASO FLORES BEDREGAL Y OTRAS VS. BOLIVIA,2023,"Excepciones Preliminares, Fondo y Reparaciones",SI,76,5,"6, 13, 15, 16, 39",seriec_520.pdf,seriec_520.md
+Serie C No. 521,521,C,CASO CUÉLLAR SANDOVAL Y OTROS VS. EL SALVADOR,,Fondo y Reparaciones,SI,20,7,"6, 10, 13, 15, 18, 21, 32",seriec_521.pdf,seriec_521.md
+Serie C No. 522,522,C,"CASO PUEBLOS RAMA Y KRIOL, COMUNIDAD NEGRA CREOLE INDÍGENA DE BLUEFIELDS",,Fondo y Reparaciones,SI,35,3,"11, 22, 43",seriec_522.pdf,seriec_522.md
+Serie C No. 523,523,C,"En el caso Poggioli Pérez Vs. Venezuela,",,"Excepciones Preliminares, Fondo y Reparaciones",SI,11,7,"7, 10, 12, 13, 26, 32, 33",seriec_523.pdf,seriec_523.md
+Serie C No. 524,524,C,CASO BENDEZÚ TUNCAR VS. PERÚ,2023,Excepciones Preliminares,SI,1,1,33,seriec_524.pdf,seriec_524.md
+Serie C No. 525,525,C,CASO ARBOLEDA GÓMEZ VS. COLOMBIA,,Fondo y Reparaciones,SI,3,2,"12, 32",seriec_525.pdf,seriec_525.md
+Serie C No. 526,526,C,CASO MIEMBROS DEL SINDICATO ÚNICO DE TRABAJADORES DE ECASA,,"Excepciones Preliminares, Fondo y Reparaciones",SI,16,5,"13, 20, 22, 32, 33",seriec_526.pdf,seriec_526.md
+Serie C No. 527,527,C,CASO HUILCAMÁN PAILLAMA Y OTROS VS. CHILE,,Fondo y Reparaciones,SI,11,8,"7, 11, 14, 16, 25, 26, 32, 37",seriec_527.pdf,seriec_527.md
+Serie C No. 528,528,C,CASO MEZA VS. ECUADOR,2023,Fondo y Reparaciones,NO,0,0,,seriec_528.pdf,seriec_528.md
+Serie C No. 529,529,C,CASO UBATÉ Y BOGOTÁ VS COLOMBIA,,Fondo y Reparaciones,SI,17,4,"3, 6, 15, 32",seriec_529.pdf,seriec_529.md
+Serie C No. 530,530,C,CASO PUEBLO INDÍGENA U’WA Y SUS MIEMBROS VS. COLOMBIA,,Fondo y Reparaciones,SI,46,7,"11, 16, 20, 22, 25, 32, 43",seriec_530.pdf,seriec_530.md
+Serie C No. 531,531,C,CASO LEITE DE SOUZA Y OTROS VS. BRASIL,,Fondo y Reparaciones,SI,81,9,"5, 6, 10, 14, 15, 16, 32, 33, 36",seriec_531.pdf,seriec_531.md
+Serie C No. 532,532,C,CASO GONZÁLEZ MÉNDEZ Y OTROS VS. MÉXICO,,Fondo y Reparaciones,SI,10,3,"6, 15, 32",seriec_532.pdf,seriec_532.md
+Serie C No. 533,533,C,CASO REYES MANTILLA Y OTROS VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"8, 26, 32",seriec_533.pdf,seriec_533.md
+Serie C No. 534,534,C,CASO HIDALGO Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,6,3,"9, 10, 21",seriec_534.pdf,seriec_534.md
+Serie C No. 535,535,C,CASO TABARES TORO Y OTROS VS. COLOMBIA,2023,Fondo y Reparaciones,SI,8,3,"6, 10, 32",seriec_535.pdf,seriec_535.md
+Serie C No. 536,536,C,CASO PÉREZ LUCAS Y OTROS VS. GUATEMALA,,Fondo y Reparaciones,SI,22,5,"3, 6, 11, 15, 32",seriec_536.pdf,seriec_536.md
+Serie C No. 537,537,C,CASO PUEBLOS INDÍGENAS TAGAERI Y TAROMENANE VS. ECUADOR,,Excepciones Preliminares,SI,51,8,"3, 8, 11, 12, 22, 26, 32, 43",seriec_537.pdf,seriec_537.md
+Serie C No. 538,538,C,CASO GALETOVIC SAPUNAR Y OTROS VS. CHILE,,Fondo y Reparaciones,SI,6,4,"13, 15, 26, 33",seriec_538.pdf,seriec_538.md
+Serie C No. 539,539,C,CASO DOS SANTOS NASCIMENTO Y FERREIRA GOMES VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"7, 22, 32",seriec_539.pdf,seriec_539.md
+Serie C No. 540,540,C,CASO AGUAS ACOSTA Y OTROS VS. ECUADOR,,Fondo y Reparaciones,SI,4,1,25,seriec_540.pdf,seriec_540.md
+Serie C No. 541,541,C,CASO CAPRILES VS. VENEZUELA,,Fondo y Reparaciones,SI,18,5,"13, 16, 20, 26, 32",seriec_541.pdf,seriec_541.md
+Serie C No. 542,542,C,CASO TAVARES PEREIRA Y OTROS VS. BRASIL,2023,"Excepciones Preliminares, Fondo y Reparaciones",SI,82,7,"16, 25, 28, 32, 33, 36, 37",seriec_542.pdf,seriec_542.md
+Serie C No. 543,543,C,CASO GADEA MANTILLA VS. NICARAGUA,,Fondo y Reparaciones,SI,13,4,"12, 20, 26, 32",seriec_543.pdf,seriec_543.md
+Serie C No. 544,544,C,CASO MIEMBROS DE LA CORPORACIÓN COLECTIVO DE ABOGADOS,2023,"Excepciones Preliminares, Fondo y Reparaciones",SI,39,14,"3, 4, 7, 10, 13, 15, 16, 21, 23, 25, 26, 30, 32, 33",seriec_544.pdf,seriec_544.md
+Serie C No. 545,545,C,CASO MUNIZ DA SILVA Y OTROS VS. BRASIL,,Fondo y Reparaciones,SI,73,4,"6, 15, 32, 36",seriec_545.pdf,seriec_545.md
+Serie C No. 546,546,C,CASO PERALTA ARMIJOS VS. ECUADOR,,"Excepciones Preliminares, Fondo y Reparaciones",SI,8,3,"7, 22, 32",seriec_546.pdf,seriec_546.md
+Serie C No. 547,547,C,CASO ADOLESCENTES RECLUIDOS EN CENTROS DE DETENCIÓN E,,Fondo y Reparaciones,SI,31,4,"9, 22, 32, 43",seriec_547.pdf,seriec_547.md
+Serie C No. 548,548,C,CASO COMUNIDADES QUILOMBOLAS DE ALCÂNTARA VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,106,9,"3, 11, 20, 21, 22, 26, 32, 36, 43",seriec_548.pdf,seriec_548.md
+Serie C No. 549,549,C,CASO BEATRIZ1,2023,Fondo y Reparaciones,SI,27,5,"10, 18, 22, 28, 32",seriec_549.pdf,seriec_549.md
+Serie C No. 550,550,C,CASO CARRIÓN GONZÁLEZ Y OTROS VS. NICARAGUA,,Fondo y Reparaciones,SI,7,3,"3, 12, 32",seriec_550.pdf,seriec_550.md
+Serie C No. 551,551,C,CASO CUÉLLAR SANDOVAL Y OTROS VS. EL SALVADOR,2024,Fondo y Reparaciones,SI,69,7,"6, 10, 13, 15, 18, 21, 32",seriec_551.pdf,seriec_551.md
+Serie C No. 552,552,C,CASO DA SILVA Y OTROS VS. BRASIL,,Fondo y Reparaciones,SI,195,10,"5, 6, 14, 15, 19, 21, 22, 32, 36, 37",seriec_552.pdf,seriec_552.md
+Serie C No. 553,553,C,CASO GATTASS SAHIH VS. ECUADOR,,Fondo y Reparaciones,SI,7,3,"2, 12, 32",seriec_553.pdf,seriec_553.md
+Serie C No. 554,554,C,CASO PÉREZ LUCAS Y OTROS VS. GUATEMALA,2024,Fondo y Reparaciones,SI,27,5,"3, 6, 11, 15, 32",seriec_554.pdf,seriec_554.md
+Serie C No. 555,555,C,CASO YANGALI IPARRAGUIRRE VS. PERÚ,2024,"Excepciones Preliminares, Fondo y Reparaciones",SI,6,2,"13, 33",seriec_555.pdf,seriec_555.md
+Serie C No. 556,556,C,CASO LYNN VS. ARGENTINA,,Fondo y Reparaciones,NO,0,0,,seriec_556.pdf,seriec_556.md
+Serie C No. 557,557,C,CASO RODRÍGUEZ PIGHI Y OTROS VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_557.pdf,seriec_557.md
+Serie C No. 558,558,C,CASO LEITE DE SOUZA Y OTROS VS. BRASIL,2024,Fondo y Reparaciones,SI,84,9,"5, 6, 10, 14, 15, 16, 32, 33, 36",seriec_558.pdf,seriec_558.md
+Serie C No. 559,559,C,CASO REYES MANTILLA Y OTROS VS. ECUADOR,2024,"Excepciones Preliminares, Fondo y Reparaciones",SI,4,3,"8, 26, 32",seriec_559.pdf,seriec_559.md
+Serie C No. 560,560,C,CASO HABITANTES DE LA OROYA VS. PERÚ,2023,"Excepciones Preliminares, Fondo y Reparaciones",SI,89,11,"5, 10, 13, 16, 21, 22, 26, 28, 32, 33, 43",seriec_560.pdf,seriec_560.md
+Serie C No. 561,561,C,"CASO LEITE, PERES CRISPIM Y OTROS VS. BRASIL*",,"Excepciones Preliminares, Fondo y Reparaciones",SI,46,1,36,seriec_561.pdf,seriec_561.md
+Serie C No. 562,562,C,CASO CHIRINOS SALAMANCA Y OTROS VS. VENEZUELA,2025,Excepciones Preliminares,NO,0,0,,seriec_562.pdf,seriec_562.md
+Serie C No. 563,563,C,CASO GARCÍA ANDRADE Y OTROS,,Fondo y Reparaciones,NO,0,0,,seriec_563.pdf,seriec_563.md
+Serie C No. 564,564,C,"CASO ZAMBRANO, RODRÍGUEZ Y OTROS VS. ARGENTINA",,Fondo y Reparaciones,NO,0,0,,seriec_564.pdf,seriec_564.md
+Serie C No. 565,565,C,CASO GALDEANO IBÁÑEZ VS. NICARAGUA,,Fondo,NO,0,0,,seriec_565.pdf,seriec_565.md
+Serie C No. 566,566,C,CASO SILVA REYES Y OTROS VS. NICARAGUA,,Fondo y Reparaciones,NO,0,0,,seriec_566.pdf,seriec_566.md
+Serie C No. 567,567,C,CASO ASCENCIO ROSARIO Y OTROS VS. MÉXICO,2025,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_567.pdf,seriec_567.md
+Serie C No. 568,568,C,CASO LEONELA ZELAYA Y OTRA VS. HONDURAS,,Fondo y Reparaciones,NO,0,0,,seriec_568.pdf,seriec_568.md
+Serie C No. 569,569,C,CASO ZAPATA VS. COLOMBIA,,Fondo y Reparaciones,SI,10,3,"16, 20, 21",seriec_569.pdf,seriec_569.md
+Serie C No. 570,570,C,CASO HERNÁNDEZ NORAMBUENA VS. BRASIL,2025,Fondo y Reparaciones,SI,27,1,36,seriec_570.pdf,seriec_570.md
+Serie C No. 571,571,C,CASO GUEVARA RODRÍGUEZ Y OTROS VS. VENEZUELA,,Fondo y Reparaciones,NO,0,0,,seriec_571.pdf,seriec_571.md
+Serie C No. 572,572,C,CASO PUEBLO INDÍGENA U’WA Y SUS MIEMBROS VS. COLOMBIA,2024,Fondo y Reparaciones,SI,3,3,"11, 22, 43",seriec_572.pdf,seriec_572.md
+Serie C No. 573,573,C,CASO MIEMBROS DEL SINDICATO ÚNICO DE TRABAJADORES DE ECASA,2024,"Excepciones Preliminares, Fondo y Reparaciones",SI,18,5,"13, 20, 22, 32, 33",seriec_573.pdf,seriec_573.md
+Serie C No. 574,574,C,CASO ASOCIACIÓN CIVIL MEMORIA ACTIVA VS. ARGENTINA,2024,Fondo y Reparaciones,SI,30,6,"10, 13, 16, 21, 26, 32",seriec_574.pdf,seriec_574.md
+Serie C No. 575,575,C,CASO PERALTA ARMIJOS VS. ECUADOR,2024,"Excepciones Preliminares, Fondo y Reparaciones",SI,13,3,"7, 22, 32",seriec_575.pdf,seriec_575.md
+Serie C No. 576,576,C,CASO COMUNIDAD GARÍFUNA DE CAYOS COCHINOS Y SUS MIEMBROS,,Fondo y Reparaciones,NO,0,0,,seriec_576.pdf,seriec_576.md
+Serie C No. 577,577,C,CASO H.R.P.* Y OTROS VS. GUATEMALA,,Fondo y Reparaciones,NO,0,0,,seriec_577.pdf,seriec_577.md
+Serie C No. 578,578,C,CASO CLEY MENDES Y OTROS (CHACINA DO TAPANÃ) VS. BRASIL,,"Excepciones Preliminares, Fondo y Reparaciones",SI,48,1,36,seriec_578.pdf,seriec_578.md
+Serie C No. 579,579,C,CASO RAMOS DURAND Y OTROS VS. PERÚ,,Fondo y Reparaciones,NO,0,0,,seriec_579.pdf,seriec_579.md
+Serie C No. 580,580,C,CASO IGLESIAS Y OTROS VS. ARGENTINA,,Fondo y Reparaciones,NO,0,0,,seriec_580.pdf,seriec_580.md
+Serie C No. 581,581,C,CASO PARADA SÁNCHEZ VS. VENEZUELA,2025,Excepciones Preliminares,NO,0,0,,seriec_581.pdf,seriec_581.md
+Serie C No. 582,582,C,CASO LARES RANGEL Y OTROS VS. VENEZUELA,2025,Excepciones Preliminares,NO,0,0,,seriec_582.pdf,seriec_582.md
+Serie C No. 583,583,C,CASO PÉREZ Y OTROS (MASACRE DE EL JUNQUITO) VS. VENEZUELA,2025,Excepciones Preliminares,SI,247,39,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43",seriec_583.pdf,seriec_583.md
+Serie C No. 584,584,C,CASO GRAFFE HENRÍQUEZ VS. VENEZUELA,2025,Excepciones Preliminares,NO,0,0,,seriec_584.pdf,seriec_584.md
+Serie C No. 585,585,C,CASO RONDÓN GALLARDO VS. VENEZUELA,2025,Excepciones Preliminares,NO,0,0,,seriec_585.pdf,seriec_585.md
+Serie C No. 586,586,C,CASO CUADRA BRAVO VS. PERÚ,,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_586.pdf,seriec_586.md
+Serie C No. 587,587,C,CASO MANAURE FLORES Y OTRA VS. VENEZUELA,2025,Excepciones Preliminares,NO,0,0,,seriec_587.pdf,seriec_587.md
+Serie C No. 588,588,C,CASO CHAVARRÍA MORALES Y OTROS VS. NICARAGUA,,Fondo y Reparaciones,NO,0,0,,seriec_588.pdf,seriec_588.md
+Serie C No. 589,589,C,CASO FIALLOS NAVARRO VS. NICARAGUA,,Fondo y Reparaciones,NO,0,0,,seriec_589.pdf,seriec_589.md
+Serie C No. 590,590,C,CASO BRAVO GARVICH Y OTROS,,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_590.pdf,seriec_590.md
+Serie C No. 591,591,C,CASO PURACAL Y OTROS VS. NICARAGUA,,Fondo y Reparaciones,NO,0,0,,seriec_591.pdf,seriec_591.md
+Serie C No. 592,592,C,CASO ROJAS RIERA Y OTRA VS. VENEZUELA,,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_592.pdf,seriec_592.md
+Serie C No. 593,593,C,CASO REVILLA SOTO VS. VENEZUELA,2026,Excepciones Preliminares,NO,0,0,,seriec_593.pdf,seriec_593.md
+Serie C No. 594,594,C,CASO NAVARRO LÓPEZ Y OTROS VS. VENEZUELA,2026,Excepciones Preliminares,NO,0,0,,seriec_594.pdf,seriec_594.md
+Serie C No. 595,595,C,CASO YGARZA Y OTROS VS. VENEZUELA,2026,Excepciones Preliminares,NO,0,0,,seriec_595.pdf,seriec_595.md
+Serie C No. 596,596,C,CASO LÓPEZ DE BELVA Y OTRO VS. ARGENTINA,,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_596.pdf,seriec_596.md
+Serie C No. 598,598,C,CASO RODRÍGUEZ PIGHI Y OTROS VS. PERÚ,2025,"Excepciones Preliminares, Fondo y Reparaciones",NO,0,0,,seriec_598.pdf,seriec_598.md
+Serie A OC-2,2,A,OPINIÓN CONSULTIVA OC-2/82,1982,Opinión Consultiva,SI,5,3,"33, 38, 41",seriea_02.pdf,seriea_02.md
+Serie A OC-3,3,A,OPINIÓN CONSULTIVA OC-3/83,,Opinión Consultiva,SI,8,3,"1, 34, 41",seriea_03.pdf,seriea_03.md
+Serie A OC-4,4,A,OPINIÓN CONSULTIVA OC-4/84,,Opinión Consultiva,SI,18,3,"4, 14, 41",seriea_04.pdf,seriea_04.md
+Serie A OC-5,5,A,OPINIÓN CONSULTIVA OC-5/85,,Opinión Consultiva,SI,59,8,"16, 23, 25, 26, 30, 31, 40, 41",seriea_05.pdf,seriea_05.md
+Serie A OC-6,6,A,OPINIÓN CONSULTIVA OC-6/86,,Opinión Consultiva,SI,15,5,"9, 25, 26, 29, 38",seriea_06.pdf,seriea_06.md
+Serie A OC-7,7,A,OPINIÓN CONSULTIVA OC-7/86,1985,Opinión Consultiva,SI,9,2,"38, 41",seriea_07.pdf,seriea_07.md
+Serie A OC-8,8,A,OPINIÓN CONSULTIVA OC-8/87,,Opinión Consultiva,SI,21,7,"8, 9, 13, 25, 26, 37, 38",seriea_08.pdf,seriea_08.md
+Serie A OC-9,9,A,OPINIÓN CONSULTIVA OC-9/87,,Opinión Consultiva,SI,21,6,"12, 13, 25, 26, 38, 40",seriea_09.pdf,seriea_09.md
+Serie A OC-10,10,A,OPINIÓN CONSULTIVA OC-10/89,,Opinión Consultiva,SI,2,2,"19, 22",seriea_10.pdf,seriea_10.md
+Serie A OC-11,11,A,OPINIÓN CONSULTIVA OC-11/90,,Opinión Consultiva,SI,10,2,"12, 14",seriea_11.pdf,seriea_11.md
+Serie A OC-12,12,A,OPINIÓN CONSULTIVA OC-12/91,,Opinión Consultiva,SI,4,1,41,seriea_12.pdf,seriea_12.md
+Serie A OC-13,13,A,OPINIÓN CONSULTIVA OC-13/93,,Opinión Consultiva,SI,5,2,"27, 38",seriea_13.pdf,seriea_13.md
+Serie A OC-14,14,A,OPINIÓN CONSULTIVA OC-14/94,,Opinión Consultiva,SI,6,4,"1, 33, 34, 35",seriea_14.pdf,seriea_14.md
+Serie A OC-15,15,A,OPINIÓN CONSULTIVA OC-15/97,,Opinión Consultiva,NO,0,0,,seriea_15.pdf,seriea_15.md
+Serie A OC-16,16,A,OPINIÓN CONSULTIVA OC-16/99,,Opinión Consultiva,SI,10,4,"1, 2, 12, 24",seriea_16.pdf,seriea_16.md
+Serie A OC-17,17,A,OPINIÓN CONSULTIVA OC-17/2002,,Opinión Consultiva,SI,35,6,"5, 8, 14, 30, 38, 40",seriea_17.pdf,seriea_17.md
+Serie A OC-18,18,A,OPINIÓN CONSULTIVA OC-18/03,,Opinión Consultiva,SI,31,7,"2, 8, 12, 14, 24, 25, 29",seriea_18.pdf,seriea_18.md
+Serie A OC-20,20,A,OPINIÓN CONSULTIVA OC-20/09,2009,Opinión Consultiva,NO,0,0,,seriea_20.pdf,seriea_20.md
+Serie A OC-21,21,A,OPINIÓN CONSULTIVA OC-21/14,,Opinión Consultiva,SI,198,11,"2, 5, 7, 8, 9, 10, 26, 31, 38, 40, 43",seriea_21.pdf,seriea_21.md
+Serie A OC-22,22,A,OPINIÓN CONSULTIVA OC-22/16,,Opinión Consultiva,SI,22,4,"7, 11, 22, 27",seriea_22.pdf,seriea_22.md
+Serie A OC-23,23,A,OPINIÓN CONSULTIVA OC-23/17,,Opinión Consultiva,SI,22,6,"11, 16, 22, 26, 41, 43",seriea_23.pdf,seriea_23.md
+Serie A OC-24,24,A,OPINIÓN CONSULTIVA OC-24/17,,Opinión Consultiva,SI,86,6,"5, 14, 19, 29, 32, 41",seriea_24.pdf,seriea_24.md
+Serie A OC-25,25,A,OPINIÓN CONSULTIVA OC-25/18,,Opinión Consultiva,SI,12,2,"2, 7",seriea_25.pdf,seriea_25.md
+Serie A OC-26,26,A,OPINIÓN CONSULTIVA OC-26/20,,Opinión Consultiva,NO,0,0,,seriea_26.pdf,seriea_26.md
+Serie A OC-27,27,A,OPINIÓN CONSULTIVA OC-27/21,,Opinión Consultiva,SI,36,5,"4, 14, 16, 25, 26",seriea_27.pdf,seriea_27.md
+Serie A OC-28,28,A,OPINIÓN CONSULTIVA OC-28/21,,Opinión Consultiva,SI,25,6,"13, 20, 26, 32, 37, 40",seriea_28.pdf,seriea_28.md
+Serie A OC-29,29,A,OPINIÓN CONSULTIVA OC-29/22,,Opinión Consultiva,SI,86,9,"4, 5, 9, 11, 14, 15, 19, 28, 42",seriea_29.pdf,seriea_29.md
+Serie A OC-30,30,A,OPINIÓN CONSULTIVA OC-30/25,,Opinión Consultiva,NO,0,0,,seriea_30.pdf,seriea_30.md
+Serie A OC-31,31,A,OPINIÓN CONSULTIVA OC-31/25,,Opinión Consultiva,SI,4,2,"22, 28",seriea_31.pdf,seriea_31.md
+Serie A OC-32,32,A,OPINIÓN CONSULTIVA OC-32/25,,Opinión Consultiva,SI,165,3,"22, 26, 43",seriea_32.pdf,seriea_32.md

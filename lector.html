@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lector de Sentencias | Corte Interamericana de Derechos Humanos</title>
+  <!-- Tailwind CSS CDN para estilos -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Marked JS local para renderizado offline de Markdown -->
+  <script src="marked.min.js"></script>
+  <style>
+    /* Temas de Lectura */
+    body.theme-light {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --accent-color: #2563eb;
+      --quote-bg: #eff6ff;
+      --quote-border: #3b82f6;
+    }
+    body.theme-sepia {
+      --bg-page: #f4ecd8;
+      --bg-surface: #fbf7ee;
+      --text-main: #433422;
+      --text-muted: #796651;
+      --border-color: #e5d8be;
+      --accent-color: #935610;
+      --quote-bg: #eedfc2;
+      --quote-border: #b87b28;
+    }
+    body.theme-dark {
+      --bg-page: #0b0f19;
+      --bg-surface: #111827;
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border-color: #1f2937;
+      --accent-color: #38bdf8;
+      --quote-bg: #1e293b;
+      --quote-border: #0ea5e9;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    /* Fuentes */
+    .font-serif-legal {
+      font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+    }
+    .font-sans-legal {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    /* Estilos del contenido renderizado */
+    .prose-legal h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      line-height: 1.3;
+      color: var(--text-main);
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 0.5rem;
+    }
+    .prose-legal h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-top: 2.2rem;
+      margin-bottom: 0.85rem;
+      line-height: 1.35;
+      color: var(--text-main);
+    }
+    .prose-legal h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-top: 1.75rem;
+      margin-bottom: 0.65rem;
+      color: var(--text-main);
+    }
+    .prose-legal h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+    .prose-legal p {
+      margin-top: 0.85rem;
+      margin-bottom: 0.85rem;
+      line-height: 1.8;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+    .prose-legal blockquote {
+      margin: 1.25rem 0;
+      padding: 0.75rem 1.25rem;
+      background-color: var(--quote-bg);
+      border-left: 4px solid var(--quote-border);
+      border-radius: 0 0.5rem 0.5rem 0;
+      font-style: italic;
+    }
+    .prose-legal blockquote p {
+      margin: 0.4rem 0;
+    }
+    .prose-legal ul {
+      list-style-type: disc;
+      padding-left: 1.5rem;
+      margin: 0.75rem 0;
+    }
+    .prose-legal ol {
+      list-style-type: decimal;
+      padding-left: 1.5rem;
+      margin: 0.75rem 0;
+    }
+    .prose-legal li {
+      margin-top: 0.35rem;
+      margin-bottom: 0.35rem;
+      line-height: 1.7;
+    }
+    .prose-legal table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.9em;
+    }
+    .prose-legal th, .prose-legal td {
+      border: 1px solid var(--border-color);
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+    }
+    .prose-legal th {
+      background-color: rgba(0,0,0,0.03);
+      font-weight: 700;
+    }
+    .prose-legal hr {
+      border: 0;
+      border-top: 1px solid var(--border-color);
+      margin: 2rem 0;
+    }
+
+    /* Scrollbar */
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background-color: rgba(150, 150, 150, 0.3);
+      border-radius: 4px;
+    }
+
+    /* Barra de progreso de lectura */
+    #readingProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background-color: #2563eb;
+      z-index: 60;
+      width: 0%;
+      transition: width 0.1s;
+    }
+
+    /* Estilos para impresión en papel */
+    @media print {
+      #toolbar, #tocSidebar, #btnBackPortal, #readingProgress {
+        display: none !important;
+      }
+      body {
+        background: white !important;
+        color: black !important;
+        font-size: 11pt !important;
+      }
+      #docContainer {
+        max-width: 100% !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+      .prose-legal p {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+  </style>
+</head>
+<body class="theme-light font-serif-legal min-h-screen flex flex-col">
+
+  <!-- Barra de Progreso de Lectura -->
+  <div id="readingProgress"></div>
+
+  <!-- Barra de Herramientas Superior (Sticky) -->
+  <header id="toolbar" class="sticky top-0 z-50 backdrop-blur-md bg-white/90 border-b border-slate-200 transition-colors shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      
+      <!-- Izquierda: Botón Volver y Título -->
+      <div class="flex items-center space-x-3 min-w-0">
+        <a id="btnBackPortal" href="index.html" class="p-2 rounded-xl text-slate-600 hover:text-blue-600 hover:bg-slate-100 transition-colors shrink-0" title="Volver al Portal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+        </a>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <span id="headerBadge" class="bg-blue-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-2xs">Cargando...</span>
+            <span id="headerDate" class="text-xs text-slate-400 hidden sm:inline"></span>
+          </div>
+          <h1 id="headerTitle" class="text-xs sm:text-sm font-bold text-slate-900 truncate max-w-md">Lector de Jurisprudencia</h1>
+        </div>
+      </div>
+
+      <!-- Derecha: Controles de Lectura -->
+      <div class="flex items-center space-x-1 sm:space-x-2 shrink-0">
+        
+        <!-- Toggle Índice / Tabla de Contenidos -->
+        <button onclick="toggleToc()" id="btnToc" class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 text-xs font-semibold flex items-center gap-1 transition-colors" title="Tabla de contenidos">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7"></path></svg>
+          <span class="hidden md:inline">Índice</span>
+        </button>
+
+        <div class="h-5 w-px bg-slate-200 hidden sm:block"></div>
+
+        <!-- Selector de Tipografía (Serif / Sans) -->
+        <button onclick="toggleFontFamily()" id="btnFontFamily" class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 text-xs font-bold transition-colors" title="Cambiar tipografía (Serif / Sans)">
+          <span id="fontFamilyLabel">Serif</span>
+        </button>
+
+        <!-- Selector de Tamaño de Fuente -->
+        <div class="flex items-center bg-slate-100 rounded-xl p-0.5 border border-slate-200 text-xs">
+          <button onclick="adjustFontSize(-1)" class="px-2 py-1 hover:bg-white rounded-lg font-bold text-slate-700" title="Reducir letra">A-</button>
+          <span id="fontSizeDisplay" class="px-1.5 font-semibold text-[11px] text-slate-500">16</span>
+          <button onclick="adjustFontSize(1)" class="px-2 py-1 hover:bg-white rounded-lg font-bold text-slate-700" title="Aumentar letra">A+</button>
+        </div>
+
+        <!-- Selector de Tema (Claro / Sepia / Oscuro) -->
+        <div class="flex items-center bg-slate-100 rounded-xl p-0.5 border border-slate-200">
+          <button onclick="setTheme('light')" id="themeBtnLight" class="p-1.5 rounded-lg bg-white shadow-2xs text-amber-500" title="Modo Claro">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path></svg>
+          </button>
+          <button onclick="setTheme('sepia')" id="themeBtnSepia" class="p-1.5 rounded-lg text-amber-800 hover:bg-amber-100/50" title="Modo Sepia (Lectura Editorial)">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"></path></svg>
+          </button>
+          <button onclick="setTheme('dark')" id="themeBtnDark" class="p-1.5 rounded-lg text-slate-500 hover:text-slate-800" title="Modo Oscuro">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+          </button>
+        </div>
+
+        <!-- Ancho de Lectura -->
+        <button onclick="toggleWidth()" id="btnWidth" class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 text-xs font-semibold hidden lg:flex items-center gap-1" title="Alternar ancho de lectura (Cómodo / Amplio)">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"></path></svg>
+        </button>
+
+        <!-- Botón Imprimir -->
+        <button onclick="window.print()" class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 text-xs font-semibold" title="Imprimir texto">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4H7v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Contenedor Principal de Lectura y Sidebar -->
+  <div class="flex-1 flex max-w-7xl w-full mx-auto relative">
+    
+    <!-- Sidebar / Drawer de Tabla de Contenidos -->
+    <aside id="tocSidebar" class="hidden fixed lg:sticky top-16 left-0 z-40 w-72 h-[calc(100vh-4rem)] p-4 overflow-y-auto border-r border-slate-200 bg-white/95 backdrop-blur-md shadow-lg lg:shadow-none custom-scrollbar">
+      <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+        <h3 class="font-bold text-xs uppercase tracking-wider text-slate-500">Índice del Documento</h3>
+        <button onclick="toggleToc()" class="text-slate-400 hover:text-slate-700 p-1 lg:hidden">&times;</button>
+      </div>
+      <nav id="tocList" class="space-y-1 text-xs">
+        <div class="text-slate-400 italic">Generando índice...</div>
+      </nav>
+    </aside>
+
+    <!-- Lienzo Central de Lectura -->
+    <main class="flex-1 px-4 sm:px-8 py-8 flex justify-center">
+      <article id="docContainer" class="w-full max-w-3xl transition-all bg-white rounded-3xl p-6 sm:p-12 shadow-sm border border-slate-200/80">
+        
+        <!-- Encabezado Institucional del Documento -->
+        <header id="docHeader" class="mb-10 pb-8 border-b border-slate-200 space-y-4">
+          <div class="text-center space-y-2">
+            <div class="text-[11px] uppercase tracking-widest font-black text-blue-800" id="docTribunal">
+              Corte Interamericana de Derechos Humanos
+            </div>
+            <h1 id="docMainTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+              Cargando documento...
+            </h1>
+            <div id="docSubtitle" class="text-sm text-slate-500 font-medium"></div>
+          </div>
+
+          <!-- Ficha de Metadatos del Documento -->
+          <div id="docMetaGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200 text-xs">
+            <div>
+              <div class="text-slate-400">Serie y Número:</div>
+              <div id="metaSerie" class="font-bold text-slate-800 mt-0.5">-</div>
+            </div>
+            <div>
+              <div class="text-slate-400">Fecha Oficial:</div>
+              <div id="metaFecha" class="font-bold text-slate-800 mt-0.5">-</div>
+            </div>
+            <div>
+              <div class="text-slate-400">Extensión:</div>
+              <div id="metaPaginas" class="font-bold text-slate-800 mt-0.5">-</div>
+            </div>
+            <div>
+              <div class="text-slate-400">Estado / Tipo:</div>
+              <div id="metaTipo" class="font-bold text-blue-600 mt-0.5">-</div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Contenedor del Cuerpo de Texto -->
+        <div id="docBody" class="prose-legal text-base">
+          <div class="py-16 text-center text-slate-400 space-y-3">
+            <svg class="w-10 h-10 mx-auto animate-spin text-blue-600" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+            <p class="font-medium text-sm">Cargando texto formateado...</p>
+          </div>
+        </div>
+
+      </article>
+    </main>
+
+  </div>
+
+  <!-- Script del Lector -->
+  <script>
+    // Variables de configuración de lectura
+    let currentTheme = localStorage.getItem('corteidh_theme') || 'light';
+    let currentFontFamily = localStorage.getItem('corteidh_font') || 'serif';
+    let currentFontSize = parseInt(localStorage.getItem('corteidh_fontsize') || '16', 10);
+    let isWidthExpanded = false;
+    let isTocOpen = false;
+
+    // Inicializar controles
+    document.addEventListener('DOMContentLoaded', () => {
+      applyTheme(currentTheme);
+      applyFontFamily(currentFontFamily);
+      applyFontSize(currentFontSize);
+      
+      // Obtener el ID del documento desde los parámetros URL
+      const params = new URLSearchParams(window.location.search);
+      const docKey = params.get('doc');
+
+      if (!docKey) {
+        showError('No se especificó ningún documento para lectura.', 'Regresa al portal y selecciona una sentencia o cuadernillo.');
+        return;
+      }
+
+      loadDocument(docKey);
+    });
+
+    // Cargar dinámicamente el documento en formato JS sin CORS
+    function loadDocument(docKey) {
+      const script = document.createElement('script');
+      script.src = `textos_js/${docKey}.js`;
+      
+      script.onload = () => {
+        if (typeof window.__DOC_CONTENT === 'string') {
+          renderDocument(window.__DOC_CONTENT, docKey);
+        } else {
+          showError('El documento no pudo ser cargado.', 'Verifica que el archivo exista en la base de datos local.');
+        }
+      };
+
+      script.onerror = () => {
+        showError('Archivo de texto no encontrado.', `No se encontró el texto formateado para la clave: ${docKey}.`);
+      };
+
+      document.head.appendChild(script);
+    }
+
+    // Renderizar Frontmatter y Markdown
+    function renderDocument(rawMd, docKey) {
+      let meta = {};
+      let bodyMd = rawMd;
+
+      // Extraer Frontmatter YAML si existe
+      if (rawMd.startsWith('---')) {
+        const parts = rawMd.split('---');
+        if (parts.length >= 3) {
+          const yamlLines = parts[1].split('\n');
+          yamlLines.forEach(line => {
+            const colonIdx = line.indexOf(':');
+            if (colonIdx > -1) {
+              const k = line.slice(0, colonIdx).trim();
+              let v = line.slice(colonIdx + 1).trim();
+              if (v.startsWith('"') && v.endsWith('"')) v = v.slice(1, -1);
+              if (v.startsWith("'") && v.endsWith("'")) v = v.slice(1, -1);
+              meta[k] = v;
+            }
+          });
+          bodyMd = parts.slice(2).join('---').trim();
+        }
+      }
+
+      // Actualizar Metadatos del Documento
+      const title = meta.caso || meta.tema || meta.titulo || docKey;
+      const serie = meta.serie || (meta.numero ? `Número ${meta.numero}` : 'Oficial');
+      const fecha = meta.fecha || 'Sin fecha registrada';
+      const paginas = meta.paginas ? `${meta.paginas} págs.` : 'Completo';
+      const tribunal = meta.tribunal || 'Corte Interamericana de Derechos Humanos';
+
+      document.title = `${title} | Lector Corte IDH`;
+      document.getElementById('headerBadge').textContent = serie;
+      document.getElementById('headerTitle').textContent = title;
+      document.getElementById('headerDate').textContent = fecha;
+
+      document.getElementById('docTribunal').textContent = tribunal;
+      document.getElementById('docMainTitle').textContent = title;
+      document.getElementById('docSubtitle').textContent = meta.subtitulo || (meta.tipo ? `Documento Oficial: ${meta.tipo}` : '');
+
+      document.getElementById('metaSerie').textContent = serie;
+      document.getElementById('metaFecha').textContent = fecha;
+      document.getElementById('metaPaginas').textContent = paginas;
+      document.getElementById('metaTipo').textContent = meta.tipo || 'Sentencia';
+
+      // Parsear Markdown con Marked
+      if (window.marked && typeof window.marked.parse === 'function') {
+        marked.setOptions({
+          gfm: true,
+          breaks: false
+        });
+        const html = marked.parse(bodyMd);
+        const bodyEl = document.getElementById('docBody');
+        bodyEl.innerHTML = html;
+
+        // Generar Índice (Tabla de Contenidos)
+        generateTableOfContents(bodyEl);
+      } else {
+        document.getElementById('docBody').innerHTML = `<pre class="whitespace-pre-wrap font-sans text-sm">${bodyMd}</pre>`;
+      }
+    }
+
+    // Generar Tabla de Contenidos a partir de los encabezados
+    function generateTableOfContents(container) {
+      const headings = container.querySelectorAll('h1, h2, h3');
+      const tocList = document.getElementById('tocList');
+      tocList.innerHTML = '';
+
+      if (headings.length === 0) {
+        tocList.innerHTML = '<div class="text-slate-400 italic">No hay secciones detectadas.</div>';
+        return;
+      }
+
+      headings.forEach((h, index) => {
+        const id = `sec-${index}`;
+        h.id = id;
+
+        const link = document.createElement('a');
+        link.href = `#${id}`;
+        link.className = 'block py-1 px-2 rounded-lg text-slate-600 hover:text-blue-600 hover:bg-slate-100 transition-colors truncate';
+
+        const tag = h.tagName.toLowerCase();
+        if (tag === 'h1') link.classList.add('font-bold', 'text-slate-900');
+        else if (tag === 'h2') link.classList.add('pl-3', 'font-medium');
+        else if (tag === 'h3') link.classList.add('pl-6', 'text-slate-500', 'text-[11px]');
+
+        link.textContent = h.textContent.trim();
+        link.onclick = (e) => {
+          e.preventDefault();
+          h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (window.innerWidth < 1024) toggleToc();
+        };
+
+        tocList.appendChild(link);
+      });
+    }
+
+    function toggleToc() {
+      const sidebar = document.getElementById('tocSidebar');
+      isTocOpen = !isTocOpen;
+      if (isTocOpen) {
+        sidebar.classList.remove('hidden');
+      } else {
+        sidebar.classList.add('hidden');
+      }
+    }
+
+    // Controles de Temas
+    function setTheme(theme) {
+      currentTheme = theme;
+      localStorage.setItem('corteidh_theme', theme);
+      applyTheme(theme);
+    }
+
+    function applyTheme(theme) {
+      document.body.classList.remove('theme-light', 'theme-sepia', 'theme-dark');
+      document.body.classList.add(`theme-${theme}`);
+
+      document.getElementById('themeBtnLight').className = `p-1.5 rounded-lg ${theme === 'light' ? 'bg-white shadow-2xs text-amber-500' : 'text-slate-400'}`;
+      document.getElementById('themeBtnSepia').className = `p-1.5 rounded-lg ${theme === 'sepia' ? 'bg-white shadow-2xs text-amber-800' : 'text-slate-400'}`;
+      document.getElementById('themeBtnDark').className = `p-1.5 rounded-lg ${theme === 'dark' ? 'bg-slate-800 text-sky-400' : 'text-slate-400'}`;
+    }
+
+    // Controles de Tipografía
+    function toggleFontFamily() {
+      currentFontFamily = currentFontFamily === 'serif' ? 'sans' : 'serif';
+      localStorage.setItem('corteidh_font', currentFontFamily);
+      applyFontFamily(currentFontFamily);
+    }
+
+    function applyFontFamily(font) {
+      const body = document.body;
+      const label = document.getElementById('fontFamilyLabel');
+      if (font === 'serif') {
+        body.classList.remove('font-sans-legal');
+        body.classList.add('font-serif-legal');
+        label.textContent = 'Serif';
+      } else {
+        body.classList.remove('font-serif-legal');
+        body.classList.add('font-sans-legal');
+        label.textContent = 'Sans';
+      }
+    }
+
+    // Tamaño de fuente
+    function adjustFontSize(delta) {
+      currentFontSize = Math.min(24, Math.max(13, currentFontSize + delta));
+      localStorage.setItem('corteidh_fontsize', currentFontSize);
+      applyFontSize(currentFontSize);
+    }
+
+    function applyFontSize(size) {
+      document.getElementById('docBody').style.fontSize = `${size}px`;
+      document.getElementById('fontSizeDisplay').textContent = size;
+    }
+
+    // Alternar Ancho
+    function toggleWidth() {
+      const container = document.getElementById('docContainer');
+      isWidthExpanded = !isWidthExpanded;
+      if (isWidthExpanded) {
+        container.classList.remove('max-w-3xl');
+        container.classList.add('max-w-5xl');
+      } else {
+        container.classList.remove('max-w-5xl');
+        container.classList.add('max-w-3xl');
+      }
+    }
+
+    // Mensaje de Error
+    function showError(title, message) {
+      document.getElementById('docBody').innerHTML = `
+        <div class="py-16 text-center space-y-4">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+          </div>
+          <h2 class="text-xl font-bold text-slate-800">${title}</h2>
+          <p class="text-xs text-slate-500 max-w-md mx-auto">${message}</p>
+          <div class="pt-4">
+            <a href="index.html" class="px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-semibold hover:bg-blue-700 transition-colors">
+              &larr; Volver al Portal de Fallos
+            </a>
+          </div>
+        </div>
+      `;
+    }
+
+    // Escuchar scroll para actualizar barra de progreso
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (docHeight > 0) {
+        const scrolled = (window.scrollY / docHeight) * 100;
+        document.getElementById('readingProgress').style.width = `${scrolled}%`;
+      }
+    });
+  </script>
+
+</body>
+</html>

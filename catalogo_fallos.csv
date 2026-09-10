@@ -1,0 +1,685 @@
+﻿serie,numero,estado,archivo,archivo_md,tamano_kb,paginas,titulo,fecha,url
+Serie C No. 1,1,EXISTENTE,seriec_001.pdf,seriec_001.md,95.6,19,Caso Velásquez Rodríguez Vs. Honduras,26 de junio de 1987,https://www.corteidh.or.cr/docs/casos/articulos/seriec_1_esp.pdf
+Serie C No. 2,2,EXISTENTE,seriec_002.pdf,seriec_002.md,107.6,20,Caso Fairén Garbi y Solís Corrales Vs. Honduras,26 de junio de 1987,https://www.corteidh.or.cr/docs/casos/articulos/seriec_2_esp.pdf
+Serie C No. 3,3,EXISTENTE,seriec_003.pdf,seriec_003.md,103.7,19,Caso Godínez Cruz Vs. Honduras,26 de junio de 1987,https://www.corteidh.or.cr/docs/casos/articulos/seriec_3_esp.pdf
+Serie C No. 4,4,EXISTENTE,seriec_004.pdf,seriec_004.md,190.5,47,Caso Velásquez Rodríguez Vs. Honduras,29 de julio de 1988,https://www.corteidh.or.cr/docs/casos/articulos/seriec_4_esp.pdf
+Serie C No. 5,5,EXISTENTE,seriec_005.pdf,seriec_005.md,187.2,39,Caso Godínez Cruz Vs. Honduras,20 de enero de 1989,https://www.corteidh.or.cr/docs/casos/articulos/seriec_5_esp.pdf
+Serie C No. 6,6,EXISTENTE,seriec_006.pdf,seriec_006.md,158.9,32,Caso Fairén Garbi y Solís Corrales Vs. Honduras,15 de marzo de 1989,https://www.corteidh.or.cr/docs/casos/articulos/seriec_6_esp.pdf
+Serie C No. 7,7,EXISTENTE,seriec_007.pdf,seriec_007.md,75.2,14,Caso Velásquez Rodríguez Vs. Honduras,21 de julio de 1989,https://www.corteidh.or.cr/docs/casos/articulos/seriec_7_esp.pdf
+Serie C No. 8,8,EXISTENTE,seriec_008.pdf,seriec_008.md,69.1,13,Caso Godínez Cruz Vs. Honduras,21 de julio de 1989,https://www.corteidh.or.cr/docs/casos/articulos/seriec_8_esp.pdf
+Serie C No. 9,9,EXISTENTE,seriec_009.pdf,seriec_009.md,69.1,15,Caso Velásquez Rodríguez Vs. Honduras,17 de agosto de 1990,https://www.corteidh.or.cr/docs/casos/articulos/seriec_9_esp.pdf
+Serie C No. 10,10,EXISTENTE,seriec_010.pdf,seriec_010.md,68.3,15,Caso Godínez Cruz Vs. Honduras,17 de agosto de 1990,https://www.corteidh.or.cr/docs/casos/articulos/seriec_10_esp.pdf
+Serie C No. 11,11,EXISTENTE,seriec_011.pdf,seriec_011.md,34.9,7,Caso Aloeboetoe y otros Vs. Surinam,4 de diciembre de 1991,https://www.corteidh.or.cr/docs/casos/articulos/seriec_11_esp.pdf
+Serie C No. 12,12,EXISTENTE,seriec_012.pdf,seriec_012.md,69.8,14,Caso Gangaram Panday Vs. Surinam,4 de diciembre de 1991,https://www.corteidh.or.cr/docs/casos/articulos/seriec_12_esp.pdf
+Serie C No. 13,13,EXISTENTE,seriec_013.pdf,seriec_013.md,106.7,22,Caso Neira Alegría y otros Vs. Perú,11 de diciembre de 1991,https://www.corteidh.or.cr/docs/casos/articulos/seriec_13_esp.pdf
+Serie C No. 14,14,EXISTENTE,seriec_014.pdf,seriec_014.md,91.2,19,Caso Cayara Vs. Perú,3 de febrero de 1993,https://www.corteidh.or.cr/docs/casos/articulos/seriec_14_esp.pdf
+Serie C No. 15,15,EXISTENTE,seriec_015.pdf,seriec_015.md,133.1,32,Caso Aloeboetoe y otros Vs. Surinam,10 de septiembre de 1993,https://www.corteidh.or.cr/docs/casos/articulos/seriec_15_esp.pdf
+Serie C No. 16,16,EXISTENTE,seriec_016.pdf,seriec_016.md,107.7,21,Caso Gangaram Panday Vs. Surinam,21 de enero de 1994,https://www.corteidh.or.cr/docs/casos/articulos/seriec_16_esp.pdf
+Serie C No. 17,17,EXISTENTE,seriec_017.pdf,seriec_017.md,90.1,17,Caso Caballero Delgado y Santana Vs. Colombia,"24 
+de diciembre de 1992",https://www.corteidh.or.cr/docs/casos/articulos/seriec_17_esp.pdf
+Serie C No. 18,18,EXISTENTE,seriec_018.pdf,seriec_018.md,39.6,7,Caso Maqueda Vs. Argentina,25 de mayo de 1994,https://www.corteidh.or.cr/docs/casos/articulos/seriec_18_esp.pdf
+Serie C No. 19,19,EXISTENTE,seriec_019.pdf,seriec_019.md,42.0,7,Caso El Amparo Vs.  Venezuela,18 de enero de 1995,https://www.corteidh.or.cr/docs/casos/articulos/seriec_19_esp.pdf
+Serie C No. 20,20,EXISTENTE,seriec_020.pdf,seriec_020.md,112.3,22,Caso Neira Alegría y otros Vs.Perú,19 de enero de 1995,https://www.corteidh.or.cr/docs/casos/articulos/seriec_20_esp.pdf
+Serie C No. 21,21,EXISTENTE,seriec_021.pdf,seriec_021.md,74.2,12,Caso Genie Lacayo Vs. Nicaragua,27 de enero de 1995,https://www.corteidh.or.cr/docs/casos/articulos/seriec_21_esp.pdf
+Serie C No. 22,22,EXISTENTE,seriec_022.pdf,seriec_022.md,151.1,33,Caso Caballero Delgado y Santana Vs. Colombia,8 de diciembre de 1995,https://www.corteidh.or.cr/docs/casos/articulos/seriec_22_esp.pdf
+Serie C No. 23,23,EXISTENTE,seriec_023.pdf,seriec_023.md,82.1,15,Caso  de la “Panel Blanca” (Paniagua Morales y otros) Vs. Guatemala,25 de enero de 1996,https://www.corteidh.or.cr/docs/casos/articulos/seriec_23_esp.pdf
+Serie C No. 24,24,EXISTENTE,seriec_024.pdf,seriec_024.md,100.7,18,Caso Castillo Páez Vs.Perú,30 de enero de 1996,https://www.corteidh.or.cr/docs/casos/articulos/seriec_24_esp.pdf
+Serie C No. 25,25,EXISTENTE,seriec_025.pdf,seriec_025.md,93.6,17,Caso Loayza Tamayo Vs. Perú,31 de enero de 1996,https://www.corteidh.or.cr/docs/casos/articulos/seriec_25_esp.pdf
+Serie C No. 26,26,EXISTENTE,seriec_026.pdf,seriec_026.md,49.9,9,Caso Garrido y Baigorria Vs. Argentina,2 de febrero de 1996,https://www.corteidh.or.cr/docs/casos/articulos/seriec_26_esp.pdf
+Serie C No. 27,27,EXISTENTE,seriec_027.pdf,seriec_027.md,85.4,16,Caso Blake Vs. Guatemala,2 de julio de 1996,https://www.corteidh.or.cr/docs/casos/articulos/seriec_27_esp.pdf
+Serie C No. 28,28,EXISTENTE,seriec_028.pdf,seriec_028.md,104.3,22,Caso El Amparo Vs. Venezuela,14 de septiembre de 1996,https://www.corteidh.or.cr/docs/casos/articulos/seriec_28_esp.pdf
+Serie C No. 29,29,EXISTENTE,seriec_029.pdf,seriec_029.md,88.9,18,Caso Neira Alegría y otros Vs.  Perú,19 de septiembre de 1996,https://www.corteidh.or.cr/docs/casos/articulos/seriec_29_esp.pdf
+Serie C No. 30,30,EXISTENTE,seriec_030.pdf,seriec_030.md,132.1,27,Caso Genie Lacayo Vs. Nicaragua,29 de enero de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_30_esp.pdf
+Serie C No. 31,31,EXISTENTE,seriec_031.pdf,seriec_031.md,150.7,28,Caso Caballero Delgado y Santana Vs. Colombia,29 de enero de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_31_esp.pdf
+Serie C No. 32,32,EXISTENTE,seriec_032.pdf,seriec_032.md,50.3,8,Caso  de los “ Niños de la Calle” (Villagrán Morales y otros) Vs. Guatemala,11 de septiembre de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_32_esp.pdf
+Serie C No. 33,33,EXISTENTE,seriec_033.pdf,seriec_033.md,186.0,40,Caso Loayza Tamayo Vs. Perú,17 de septiembre de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_33_esp.pdf
+Serie C No. 34,34,EXISTENTE,seriec_034.pdf,seriec_034.md,126.0,25,Caso Castillo Páez Vs. Perú,3 de noviembre de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_34_esp.pdf
+Serie C No. 35,35,EXISTENTE,seriec_035.pdf,seriec_035.md,143.2,30,Caso Suárez Rosero Vs. Ecuador,12 de noviembre de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_35_esp.pdf
+Serie C No. 36,36,EXISTENTE,seriec_036.pdf,seriec_036.md,270.1,54,Caso Blake Vs. Guatemala,24 de enero de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_36_esp.pdf
+Serie C No. 37,37,EXISTENTE,seriec_037.pdf,seriec_037.md,359.1,77,Caso  de la “Panel Blanca” (Paniagua Morales y otros) Vs. Guatemala,8 de marzo de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_37_esp.pdf
+Serie C No. 38,38,EXISTENTE,seriec_038.pdf,seriec_038.md,80.7,15,Caso Benavides Cevallos Vs. Ecuador,19 de junio de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_38_esp.pdf
+Serie C No. 39,39,EXISTENTE,seriec_039.pdf,seriec_039.md,180.2,22,Caso Garrido y Baigorria  Vs. Argentina,27 de agosto de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_39_esp.pdf
+Serie C No. 40,40,EXISTENTE,seriec_040.pdf,seriec_040.md,85.0,19,Caso Cantoral Benavides Vs. Perú,3 de septiembre de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_40_esp.pdf
+Serie C No. 41,41,EXISTENTE,seriec_041.pdf,seriec_041.md,219.2,43,Caso Castillo Petruzzi y otros Vs. Perú,4 de septiembre de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_41_esp.pdf
+Serie C No. 42,42,EXISTENTE,seriec_042.pdf,seriec_042.md,268.9,59,Caso Loayza Tamayo Vs. Perú,27 de noviembre de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_42_esp.pdf
+Serie C No. 43,43,EXISTENTE,seriec_043.pdf,seriec_043.md,184.6,39,Caso Castillo Páez Vs. Perú,27 de noviembre de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_43_esp.pdf
+Serie C No. 44,44,EXISTENTE,seriec_044.pdf,seriec_044.md,128.7,28,Caso Suárez Rosero Vs.  Ecuador,20 de enero de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_44_esp.pdf
+Serie C No. 45,45,EXISTENTE,seriec_045.pdf,seriec_045.md,86.3,14,Caso Genie Lacayo Vs. Nicaragua,13 de septiembre de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_45_esp.pdf
+Serie C No. 46,46,EXISTENTE,seriec_046.pdf,seriec_046.md,77.1,12,Caso El Amparo Vs. Venezuela,16 de abril de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_46_esp.pdf
+Serie C No. 47,47,EXISTENTE,seriec_047.pdf,seriec_047.md,51.4,8,Caso Loayza Tamayo Vs. Perú,8 de marzo de 1998,https://www.corteidh.or.cr/docs/casos/articulos/seriec_47_esp.pdf
+Serie C No. 48,48,EXISTENTE,seriec_048.pdf,seriec_048.md,210.4,39,Caso Blake Vs. Guatemala,22 de enero de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_48_esp.pdf
+Serie C No. 49,49,EXISTENTE,seriec_049.pdf,seriec_049.md,85.1,15,Caso Cesti Hurtado Vs. Perú,26 de enero de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_49_esp.pdf
+Serie C No. 50,50,EXISTENTE,seriec_050.pdf,seriec_050.md,121.7,19,Caso Durand y Ugarte Vs. Perú,28 de mayo de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_50_esp.pdf
+Serie C No. 51,51,EXISTENTE,seriec_051.pdf,seriec_051.md,83.3,11,Caso Suárez Rosero Vs. Ecuador,29 de mayo de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_51_esp.pdf
+Serie C No. 52,52,EXISTENTE,seriec_052.pdf,seriec_052.md,476.7,80,Caso Castillo Petruzzi y otros Vs. Perú,30 de mayo de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_52_esp.pdf
+Serie C No. 53,53,EXISTENTE,seriec_053.pdf,seriec_053.md,59.8,8,Caso Loayza Tamayo Vs. Perú,3 de junio de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_53_esp.pdf
+Serie C No. 54,54,EXISTENTE,seriec_054.pdf,seriec_054.md,96.2,15,Caso Ivcher Bronstein Vs. Perú,24 de septiembre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_54_esp.pdf
+Serie C No. 55,55,EXISTENTE,seriec_055.pdf,seriec_055.md,103.3,15,Caso del Tribunal Constitucional Vs. Perú,"2 de julio de 
+1999",https://www.corteidh.or.cr/docs/casos/articulos/seriec_55_esp.pdf
+Serie C No. 56,56,EXISTENTE,seriec_056.pdf,seriec_056.md,306.5,53,Caso Cesti Hurtado Vs. Perú,29 de septiembre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_56_esp.pdf
+Serie C No. 57,57,EXISTENTE,seriec_057.pdf,seriec_057.md,60.7,8,Caso Blake Vs. Guatemala,1 de octubre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_57_esp.pdf
+Serie C No. 58,58,EXISTENTE,seriec_058.pdf,seriec_058.md,107.8,16,Caso del Caracazo Vs. Venezuela,11 de noviembre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_58_esp.pdf
+Serie C No. 59,59,EXISTENTE,seriec_059.pdf,seriec_059.md,51.1,7,Caso Castillo Petruzzi y otros Vs. Perú,17 de noviembre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_59_esp.pdf
+Serie C No. 60,60,EXISTENTE,seriec_060.pdf,seriec_060.md,71.3,10,Caso Loayza Tamayo Vs. Perú,17 de noviembre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_60_esp.pdf
+Serie C No. 61,61,EXISTENTE,seriec_061.pdf,seriec_061.md,122.6,21,Caso Baena Ricardo y otros Vs. Panamá,18 de noviembre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_61_esp.pdf
+Serie C No. 62,62,EXISTENTE,seriec_062.pdf,seriec_062.md,39.1,4,Caso Cesti Hurtado Vs. Perú,19 de noviembre de 1999,https://www.corteidh.or.cr/docs/casos/articulos/seriec_62_esp.pdf
+Serie C No. 63,63,EXISTENTE,seriec_063.pdf,seriec_063.md,397.9,67,Caso de los “Niños de la Calle” (Villagrán Morales y otros) Vs.,30 de enero de 1997,https://www.corteidh.or.cr/docs/casos/articulos/seriec_63_esp.pdf
+Serie C No. 64,64,EXISTENTE,seriec_064.pdf,seriec_064.md,80.2,12,Caso Trujillo Oroza Vs. Bolivia,26 de enero de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_64_esp.pdf
+Serie C No. 65,65,EXISTENTE,seriec_065.pdf,seriec_065.md,72.5,9,Caso Cesti Hurtado Vs. Perú,29 de enero de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_65_esp.pdf
+Serie C No. 66,66,EXISTENTE,seriec_066.pdf,seriec_066.md,137.2,15,Caso de la Comunidad Mayagna (Sumo) Awas Tingni Vs. Nicaragua,1 de febrero de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_66_esp.pdf
+Serie C No. 67,67,EXISTENTE,seriec_067.pdf,seriec_067.md,224.7,27,Caso Las Palmeras Vs. Colombia,4 de febrero de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_67_esp.pdf
+Serie C No. 68,68,EXISTENTE,seriec_068.pdf,seriec_068.md,282.0,48,Caso Durand y Ugarte Vs. Perú,16 de agosto de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_68_esp.pdf
+Serie C No. 69,69,EXISTENTE,seriec_069.pdf,seriec_069.md,421.9,63,Caso Cantoral Benavides Vs. Perú,18 de agosto de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_69_esp.pdf
+Serie C No. 70,70,EXISTENTE,seriec_070.pdf,seriec_070.md,924.4,116,Caso Bámaca Velásquez Vs. Guatemala,25 de noviembre de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_70_esp.pdf
+Serie C No. 71,71,EXISTENTE,seriec_071.pdf,seriec_071.md,510.5,57,Caso del Tribunal Constitucional Vs. Perú,31 de enero de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_71_esp.pdf
+Serie C No. 72,72,EXISTENTE,seriec_072.pdf,seriec_072.md,1041.2,115,Caso Baena Ricardo y otros Vs. Panamá,2 de febrero de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_72_esp.pdf
+Serie C No. 73,73,EXISTENTE,seriec_073.pdf,seriec_073.md,478.4,57,Caso “La Última Tentación de Cristo” (Olmedo Bustos y otros) Vs.,5 de febrero de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_73_esp.pdf
+Serie C No. 74,74,EXISTENTE,seriec_074.pdf,seriec_074.md,487.1,71,Caso Ivcher Bronstein Vs. Perú,6 de febrero de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_74_esp.pdf
+Serie C No. 75,75,EXISTENTE,seriec_075.pdf,seriec_075.md,276.9,32,Caso Barrios Altos Vs. Perú,14 de marzo de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_75_esp.pdf
+Serie C No. 76,76,EXISTENTE,seriec_076.pdf,seriec_076.md,416.2,80,Caso de la “Panel Blanca” (Paniagua Morales y otros) Vs. Guatemala,25 de mayo de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_76_esp.pdf
+Serie C No. 77,77,EXISTENTE,seriec_077.pdf,seriec_077.md,584.1,71,Caso de los “Niños de la Calle” (Villagrán Morales y otros) Vs.,26 de mayo de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_77_esp.pdf
+Serie C No. 78,78,EXISTENTE,seriec_078.pdf,seriec_078.md,214.0,22,Caso Cesti Hurtado Vs. Perú,31 de mayo de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_78_esp.pdf
+Serie C No. 79,79,EXISTENTE,seriec_079.pdf,seriec_079.md,798.4,101,Caso de la Comunidad Mayagna (Sumo) Awas Tingni,31 de agosto de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_79_esp.pdf
+Serie C No. 80,80,EXISTENTE,seriec_080.pdf,seriec_080.md,370.7,43,Caso Hilaire Vs. Trinidad y Tobago,1 de septiembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_80_esp.pdf
+Serie C No. 81,81,EXISTENTE,seriec_081.pdf,seriec_081.md,374.9,43,Caso Benjamin y otros Vs. Trinidad y Tobago,1 de septiembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_81_esp.pdf
+Serie C No. 82,82,EXISTENTE,seriec_082.pdf,seriec_082.md,370.3,43,Caso Constantine y otros Vs. Trinidad y Tobago,1 de septiembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_82_esp.pdf
+Serie C No. 83,83,EXISTENTE,seriec_083.pdf,seriec_083.md,57.6,7,Caso Barrios Altos Vs.Perú,3 de septiembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_83_esp.pdf
+Serie C No. 84,84,EXISTENTE,seriec_084.pdf,seriec_084.md,68.0,8,Caso Ivcher Bronstein Vs. Perú,4 de septiembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_84_esp.pdf
+Serie C No. 85,85,EXISTENTE,seriec_085.pdf,seriec_085.md,92.0,13,Caso Cantos Vs. Argentina,7 de septiembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_85_esp.pdf
+Serie C No. 86,86,EXISTENTE,seriec_086.pdf,seriec_086.md,81.5,11,Caso Cesti Hurtado Vs. Perú,27 de noviembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_86_esp.pdf
+Serie C No. 87,87,EXISTENTE,seriec_087.pdf,seriec_087.md,205.0,22,Caso Barrios Altos Vs. Perú,30 de noviembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_87_esp.pdf
+Serie C No. 88,88,EXISTENTE,seriec_088.pdf,seriec_088.md,327.9,40,Caso Cantoral Benavides Vs. Perú,3 de diciembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_88_esp.pdf
+Serie C No. 89,89,EXISTENTE,seriec_089.pdf,seriec_089.md,85.3,12,Caso Durand y Ugarte Vs. Perú,3 de diciembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_89_esp.pdf
+Serie C No. 90,90,EXISTENTE,seriec_090.pdf,seriec_090.md,286.9,35,Caso Las Palmeras Vs. Colombia,6 de diciembre de 2001,https://www.corteidh.or.cr/docs/casos/articulos/seriec_90_esp.pdf
+Serie C No. 91,91,EXISTENTE,seriec_091.pdf,seriec_091.md,482.8,57,Caso Bámaca Velásquez Vs. Guatemala,22 de febrero de 2002,https://www.corteidh.or.cr/docs/casos/articulos/seriec_91_esp.pdf
+Serie C No. 92,92,EXISTENTE,seriec_092.pdf,seriec_092.md,511.8,63,Caso Trujillo Oroza Vs. Bolivia,27 de febrero de 2002,https://www.corteidh.or.cr/docs/casos/articulos/seriec_92_esp.pdf
+Serie C No. 93,93,EXISTENTE,seriec_093.pdf,seriec_093.md,111.9,14,Caso de los 19 Comerciantes Vs. Colombia,12 de junio de 2002,https://www.corteidh.or.cr/docs/casos/articulos/seriec_93_esp.pdf
+Serie C No. 94,94,EXISTENTE,seriec_094.pdf,seriec_094.md,945.8,106,"Caso Hilaire, Constantine y Benjamin y otros Vs. Trinidad y Tobago",21 de junio de 2002,https://www.corteidh.or.cr/docs/casos/articulos/seriec_94_esp.pdf
+Serie C No. 95,95,EXISTENTE,seriec_095.pdf,seriec_095.md,730.2,117,Caso del Caracazo Vs. Venezuela,29 de agosto de 2002,https://www.corteidh.or.cr/docs/casos/articulos/seriec_95_esp.pdf
+Serie C No. 96,96,EXISTENTE,seriec_096.pdf,seriec_096.md,388.9,48,Caso Las Palmeras Vs. Colombia,"6 de 
+diciembre de 2001",https://www.corteidh.or.cr/docs/casos/articulos/seriec_96_esp.pdf
+Serie C No. 97,97,EXISTENTE,seriec_097.pdf,seriec_097.md,388.8,44,Caso Cantos Vs. Argentina,28 de noviembre de 2002,https://www.corteidh.or.cr/docs/casos/articulos/seriec_97_esp.pdf
+Serie C No. 98,98,EXISTENTE,seriec_098.pdf,seriec_098.md,503.8,97,Caso “Cinco Pensionistas” Vs. Perú,28 de febrero de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_98_esp.pdf
+Serie C No. 99,99,EXISTENTE,seriec_099.pdf,seriec_099.md,619.3,108,Caso Juan Humberto Sánchez Vs. Honduras,7 de junio de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_99_esp.pdf
+Serie C No. 100,100,EXISTENTE,seriec_100.pdf,seriec_100.md,456.7,88,Caso Bulacio Vs. Argentina,18 de septiembre de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_100_esp.pdf
+Serie C No. 101,101,EXISTENTE,seriec_101.pdf,seriec_101.md,952.1,187,Caso Myrna Mack Chang Vs. Guatemala,25 de noviembre de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_101_esp.pdf
+Serie C No. 102,102,EXISTENTE,seriec_102.pdf,seriec_102.md,295.0,37,Caso Juan Humberto Sánchez Vs. Honduras,26 de noviembre de  2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_102_esp.pdf
+Serie C No. 103,103,EXISTENTE,seriec_103.pdf,seriec_103.md,379.8,81,Caso Maritza Urrutia Vs. Guatemala,27 de noviembre de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_103_esp.pdf
+Serie C No. 104,104,EXISTENTE,seriec_104.pdf,seriec_104.md,382.9,49,Caso Baena Ricardo y otros Vs. Panamá,28 de noviembre de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_104_esp.pdf
+Serie C No. 105,105,EXISTENTE,seriec_105.pdf,seriec_105.md,238.6,49,Caso Masacre Plan de Sánchez Vs. Guatemala,29 de abril de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_105_esp.pdf
+Serie C No. 106,106,EXISTENTE,seriec_106.pdf,seriec_106.md,84.0,17,Caso Molina Theissen Vs. Guatemala,4 de mayo de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_106_esp.pdf
+Serie C No. 107,107,EXISTENTE,seriec_107.pdf,seriec_107.md,514.0,109,Caso Herrera Ulloa Vs. Costa Rica,2 de julio de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_107_esp.pdf
+Serie C No. 108,108,EXISTENTE,seriec_108.pdf,seriec_108.md,239.1,52,Caso Molina Theissen Vs. Guatemala,3 de julio de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_108_esp.pdf
+Serie C No. 109,109,EXISTENTE,seriec_109.pdf,seriec_109.md,665.3,139,Caso 19 Comerciantes Vs. Colombia,5 de julio de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_109_esp.pdf
+Serie C No. 110,110,EXISTENTE,seriec_110.pdf,seriec_110.md,487.4,110,Caso de los Hermanos Gómez Paquiyauri Vs. Perú,8 de julio de  2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_110_esp.pdf
+Serie C No. 111,111,EXISTENTE,seriec_111.pdf,seriec_111.md,542.6,111,Caso Ricardo Canese Vs. Paraguay,31 de agosto de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_111_esp.pdf
+Serie C No. 112,112,EXISTENTE,seriec_112.pdf,seriec_112.md,907.4,239,Caso “Instituto de Reeducación del Menor” Vs. Paraguay,2 de septiembre de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_112_esp.pdf
+Serie C No. 113,113,EXISTENTE,seriec_113.pdf,seriec_113.md,216.2,42,Caso Alfonso Martín del Campo Dodd Vs.,03 de septiembre de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_113_esp.pdf
+Serie C No. 114,114,EXISTENTE,seriec_114.pdf,seriec_114.md,735.8,150,Caso Tibi Vs. Ecuador,07 de septiembre de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_114_esp.pdf
+Serie C No. 115,115,EXISTENTE,seriec_115.pdf,seriec_115.md,390.6,85,Caso De La Cruz Flores Vs. Perú,18 de noviembre de  2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_115_esp.pdf
+Serie C No. 116,116,EXISTENTE,seriec_116.pdf,seriec_116.md,552.8,125,Caso Masacre Plan de Sánchez Vs. Guatemala,19 de noviembre de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_116_esp.pdf
+Serie C No. 117,117,EXISTENTE,seriec_117.pdf,seriec_117.md,535.5,94,Caso Carpio Nicolle y otros Vs. Guatemala,22 de noviembre de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_117_esp.pdf
+Serie C No. 118,118,EXISTENTE,seriec_118.pdf,seriec_118.md,456.8,73,Caso de las Hermanas Serrano Cruz Vs. El Salvador,23 de noviembre de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_118_esp.pdf
+Serie C No. 119,119,EXISTENTE,seriec_119.pdf,seriec_119.md,759.2,124,Caso Lori Berenson Mejía Vs. Perú,25 de noviembre de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_119_esp.pdf
+Serie C No. 120,120,EXISTENTE,seriec_120.pdf,seriec_120.md,761.3,154,Caso de las Hermanas Serrano Cruz Vs. El Salvador,1 de marzo de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_120_esp.pdf
+Serie C No. 121,121,EXISTENTE,seriec_121.pdf,seriec_121.md,261.0,42,Caso Huilca Tecse Vs. Perú,3 de marzo de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_121_esp.pdf
+Serie C No. 122,122,EXISTENTE,seriec_122.pdf,seriec_122.md,98.4,12,Caso de la “Masacre de Mapiripán”  Vs. Colombia,7 de marzo de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_122_esp.pdf
+Serie C No. 123,123,EXISTENTE,seriec_123.pdf,seriec_123.md,623.6,116,Caso Caesar Vs. Trinidad y Tobago,11 de marzo de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_123_esp.pdf
+Serie C No. 124,124,EXISTENTE,seriec_124.pdf,seriec_124.md,573.4,129,Caso de la Comunidad Moiwana Vs. Suriname,15 de junio de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_124_esp.pdf
+Serie C No. 125,125,EXISTENTE,seriec_125.pdf,seriec_125.md,704.7,148,Caso Comunidad indígena Yakye Axa Vs. Paraguay,17 de junio de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_125_esp.pdf
+Serie C No. 126,126,EXISTENTE,seriec_126.pdf,seriec_126.md,440.6,89,Caso Fermín Ramírez Vs. Guatemala,20 de junio de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_126_esp.pdf
+Serie C No. 127,127,EXISTENTE,seriec_127.pdf,seriec_127.md,644.5,139,Caso Yatama Vs. Nicaragua,23 de Junio de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_127_esp.pdf
+Serie C No. 128,128,EXISTENTE,seriec_128.pdf,seriec_128.md,56.6,7,Caso Lori Berenson Mejía Vs. Perú,23 de junio de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_128_esp.pdf
+Serie C No. 129,129,EXISTENTE,seriec_129.pdf,seriec_129.md,318.5,63,CASO ACOSTA CALDERÓN VS. ECUADOR,25 de junio de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_129_esp.pdf
+Serie C No. 130,130,EXISTENTE,seriec_130.pdf,seriec_130.md,497.6,100,CASO DE LAS NIÑAS YEAN Y BOSICO,11 de julio de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_130_esp.pdf
+Serie C No. 131,131,EXISTENTE,seriec_131.pdf,seriec_131.md,165.5,19,Caso de las Hermanas Serrano Cruz Vs. El Salvador,9 de septiembre de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_131_esp.pdf
+Serie C No. 132,132,EXISTENTE,seriec_132.pdf,seriec_132.md,355.8,73,CASO GUTIÉRREZ SOLER VS. COLOMBIA,26 de marzo de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_132_esp.pdf
+Serie C No. 133,133,EXISTENTE,seriec_133.pdf,seriec_133.md,381.2,61,Caso Raxcacó Reyes Vs. Guatemala,15 de septiembre de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_133_esp.pdf
+Serie C No. 134,134,EXISTENTE,seriec_134.pdf,seriec_134.md,1076.1,204,CASO DE LA “MASACRE DE MAPIRIPÁN”,5 de septiembre de 2003,https://www.corteidh.or.cr/docs/casos/articulos/seriec_134_esp.pdf
+Serie C No. 135,135,EXISTENTE,seriec_135.pdf,seriec_135.md,652.1,118,Caso Palamara Iribarne  Vs. Chile,22 de noviembre de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_135_esp.pdf
+Serie C No. 136,136,EXISTENTE,seriec_136.pdf,seriec_136.md,355.6,73,Caso Gómez Palomino Vs. Perú,22 de noviembre de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_136_esp.pdf
+Serie C No. 137,137,EXISTENTE,seriec_137.pdf,seriec_137.md,630.2,141,CASO GARCÍA ASTO Y RAMÍREZ ROJAS,22 de junio de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_137_esp.pdf
+Serie C No. 138,138,EXISTENTE,seriec_138.pdf,seriec_138.md,276.0,59,CASO BLANCO ROMERO Y OTROS VS. VENEZUELA,9 de julio de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_138_esp.pdf
+Serie C No. 139,139,EXISTENTE,seriec_139.pdf,seriec_139.md,42.2,6,Caso Ximenes Lopes Vs. República Federativa del Brasil,30 de noviembre de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_139_esp.pdf
+Serie C No. 140,140,EXISTENTE,seriec_140.pdf,seriec_140.md,1057.8,189,CASO DE LA MASACRE DE PUEBLO BELLO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_140_esp.pdf
+Serie C No. 141,141,EXISTENTE,seriec_141.pdf,seriec_141.md,585.1,108,Caso López Álvarez Vs. Honduras,1 de febrero de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_141_esp.pdf
+Serie C No. 142,142,EXISTENTE,seriec_142.pdf,seriec_142.md,80.2,16,Caso Comunidad indígena Yakye Axa Vs. Paraguay,6 de febrero de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_142_esp.pdf
+Serie C No. 143,143,EXISTENTE,seriec_143.pdf,seriec_143.md,56.2,8,Caso Raxcacó Reyes Vs. Guatemala,6 de febrero de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_143_esp.pdf
+Serie C No. 144,144,EXISTENTE,seriec_144.pdf,seriec_144.md,807.4,107,Caso Acevedo Jaramillo y otros Vs. Perú,7 de febrero de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_144_esp.pdf
+Serie C No. 145,145,EXISTENTE,seriec_145.pdf,seriec_145.md,114.3,21,Caso de la Comunidad Moiwana vs. Surinam,8 de febrero de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_145_esp.pdf
+Serie C No. 146,146,EXISTENTE,seriec_146.pdf,seriec_146.md,785.3,156,Caso Comunidad Indígena Sawhoyamaxa Vs. Paraguay,29 de marzo de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_146_esp.pdf
+Serie C No. 147,147,EXISTENTE,seriec_147.pdf,seriec_147.md,339.9,68,Caso Baldeón García Vs. Perú,6 de Abril de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_147_esp.pdf
+Serie C No. 148,148,EXISTENTE,seriec_148.pdf,seriec_148.md,911.3,177,CASO DE LAS MASACRES DE ITUANGO VS. COLOMBIA,30 de julio de 2004,https://www.corteidh.or.cr/docs/casos/articulos/seriec_148_esp.pdf
+Serie C No. 149,149,EXISTENTE,seriec_149.pdf,seriec_149.md,718.9,115,CASO XIMENES LOPES VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_149_esp.pdf
+Serie C No. 150,150,EXISTENTE,seriec_150.pdf,seriec_150.md,421.2,68,Caso Montero Aranguren y otros (Retén de Catia) Vs. Venezuela,5 de julio de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_150_esp.pdf
+Serie C No. 151,151,EXISTENTE,seriec_151.pdf,seriec_151.md,373.6,74,Caso Claude Reyes y otros Vs. Chile,19 de septiembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_151_esp.pdf
+Serie C No. 152,152,EXISTENTE,seriec_152.pdf,seriec_152.md,474.1,87,CASO SERVELLÓN GARCÍA Y OTROS VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_152_esp.pdf
+Serie C No. 153,153,EXISTENTE,seriec_153.pdf,seriec_153.md,759.1,129,Caso Goiburú y otros Vs. Paraguay,22 de septiembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_153_esp.pdf
+Serie C No. 154,154,EXISTENTE,seriec_154.pdf,seriec_154.md,408.8,77,Caso Almonacid Arellano y otros Vs. Chile,26 de septiembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_154_esp.pdf
+Serie C No. 155,155,EXISTENTE,seriec_155.pdf,seriec_155.md,265.7,53,CASO VARGAS ARECO VS. PARAGUAY,27 de marzo de 2005,https://www.corteidh.or.cr/docs/casos/articulos/seriec_155_esp.pdf
+Serie C No. 156,156,EXISTENTE,seriec_156.pdf,seriec_156.md,65.6,8,Caso de las Niñas Yean y Bosico Vs. República Dominicana,23 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_156_esp.pdf
+Serie C No. 157,157,EXISTENTE,seriec_157.pdf,seriec_157.md,129.7,21,Caso Acevedo Jaramillo y otros Vs. Perú,24 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_157_esp.pdf
+Serie C No. 158,158,EXISTENTE,seriec_158.pdf,seriec_158.md,398.4,72,Caso Trabajadores Cesados del Congreso,24 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_158_esp.pdf
+Serie C No. 159,159,EXISTENTE,seriec_159.pdf,seriec_159.md,114.6,17,Caso de la Masacre de Pueblo Bello Vs. Colombia,25 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_159_esp.pdf
+Serie C No. 160,160,EXISTENTE,seriec_160.pdf,seriec_160.md,1443.1,191,Caso del Penal Miguel Castro Castro Vs. Perú,25 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_160_esp.pdf
+Serie C No. 161,161,EXISTENTE,seriec_161.pdf,seriec_161.md,289.5,38,Caso Nogueira de Carvalho y otro Vs. Brasil,28 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_161_esp.pdf
+Serie C No. 162,162,EXISTENTE,seriec_162.pdf,seriec_162.md,1024.9,148,Caso La Cantuta Vs. Perú,29 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_162_esp.pdf
+Serie C No. 163,163,EXISTENTE,seriec_163.pdf,seriec_163.md,766.3,98,Caso de la Masacre de La Rochela Vs. Colombia,11 de Mayo de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_163_esp.pdf
+Serie C No. 164,164,EXISTENTE,seriec_164.pdf,seriec_164.md,332.0,46,Caso Bueno Alves Vs. Argentina,11 de mayo de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_164_esp.pdf
+Serie C No. 165,165,EXISTENTE,seriec_165.pdf,seriec_165.md,424.6,58,Caso Escué Zapata Vs. Colombia,4 de julio de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_165_esp.pdf
+Serie C No. 166,166,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 167,167,EXISTENTE,seriec_167.pdf,seriec_167.md,430.6,63,CASO CANTORAL HUAMANÍ Y GARCÍA SANTA CRUZ VS. PERÚ,21 de febrero de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_167_esp.pdf
+Serie C No. 168,168,EXISTENTE,seriec_168.pdf,seriec_168.md,447.3,60,CASO GARCÍA PRIETO Y OTRO,9 de febrero de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_168_esp.pdf
+Serie C No. 169,169,EXISTENTE,seriec_169.pdf,seriec_169.md,280.6,40,Caso Boyce y otros vs. Barbados,20 de noviembre de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_169_esp.pdf
+Serie C No. 170,170,EXISTENTE,seriec_170.pdf,seriec_170.md,396.5,74,Caso Chaparro Álvarez y Lapo Íñiguez vs. Ecuador,21 de noviembre de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_170_esp.pdf
+Serie C No. 171,171,EXISTENTE,seriec_171.pdf,seriec_171.md,302.2,54,CASO Albán Cornejo y otros,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_171_esp.pdf
+Serie C No. 172,172,EXISTENTE,seriec_172.pdf,seriec_172.md,516.0,67,Caso del Pueblo Saramaka vs. Surinam,28 de noviembre de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_172_esp.pdf
+Serie C No. 173,173,EXISTENTE,seriec_173.pdf,seriec_173.md,241.2,33,CASO LA CANTUTA VS. PERÚ,"29 de noviembre de 
+2006",https://www.corteidh.or.cr/docs/casos/articulos/seriec_173_esp.pdf
+Serie C No. 174,174,EXISTENTE,seriec_174.pdf,seriec_174.md,183.5,25,CASO TRABAJADORES CESADOS DEL CONGRESO,24 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_174_esp.pdf
+Serie C No. 175,175,EXISTENTE,seriec_175.pdf,seriec_175.md,60.3,9,Caso de la masacre de La Rochela vs. Colombia,28 de enero de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_175_esp.pdf
+Serie C No. 176,176,EXISTENTE,seriec_176.pdf,seriec_176.md,58.8,9,Caso Cantoral Huamaní y García Santa Cruz vs. Perú,28 de enero de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_176_esp.pdf
+Serie C No. 177,177,EXISTENTE,seriec_177.pdf,seriec_177.md,324.2,46,CASO KIMEL VS. ARGENTINA,19 de abril de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_177_esp.pdf
+Serie C No. 178,178,EXISTENTE,seriec_178.pdf,seriec_178.md,92.8,13,CASO ESCUÉ ZAPATA VS. COLOMBIA,"4 
+de Julio de 2007",https://www.corteidh.or.cr/docs/casos/articulos/seriec_178_esp.pdf
+Serie C No. 179,179,EXISTENTE,seriec_179.pdf,seriec_179.md,271.2,48,Caso Salvador Chiriboga,6 de mayo de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_179_esp.pdf
+Serie C No. 180,180,EXISTENTE,seriec_180.pdf,seriec_180.md,450.5,62,Caso Yvon Neptune vs. Haití,14 de diciembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_180_esp.pdf
+Serie C No. 181,181,EXISTENTE,seriec_181.pdf,seriec_181.md,583.2,89,CASO DEL PENAL MIGUEL CASTRO CASTRO VS. PERÚ,25 de noviembre de 2006,https://www.corteidh.or.cr/docs/casos/articulos/seriec_181_esp.pdf
+Serie C No. 182,182,EXISTENTE,seriec_182.pdf,seriec_182.md,541.0,73,Caso Apitz Barbera y otros (“Corte Primera de lo Contencioso,5 de agosto de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_182_esp.pdf
+Serie C No. 183,183,EXISTENTE,seriec_183.pdf,seriec_183.md,59.4,8,CASO ALBÁN CORNEJO Y OTROS VS. ECUADOR,22 de noviembre de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_183_esp.pdf
+Serie C No. 184,184,EXISTENTE,seriec_184.pdf,seriec_184.md,470.8,69,CASO CASTAÑEDA GUTMAN VS. ESTADOS UNIDOS MEXICANOS,21 de marzo de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_184_esp.pdf
+Serie C No. 185,185,EXISTENTE,seriec_185.pdf,seriec_185.md,129.0,18,CASO DEL PUEBLO SARAMAKA  VS. SURINAM,28 de noviembre de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_185_esp.pdf
+Serie C No. 186,186,EXISTENTE,seriec_186.pdf,seriec_186.md,557.3,77,Caso Heliodoro Portugal vs. Panamá,12 de Agosto de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_186_esp.pdf
+Serie C No. 187,187,EXISTENTE,seriec_187.pdf,seriec_187.md,484.3,63,Caso Bayarri vs. Argentina,30 de octubre de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_187_esp.pdf
+Serie C No. 188,188,EXISTENTE,seriec_188.pdf,seriec_188.md,76.9,10,"En el caso García Prieto y Otro,",24 de noviembre de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_188_esp.pdf
+Serie C No. 189,189,EXISTENTE,seriec_189.pdf,seriec_189.md,54.5,7,Caso Chaparro Álvarez y Lapo Íñiguez vs. Ecuador,26 de noviembre de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_189_esp.pdf
+Serie C No. 190,190,EXISTENTE,seriec_190.pdf,seriec_190.md,366.1,50,CASO TIU TOJÍN VS. GUATEMALA,28 de julio de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_190_esp.pdf
+Serie C No. 191,191,EXISTENTE,seriec_191.pdf,seriec_191.md,427.3,58,"En el caso Ticona Estrada y otros,",8 de agosto de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_191_esp.pdf
+Serie C No. 192,192,EXISTENTE,seriec_192.pdf,seriec_192.md,616.7,86,Caso Valle Jaramillo y otros Vs. Colombia,27 de noviembre de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_192_esp.pdf
+Serie C No. 193,193,EXISTENTE,seriec_193.pdf,seriec_193.md,451.8,66,CASO TRISTÁN DONOSO VS. PANAMÁ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_193_esp.pdf
+Serie C No. 194,194,EXISTENTE,seriec_194.pdf,seriec_194.md,744.2,123,Caso Ríos y otros vs. Venezuela,28 de enero de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_194_esp.pdf
+Serie C No. 195,195,EXISTENTE,seriec_195.pdf,seriec_195.md,1655.0,140,CASO PEROZO Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_195_esp.pdf
+Serie C No. 196,196,EXISTENTE,seriec_196.pdf,seriec_196.md,522.9,76,CASO KAWAS FERNÁNDEZ VS. HONDURAS,4 de febrero de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_196_esp.pdf
+Serie C No. 197,197,EXISTENTE,seriec_197.pdf,seriec_197.md,425.6,61,CASO REVERÓN TRUJILLO VS. VENEZUELA,9 de mayo de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_197_esp.pdf
+Serie C No. 198,198,EXISTENTE,seriec_198.pdf,seriec_198.md,449.0,59,CASO ACEVEDO BUENDÍA Y OTROS,24 de marzo de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_198_esp.pdf
+Serie C No. 199,199,EXISTENTE,seriec_199.pdf,seriec_199.md,60.5,9,Caso Ticona Estrada y otros Vs. Bolivia,1 de julio de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_199_esp.pdf
+Serie C No. 200,200,EXISTENTE,seriec_200.pdf,seriec_200.md,120.6,15,Caso Valle Jaramillo y otros Vs. Colombia,7 de julio de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_200_esp.pdf
+Serie C No. 201,201,EXISTENTE,seriec_201.pdf,seriec_201.md,120.6,15,Caso Valle Jaramillo y otros Vs. Colombia,7 de julio de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_201_esp.pdf
+Serie C No. 202,202,EXISTENTE,seriec_202.pdf,seriec_202.md,635.2,85,CASO ANZUALDO CASTRO VS. PERÚ,7 de agosto de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_202_esp.pdf
+Serie C No. 203,203,EXISTENTE,seriec_203.pdf,seriec_203.md,475.3,64,CASO GARIBALDI VS. BRASIL,24 de diciembre de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_203_esp.pdf
+Serie C No. 204,204,EXISTENTE,seriec_204.pdf,seriec_204.md,269.4,42,CASO DACOSTA CADOGAN VS. BARBADOS,31 de octubre de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_204_esp.pdf
+Serie C No. 205,205,EXISTENTE,seriec_205.pdf,seriec_205.md,944.0,167,CASO GONZÁLEZ Y OTRAS (“CAMPO ALGODONERO”) VS. MÉXICO,15 de diciembre de 2007,https://www.corteidh.or.cr/docs/casos/articulos/seriec_205_esp.pdf
+Serie C No. 206,206,EXISTENTE,seriec_206.pdf,seriec_206.md,50.4,7,CASO ACEVEDO BUENDÍA Y OTROS,"1 de julio de 
+2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_206_esp.pdf
+Serie C No. 207,207,EXISTENTE,seriec_207.pdf,seriec_207.md,469.8,58,CASO USÓN RAMÍREZ VS. VENEZUELA,24 de marzo de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_207_esp.pdf
+Serie C No. 208,208,EXISTENTE,seriec_208.pdf,seriec_208.md,59.4,8,CASO ESCHER Y OTROS VS. BRASIL,"6 de 
+julio de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_208_esp.pdf
+Serie C No. 209,209,EXISTENTE,seriec_209.pdf,seriec_209.md,854.5,106,CASO RADILLA PACHECO VS. ESTADOS UNIDOS MEXICANOS,4 de mayo de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_209_esp.pdf
+Serie C No. 210,210,EXISTENTE,seriec_210.pdf,seriec_210.md,50.4,7,CASO ACEVEDO BUENDÍA Y OTROS,"1 de julio de 
+2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_210_esp.pdf
+Serie C No. 211,211,EXISTENTE,seriec_211.pdf,seriec_211.md,570.3,93,CASO DE LA MASACRE DE LAS DOS ERRES VS. GUATEMALA∗,30 de julio de 2008,https://www.corteidh.or.cr/docs/casos/articulos/seriec_211_esp.pdf
+Serie C No. 212,212,EXISTENTE,seriec_212.pdf,seriec_212.md,464.5,80,CASO CHITAY NECH Y OTROS VS. GUATEMALA,24 de marzo de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_212_esp.pdf
+Serie C No. 213,213,EXISTENTE,seriec_213.pdf,seriec_213.md,648.5,112,CASO MANUEL CEPEDA VARGAS VS. COLOMBIA,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_213_esp.pdf
+Serie C No. 214,214,EXISTENTE,seriec_214.pdf,seriec_214.md,570.0,104,CASO COMUNIDAD INDÍGENA XÁKMOK KÁSEK VS. PARAGUAY,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_214_esp.pdf
+Serie C No. 215,215,EXISTENTE,seriec_215.pdf,seriec_215.md,600.6,107,CASO FERNÁNDEZ ORTEGA Y OTROS VS. MÉXICO,"1 
+de junio de 2010",https://www.corteidh.or.cr/docs/casos/articulos/seriec_215_esp.pdf
+Serie C No. 216,216,EXISTENTE,seriec_216.pdf,seriec_216.md,595.6,107,CASO ROSENDO CANTÚ Y OTRA VS. MÉXICO,"1 de 
+junio de 2010",https://www.corteidh.or.cr/docs/casos/articulos/seriec_216_esp.pdf
+Serie C No. 217,217,EXISTENTE,seriec_217.pdf,seriec_217.md,536.1,93,CASO IBSEN CÁRDENAS E IBSEN PEÑA VS. BOLIVIA,12 de mayo de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_217_esp.pdf
+Serie C No. 218,218,EXISTENTE,seriec_218.pdf,seriec_218.md,938.9,100,CASO VÉLEZ LOOR VS. PANAMÁ,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_218_esp.pdf
+Serie C No. 219,219,EXISTENTE,seriec_219.pdf,seriec_219.md,712.5,128,CASO GOMES LUND Y OTROS (“GUERRILHA DO ARAGUAIA”) VS. BRASIL,"1 
+de junio de 2010",https://www.corteidh.or.cr/docs/casos/articulos/seriec_219_esp.pdf
+Serie C No. 220,220,EXISTENTE,seriec_220.pdf,seriec_220.md,829.3,134,CASO CABRERA GARCÍA Y MONTIEL FLORES VS. MÉXICO,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_220_esp.pdf
+Serie C No. 221,221,EXISTENTE,seriec_221.pdf,seriec_221.md,737.6,92,CASO GELMAN VS. URUGUAY,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_221_esp.pdf
+Serie C No. 222,222,EXISTENTE,seriec_222.pdf,seriec_222.md,426.7,61,CASO SALVADOR CHIRIBOGA VS. ECUADOR,25 de noviembre de 2000,https://www.corteidh.or.cr/docs/casos/articulos/seriec_222_esp.pdf
+Serie C No. 223,223,EXISTENTE,seriec_223.pdf,seriec_223.md,323.8,44,CASO ABRILL ALOSILLA Y OTROS VS. PERÚ,"28 
+de noviembre de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_223_esp.pdf
+Serie C No. 224,224,EXISTENTE,seriec_224.pdf,seriec_224.md,83.9,15,CASO FERNÁNDEZ ORTEGA Y OTROS VS. MÉXICO,30 de agosto de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_224_esp.pdf
+Serie C No. 225,225,EXISTENTE,seriec_225.pdf,seriec_225.md,71.3,14,CASO ROSENDO CANTÚ Y OTRA VS. MÉXICO,31 de agosto de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_225_esp.pdf
+Serie C No. 226,226,EXISTENTE,seriec_226.pdf,seriec_226.md,284.2,58,CASO VERA VERA Y OTRA VS. ECUADOR,"28 de 
+noviembre de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_226_esp.pdf
+Serie C No. 227,227,EXISTENTE,seriec_227.pdf,seriec_227.md,429.2,60,CASO CHOCRÓN CHOCRÓN VS. VENEZUELA,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_227_esp.pdf
+Serie C No. 228,228,EXISTENTE,seriec_228.pdf,seriec_228.md,586.8,46,CASO MEJÍA IDROVO VS. ECUADOR,"1 de 
+enero de 2010",https://www.corteidh.or.cr/docs/casos/articulos/seriec_228_esp.pdf
+Serie C No. 229,229,EXISTENTE,seriec_229.pdf,seriec_229.md,371.7,68,CASO TORRES MILLACURA Y OTROS VS. ARGENTINA,"28 de 
+noviembre de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_229_esp.pdf
+Serie C No. 230,230,EXISTENTE,seriec_230.pdf,seriec_230.md,52.6,10,CASO SALVADOR CHIRIBOGA VS. ECUADOR,"28 de noviembre 
+de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_230_esp.pdf
+Serie C No. 231,231,EXISTENTE,seriec_231.pdf,seriec_231.md,147.1,27,CASO GRANDE VS. ARGENTINA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_231_esp.pdf
+Serie C No. 232,232,EXISTENTE,seriec_232.pdf,seriec_232.md,542.7,90,CASO CONTRERAS Y OTROS VS. EL SALVADOR,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_232_esp.pdf
+Serie C No. 233,233,EXISTENTE,seriec_233.pdf,seriec_233.md,727.1,98,CASO LÓPEZ MENDOZA VS. VENEZUELA,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_233_esp.pdf
+Serie C No. 234,234,EXISTENTE,seriec_234.pdf,seriec_234.md,1012.5,180,CASO BARBANI DUARTE Y OTROS,2 de marzo de 2011,https://www.corteidh.or.cr/docs/casos/articulos/seriec_234_esp.pdf
+Serie C No. 235,235,EXISTENTE,seriec_235.pdf,seriec_235.md,31.6,7,CASO ABRILL ALOSILLA Y OTROS VS. PERÚ,4 de marzo de 2011,https://www.corteidh.or.cr/docs/casos/articulos/seriec_235_esp.pdf
+Serie C No. 236,236,EXISTENTE,seriec_236.pdf,seriec_236.md,249.8,44,CASO FLEURY Y OTROS VS. HAITÍ,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_236_esp.pdf
+Serie C No. 237,237,EXISTENTE,seriec_237.pdf,seriec_237.md,824.8,128,CASO FAMILIA BARRIOS VS. VENEZUELA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_237_esp.pdf
+Serie C No. 238,238,EXISTENTE,seriec_238.pdf,seriec_238.md,231.8,41,CASO FONTEVECCHIA Y D’AMICO VS. ARGENTINA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_238_esp.pdf
+Serie C No. 239,239,EXISTENTE,seriec_239.pdf,seriec_239.md,1249.1,103,CASO ATALA RIFFO Y NIÑAS VS. CHILE,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_239_esp.pdf
+Serie C No. 240,240,EXISTENTE,seriec_240.pdf,seriec_240.md,600.8,103,CASO GONZÁLEZ MEDINA Y FAMILIARES,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_240_esp.pdf
+Serie C No. 241,241,EXISTENTE,seriec_241.pdf,seriec_241.md,645.5,49,CASO PACHECO TERUEL Y OTROS VS. HONDURAS,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_241_esp.pdf
+Serie C No. 242,242,EXISTENTE,seriec_242.pdf,seriec_242.md,360.3,63,CASO FORNERON E HIJA VS. ARGENTINA,1 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_242_esp.pdf
+Serie C No. 243,243,EXISTENTE,seriec_243.pdf,seriec_243.md,52.7,10,CASO BARBANI DUARTE Y OTROS,13 de octubre de 2011,https://www.corteidh.or.cr/docs/casos/articulos/seriec_243_esp.pdf
+Serie C No. 244,244,EXISTENTE,seriec_244.pdf,seriec_244.md,521.2,74,CASO DÍAZ PEÑA VS. VENEZUELA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_244_esp.pdf
+Serie C No. 245,245,EXISTENTE,seriec_245.pdf,seriec_245.md,1004.3,101,"En el Caso del Pueblo Indígena Kichwa de Sarayaku,","28 
+de noviembre de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_245_esp.pdf
+Serie C No. 246,246,EXISTENTE,seriec_246.pdf,seriec_246.md,1183.7,111,CASO FURLAN Y FAMILIARES VS. ARGENTINA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_246_esp.pdf
+Serie C No. 247,247,EXISTENTE,seriec_247.pdf,seriec_247.md,985.0,37,CASO PALMA MENDOZA Y OTROS  VS. ECUADOR,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_247_esp.pdf
+Serie C No. 248,248,EXISTENTE,seriec_248.pdf,seriec_248.md,792.3,97,CASO VÉLEZ RESTREPO Y FAMILIARES,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_248_esp.pdf
+Serie C No. 249,249,EXISTENTE,seriec_249.pdf,seriec_249.md,706.7,90,CASO UZCÁTEGUI Y OTROS VS. VENEZUELA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_249_esp.pdf
+Serie C No. 250,250,EXISTENTE,seriec_250.pdf,seriec_250.md,1139.9,130,CASO MASACRES DE RÍO NEGRO VS. GUATEMALA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_250_esp.pdf
+Serie C No. 251,251,EXISTENTE,seriec_251.pdf,seriec_251.md,767.5,81,CASO NADEGE DORZEMA Y OTROS VS. REPÚBLICA DOMINICANA,"28 
+de noviembre de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_251_esp.pdf
+Serie C No. 252,252,EXISTENTE,seriec_252.pdf,seriec_252.md,2084.8,177,CASO MASACRES DE EL MOZOTE Y LUGARES ALEDAÑOS VS. EL SALVADOR,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_252_esp.pdf
+Serie C No. 253,253,EXISTENTE,seriec_253.pdf,seriec_253.md,1164.2,138,CASO GUDIEL ÁLVAREZ Y OTROS (“DIARIO MILITAR”) VS. GUATEMALA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_253_esp.pdf
+Serie C No. 254,254,EXISTENTE,seriec_254.pdf,seriec_254.md,169.3,10,CASO ATALA RIFFO Y NIÑAS VS. CHILE,24 de febrero de 2012,https://www.corteidh.or.cr/docs/casos/articulos/seriec_254_esp.pdf
+Serie C No. 255,255,EXISTENTE,seriec_255.pdf,seriec_255.md,560.3,60,CASO MOHAMED VS. ARGENTINA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_255_esp.pdf
+Serie C No. 256,256,EXISTENTE,seriec_256.pdf,seriec_256.md,772.9,50,"En el caso Castillo González y otros,",28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_256_esp.pdf
+Serie C No. 257,257,EXISTENTE,seriec_257.pdf,seriec_257.md,1238.6,142,CASO ARTAVIA MURILLO Y OTROS (“FECUNDACIÓN IN VITRO”) VS. COSTA RICA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_257_esp.pdf
+Serie C No. 258,258,EXISTENTE,seriec_258.pdf,seriec_258.md,1511.0,79,CASO GARCÍA Y FAMILIARES VS. GUATEMALA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_258_esp.pdf
+Serie C No. 259,259,EXISTENTE,seriec_259.pdf,seriec_259.md,1027.9,110,CASO MASACRE DE SANTO DOMINGO VS. COLOMBIA,"28 
+de noviembre de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_259_esp.pdf
+Serie C No. 260,260,EXISTENTE,seriec_260.pdf,seriec_260.md,1287.7,122,CASO MENDOZA Y OTROS VS. ARGENTINA,28 de noviembre de 2009,https://www.corteidh.or.cr/docs/casos/articulos/seriec_260_esp.pdf
+Serie C No. 261,261,EXISTENTE,seriec_261.pdf,seriec_261.md,1210.8,107,CASO SUÁREZ PERALTA VS. ECUADOR,"28 de 
+noviembre de 2009",https://www.corteidh.or.cr/docs/casos/articulos/seriec_261_esp.pdf
+Serie C No. 262,262,EXISTENTE,seriec_262.pdf,seriec_262.md,396.8,20,CASO GUDIEL ÁLVAREZ Y OTROS (“DIARIO MILITAR”) VS. GUATEMALA,"20 de noviembre 
+de 2012",https://www.corteidh.or.cr/docs/casos/articulos/seriec_262_esp.pdf
+Serie C No. 263,263,EXISTENTE,seriec_263.pdf,seriec_263.md,258.5,16,CASO MASACRE DE SANTO DOMINGO VS. COLOMBIA,30 de noviembre de 2012,https://www.corteidh.or.cr/docs/casos/articulos/seriec_263_esp.pdf
+Serie C No. 264,264,EXISTENTE,seriec_264.pdf,seriec_264.md,255.6,14,CASO MASACRES DE EL MOZOTE Y LUGARES ALEDAÑOS VS. EL SALVADOR,25 de octubre de 2012,https://www.corteidh.or.cr/docs/casos/articulos/seriec_264_esp.pdf
+Serie C No. 265,265,EXISTENTE,seriec_265.pdf,seriec_265.md,1187.6,112,CASO MÉMOLI VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_265_esp.pdf
+Serie C No. 266,266,EXISTENTE,seriec_266.pdf,seriec_266.md,940.2,110,CASO DE LA CORTE SUPREMA DE JUSTICIA (QUINTANA COELLO Y OTROS) VS.,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_266_esp.pdf
+Serie C No. 267,267,EXISTENTE,seriec_267.pdf,seriec_267.md,1167.2,83,CASO GARCÍA LUCERO y OTRAS Vs. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_267_esp.pdf
+Serie C No. 268,268,EXISTENTE,seriec_268.pdf,seriec_268.md,1200.7,140,CASO DEL TRIBUNAL CONSTITUCIONAL (CAMBA CAMPOS Y OTROS) VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_268_esp.pdf
+Serie C No. 269,269,EXISTENTE,seriec_269.pdf,seriec_269.md,1024.2,80,CASO LUNA LÓPEZ VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_269_esp.pdf
+Serie C No. 270,270,EXISTENTE,seriec_270.pdf,seriec_270.md,2189.5,180,CASO DE LAS COMUNIDADES AFRODESCENDIENTES DESPLAZADAS DE LA CUENCA DEL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_270_esp.pdf
+Serie C No. 271,271,EXISTENTE,seriec_271.pdf,seriec_271.md,834.0,71,CASO GUTIÉRREZ Y FAMILIA VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_271_esp.pdf
+Serie C No. 272,272,EXISTENTE,seriec_272.pdf,seriec_272.md,1239.4,91,CASO FAMILIA PACHECO TINEO VS. ESTADO PLURINACIONAL DE BOLIVIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_272_esp.pdf
+Serie C No. 273,273,EXISTENTE,seriec_273.pdf,seriec_273.md,533.3,34,CASO GARCÍA CRUZ Y SÁNCHEZ SILVESTRE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_273_esp.pdf
+Serie C No. 274,274,EXISTENTE,seriec_274.pdf,seriec_274.md,864.0,101,CASO OSORIO RIVERA Y FAMILIARES VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_274_esp.pdf
+Serie C No. 275,275,EXISTENTE,seriec_275.pdf,seriec_275.md,1628.6,132,CASO J. VS. PERÚ**,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_275_esp.pdf
+Serie C No. 276,276,EXISTENTE,seriec_276.pdf,seriec_276.md,1295.4,105,CASO LIAKAT ALI ALIBUX VS. SURINAME,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_276_esp.pdf
+Serie C No. 277,277,EXISTENTE,seriec_277.pdf,seriec_277.md,1005.1,102,CASO VELIZ FRANCO Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_277_esp.pdf
+Serie C No. 278,278,EXISTENTE,seriec_278.pdf,seriec_278.md,1066.7,85,CASO BREWER CARÍAS VS. VENEZUELA,11 de julio de 2012,https://www.corteidh.or.cr/docs/casos/articulos/seriec_278_esp.pdf
+Serie C No. 279,279,EXISTENTE,seriec_279.pdf,seriec_279.md,1736.2,175,CASO NORÍN CATRIMÁN Y OTROS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_279_esp.pdf
+Serie C No. 280,280,EXISTENTE,seriec_280.pdf,seriec_280.md,221.5,7,CASO DE LA CORTE SUPREMA DE JUSTICIA (QUINTANA COELLO Y OTROS) VS.,"23 de agosto de 
+2013",https://www.corteidh.or.cr/docs/casos/articulos/seriec_280_esp.pdf
+Serie C No. 281,281,EXISTENTE,seriec_281.pdf,seriec_281.md,1037.6,101,CASO HERMANOS LANDAETA MEJÍAS Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_281_esp.pdf
+Serie C No. 282,282,EXISTENTE,seriec_282.pdf,seriec_282.md,1665.5,173,CASO DE PERSONAS DOMINICANAS Y HAITIANAS EXPULSADAS VS. REPÚBLICA,20 de agosto de 2014,https://www.corteidh.or.cr/docs/casos/articulos/seriec_282_esp.pdf
+Serie C No. 283,283,EXISTENTE,seriec_283.pdf,seriec_283.md,1178.7,101,CASO DEFENSOR DE DERECHOS HUMANOS Y OTROS VS. GUATEMALA*,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_283_esp.pdf
+Serie C No. 284,284,EXISTENTE,seriec_284.pdf,seriec_284.md,1053.6,98,CASO DE LOS PUEBLOS INDÍGENAS KUNA DE MADUNGANDÍ Y EMBERÁ DE BAYANO Y,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_284_esp.pdf
+Serie C No. 285,285,EXISTENTE,seriec_285.pdf,seriec_285.md,989.3,88,CASO ROCHAC HERNÁNDEZ Y OTROS VS. EL SALVADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_285_esp.pdf
+Serie C No. 286,286,EXISTENTE,seriec_286.pdf,seriec_286.md,711.3,51,"En el Caso Tarazona Arrieta y otros,",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_286_esp.pdf
+Serie C No. 287,287,EXISTENTE,seriec_287.pdf,seriec_287.md,2680.1,235,CASO RODRÍGUEZ VERA Y OTROS (DESAPARECIDOS DEL PALACIO DE JUSTICIA),,https://www.corteidh.or.cr/docs/casos/articulos/seriec_287_esp.pdf
+Serie C No. 288,288,EXISTENTE,seriec_288.pdf,seriec_288.md,782.9,76,CASO ARGÜELLES Y OTROS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_288_esp.pdf
+Serie C No. 289,289,EXISTENTE,seriec_289.pdf,seriec_289.md,1334.5,120,CASO ESPINOZA GONZÁLES VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_289_esp.pdf
+Serie C No. 290,290,EXISTENTE,seriec_290.pdf,seriec_290.md,131.1,16,CASO OSORIO RIVERA Y FAMILIARES VS. PERÚ,"26 de 
+noviembre de 2013",https://www.corteidh.or.cr/docs/casos/articulos/seriec_290_esp.pdf
+Serie C No. 291,291,EXISTENTE,seriec_291.pdf,seriec_291.md,266.5,17,CASO J. VS. PERÚ,27 de noviembre de 2013,https://www.corteidh.or.cr/docs/casos/articulos/seriec_291_esp.pdf
+Serie C No. 292,292,EXISTENTE,seriec_292.pdf,seriec_292.md,4300.7,176,CASO CRUZ SÁNCHEZ Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_292_esp.pdf
+Serie C No. 293,293,EXISTENTE,seriec_293.pdf,seriec_293.md,1573.9,202,CASO GRANIER Y OTROS (RADIO CARACAS TELEVISIÓN) VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_293_esp.pdf
+Serie C No. 294,294,EXISTENTE,seriec_294.pdf,seriec_294.md,216.1,7,CASO ARGÜELLES Y OTROS VS. ARGENTINA,20 de noviembre de 2014,https://www.corteidh.or.cr/docs/casos/articulos/seriec_294_esp.pdf
+Serie C No. 295,295,EXISTENTE,seriec_295.pdf,seriec_295.md,204.2,11,CASO ESPINOZA GONZÁLES VS. PERÚ,"20 de 
+noviembre de 2014",https://www.corteidh.or.cr/docs/casos/articulos/seriec_295_esp.pdf
+Serie C No. 296,296,EXISTENTE,seriec_296.pdf,seriec_296.md,1196.7,98,CASO CANALES HUAPAYA Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_296_esp.pdf
+Serie C No. 297,297,EXISTENTE,seriec_297.pdf,seriec_297.md,1120.6,134,CASO WONG HO WING** VS. PERÚ,27 de enero de 2010,https://www.corteidh.or.cr/docs/casos/articulos/seriec_297_esp.pdf
+Serie C No. 298,298,EXISTENTE,seriec_298.pdf,seriec_298.md,1252.9,161,CASO GONZALES LLUY Y OTROS VS. ECUADOR*,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_298_esp.pdf
+Serie C No. 299,299,EXISTENTE,seriec_299.pdf,seriec_299.md,1563.3,155,CASO COMUNIDAD CAMPESINA DE SANTA BÁRBARA VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_299_esp.pdf
+Serie C No. 300,300,EXISTENTE,seriec_300.pdf,seriec_300.md,512.4,59,"En el Caso Omar Humberto Maldonado Vargas y otros,",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_300_esp.pdf
+Serie C No. 301,301,EXISTENTE,seriec_301.pdf,seriec_301.md,1465.8,118,CASO GALINDO CÁRDENAS Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_301_esp.pdf
+Serie C No. 302,302,EXISTENTE,seriec_302.pdf,seriec_302.md,1060.4,110,CASO LÓPEZ LONE Y OTROS VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_302_esp.pdf
+Serie C No. 303,303,EXISTENTE,seriec_303.pdf,seriec_303.md,816.1,77,CASO RUANO TORRES Y OTROS VS. EL SALVADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_303_esp.pdf
+Serie C No. 304,304,EXISTENTE,seriec_304.pdf,seriec_304.md,1693.8,115,CASO COMUNIDAD GARÍFUNA DE PUNTA PIEDRA Y SUS MIEMBROS VS.,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_304_esp.pdf
+Serie C No. 305,305,EXISTENTE,seriec_305.pdf,seriec_305.md,1195.1,101,"En el Caso Comunidad Garífuna Triunfo de la Cruz y sus miembros,",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_305_esp.pdf
+Serie C No. 306,306,EXISTENTE,seriec_306.pdf,seriec_306.md,1003.5,67,CASO GARCÍA IBARRA Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_306_esp.pdf
+Serie C No. 307,307,EXISTENTE,seriec_307.pdf,seriec_307.md,1474.6,129,CASO VELÁSQUEZ PAIZ Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_307_esp.pdf
+Serie C No. 308,308,EXISTENTE,seriec_308.pdf,seriec_308.md,727.9,79,CASO QUISPIALAYA VILCAPOMA VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_308_esp.pdf
+Serie C No. 309,309,EXISTENTE,seriec_309.pdf,seriec_309.md,1455.7,109,CASO PUEBLOS KALIÑA Y LOKONO VS. SURINAM,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_309_esp.pdf
+Serie C No. 310,310,EXISTENTE,seriec_310.pdf,seriec_310.md,838.7,81,CASO DUQUE VS. COLOMBIA1,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_310_esp.pdf
+Serie C No. 311,311,EXISTENTE,seriec_311.pdf,seriec_311.md,893.2,71,CASO MALDONADO ORDOÑEZ VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_311_esp.pdf
+Serie C No. 312,312,EXISTENTE,seriec_312.pdf,seriec_312.md,1461.6,141,CASO CHINCHILLA SANDOVAL VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_312_esp.pdf
+Serie C No. 313,313,EXISTENTE,seriec_313.pdf,seriec_313.md,130.5,7,CASO WONG HO WING VS. PERÚ,"30 de junio de 
+2015",https://www.corteidh.or.cr/docs/casos/articulos/seriec_313_esp.pdf
+Serie C No. 314,314,EXISTENTE,seriec_314.pdf,seriec_314.md,782.4,96,CASO TENORIO ROCA Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_314_esp.pdf
+Serie C No. 315,315,EXISTENTE,seriec_315.pdf,seriec_315.md,977.9,78,CASO FLOR FREIRE VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_315_esp.pdf
+Serie C No. 316,316,EXISTENTE,seriec_316.pdf,seriec_316.md,1159.2,80,CASO HERRERA ESPINOZA Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_316_esp.pdf
+Serie C No. 317,317,EXISTENTE,seriec_317.pdf,seriec_317.md,162.0,8,CASO LÓPEZ LONE Y OTROS VS. HONDURAS,5 de octubre de 2015,https://www.corteidh.or.cr/docs/casos/articulos/seriec_317_esp.pdf
+Serie C No. 318,318,EXISTENTE,seriec_318.pdf,seriec_318.md,1500.9,163,CASO TRABAJADORES DE LA HACIENDA BRASIL VERDE VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_318_esp.pdf
+Serie C No. 319,319,EXISTENTE,seriec_319.pdf,seriec_319.md,1159.1,85,CASO POLLO RIVERA Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_319_esp.pdf
+Serie C No. 320,320,EXISTENTE,seriec_320.pdf,seriec_320.md,218.5,9,CASO QUISPIALAYA VILCAPOMA VS. PERÚ,23 de noviembre de 2015,https://www.corteidh.or.cr/docs/casos/articulos/seriec_320_esp.pdf
+Serie C No. 321,321,EXISTENTE,seriec_321.pdf,seriec_321.md,215.1,8,CASO CANALES HUAPAYA Y OTROS VS. PERÚ,24 de junio de 2015,https://www.corteidh.or.cr/docs/casos/articulos/seriec_321_esp.pdf
+Serie C No. 322,322,EXISTENTE,seriec_322.pdf,seriec_322.md,191.6,6,CASO DUQUE VS. COLOMBIA1,26 de febrero de 2016,https://www.corteidh.or.cr/docs/casos/articulos/seriec_322_esp.pdf
+Serie C No. 323,323,EXISTENTE,seriec_323.pdf,seriec_323.md,223.1,9,CASO GALINDO CÁRDENAS Y OTROS VS. PERÚ,2 de octubre de 2015,https://www.corteidh.or.cr/docs/casos/articulos/seriec_323_esp.pdf
+Serie C No. 324,324,EXISTENTE,seriec_324.pdf,seriec_324.md,142.7,7,CASO COMUNIDAD CAMPESINA DE SANTA BÁRBARA VS. PERÚ,"1 de 
+septiembre de 2015",https://www.corteidh.or.cr/docs/casos/articulos/seriec_324_esp.pdf
+Serie C No. 325,325,EXISTENTE,seriec_325.pdf,seriec_325.md,1993.5,171,CASO YARCE Y OTRAS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_325_esp.pdf
+Serie C No. 326,326,EXISTENTE,seriec_326.pdf,seriec_326.md,932.1,29,CASO GÓMEZ MURILLO Y OTROS VS. COSTA RICA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_326_esp.pdf
+Serie C No. 327,327,EXISTENTE,seriec_327.pdf,seriec_327.md,619.8,57,CASO VALENCIA HINOJOSA Y OTRA VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_327_esp.pdf
+Serie C No. 328,328,EXISTENTE,seriec_328.pdf,seriec_328.md,2189.3,139,CASO MIEMBROS DE LA ALDEA CHICHUPAC Y COMUNIDADES VECINAS DEL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_328_esp.pdf
+Serie C No. 329,329,EXISTENTE,seriec_329.pdf,seriec_329.md,1199.4,120,CASO I.V.* VS. BOLIVIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_329_esp.pdf
+Serie C No. 330,330,EXISTENTE,seriec_330.pdf,seriec_330.md,694.4,69,CASO ANDRADE SALMÓN VS. BOLIVIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_330_esp.pdf
+Serie C No. 331,331,EXISTENTE,seriec_331.pdf,seriec_331.md,560.4,66,CASO ZEGARRA MARÍN VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_331_esp.pdf
+Serie C No. 332,332,EXISTENTE,seriec_332.pdf,seriec_332.md,986.3,78,CASO VÁSQUEZ DURAND Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_332_esp.pdf
+Serie C No. 333,333,EXISTENTE,seriec_333.pdf,seriec_333.md,792.5,92,CASO FAVELA NOVA BRASILIA VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_333_esp.pdf
+Serie C No. 334,334,EXISTENTE,seriec_334.pdf,seriec_334.md,1240.8,67,CASO ACOSTA Y OTROS VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_334_esp.pdf
+Serie C No. 335,335,EXISTENTE,seriec_335.pdf,seriec_335.md,110.7,11,CASO POLLO RIVERA Y OTROS VS. PERÚ,"21 de octubre 
+de 2016",https://www.corteidh.or.cr/docs/casos/articulos/seriec_335_esp.pdf
+Serie C No. 336,336,EXISTENTE,seriec_336.pdf,seriec_336.md,77.9,10,CASO I.V. VS. BOLIVIA,"30 de 
+noviembre de 2016",https://www.corteidh.or.cr/docs/casos/articulos/seriec_336_esp.pdf
+Serie C No. 337,337,EXISTENTE,seriec_337.pdf,seriec_337.md,124.4,10,CASO TRABAJADORES DE LA HACIENDA BRASIL VERDE VS. BRASIL,20 de octubre de 2016,https://www.corteidh.or.cr/docs/casos/articulos/seriec_337_esp.pdf
+Serie C No. 338,338,EXISTENTE,seriec_338.pdf,seriec_338.md,698.1,79,CASO ORTIZ HERNÁNDEZ Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_338_esp.pdf
+Serie C No. 339,339,EXISTENTE,seriec_339.pdf,seriec_339.md,606.2,66,CASO GUTIÉRREZ HERNÁNDEZ Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_339_esp.pdf
+Serie C No. 340,340,EXISTENTE,seriec_340.pdf,seriec_340.md,1418.9,126,CASO LAGOS DEL CAMPO VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_340_esp.pdf
+Serie C No. 341,341,EXISTENTE,seriec_341.pdf,seriec_341.md,872.7,138,CASO VEREDA LA ESPERANZA VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_341_esp.pdf
+Serie C No. 342,342,EXISTENTE,seriec_342.pdf,seriec_342.md,740.8,62,CASO PACHECO LEÓN Y OTROS VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_342_esp.pdf
+Serie C No. 343,343,EXISTENTE,seriec_343.pdf,seriec_343.md,178.4,19,CASO YARCE Y OTRAS VS. COLOMBIA,"22 de noviembre 
+de 2016",https://www.corteidh.or.cr/docs/casos/articulos/seriec_343_esp.pdf
+Serie C No. 344,344,EXISTENTE,seriec_344.pdf,seriec_344.md,1043.9,107,CASO TRABAJADORES CESADOS DE PETROPERÚ Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_344_esp.pdf
+Serie C No. 345,345,EXISTENTE,seriec_345.pdf,seriec_345.md,155.9,15,CASO FAVELA NOVA BRASILIA VS. BRASIL,16 de febrero de 2017,https://www.corteidh.or.cr/docs/casos/articulos/seriec_345_esp.pdf
+Serie C No. 346,346,EXISTENTE,seriec_346.pdf,seriec_346.md,590.3,56,CASO PUEBLO INDÍGENA XUCURU Y SUS MIEMBROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_346_esp.pdf
+Serie C No. 347,347,EXISTENTE,seriec_347.pdf,seriec_347.md,65.3,7,CASO ZEGARRA MARÍN VS. PERÚ,"15 de febrero 
+de 2017",https://www.corteidh.or.cr/docs/casos/articulos/seriec_347_esp.pdf
+Serie C No. 348,348,EXISTENTE,seriec_348.pdf,seriec_348.md,755.9,109,CASO SAN MIGUEL SOSA Y OTRAS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_348_esp.pdf
+Serie C No. 349,349,EXISTENTE,seriec_349.pdf,seriec_349.md,660.1,90,CASO POBLETE VILCHES Y OTROS VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_349_esp.pdf
+Serie C No. 350,350,EXISTENTE,seriec_350.pdf,seriec_350.md,756.7,122,"CASO V.R.P., V.P.C.* Y OTROS VS. NICARAGUA",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_350_esp.pdf
+Serie C No. 351,351,EXISTENTE,seriec_351.pdf,seriec_351.md,44711.5,140,CASO RAMÍREZ ESCOBAR Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_351_esp.pdf
+Serie C No. 352,352,EXISTENTE,seriec_352.pdf,seriec_352.md,723.9,72,CASO CARVAJAL CARVAJAL Y OTROS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_352_esp.pdf
+Serie C No. 353,353,EXISTENTE,seriec_353.pdf,seriec_353.md,678.5,106,CASO HERZOG Y OTROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_353_esp.pdf
+Serie C No. 354,354,EXISTENTE,seriec_354.pdf,seriec_354.md,1089.3,177,CASO AMRHEIN Y OTROS VS. COSTA RICA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_354_esp.pdf
+Serie C No. 355,355,EXISTENTE,seriec_355.pdf,seriec_355.md,581.9,51,CASO MUNÁRRIZ ESCOBAR Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_355_esp.pdf
+Serie C No. 356,356,EXISTENTE,seriec_356.pdf,seriec_356.md,958.2,63,CASO COC MAX Y OTROS (MASACRE DE XAMÁN) VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_356_esp.pdf
+Serie C No. 357,357,EXISTENTE,seriec_357.pdf,seriec_357.md,100.2,11,CASO GUTIÉRREZ HERNÁNDEZ Y OTROS VS. GUATEMALA,24 de agosto de 2017,https://www.corteidh.or.cr/docs/casos/articulos/seriec_357_esp.pdf
+Serie C No. 358,358,EXISTENTE,seriec_358.pdf,seriec_358.md,204.9,12,CASO TRABAJADORES CESADOS DE PETROPERÚ Y OTROS VS. PERÚ,23 de noviembre de 2017,https://www.corteidh.or.cr/docs/casos/articulos/seriec_358_esp.pdf
+Serie C No. 359,359,EXISTENTE,seriec_359.pdf,seriec_359.md,1292.9,120,CASO CUSCUL PIVARAL Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_359_esp.pdf
+Serie C No. 360,360,EXISTENTE,seriec_360.pdf,seriec_360.md,1037.4,89,CASO TERRONES SILVA Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_360_esp.pdf
+Serie C No. 361,361,EXISTENTE,seriec_361.pdf,seriec_361.md,465.8,31,CASO ESCALERAS MEJÍA Y OTROS VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_361_esp.pdf
+Serie C No. 362,362,EXISTENTE,seriec_362.pdf,seriec_362.md,1240.0,115,CASO LÓPEZ SOTO Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_362_esp.pdf
+Serie C No. 363,363,EXISTENTE,seriec_363.pdf,seriec_363.md,837.9,62,CASO ISAZA URIBE Y OTROS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_363_esp.pdf
+Serie C No. 364,364,EXISTENTE,seriec_364.pdf,seriec_364.md,598.1,84,,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_364_esp.pdf
+Serie C No. 365,365,EXISTENTE,seriec_365.pdf,seriec_365.md,153.7,9,CASO CARVAJAL CARVAJAL Y OTROS VS. COLOMBIA,13 de marzo de 2018,https://www.corteidh.or.cr/docs/casos/articulos/seriec_365_esp.pdf
+Serie C No. 366,366,EXISTENTE,seriec_366.pdf,seriec_366.md,208.6,7,CASO LAGOS DEL CAMPO VS. PERÚ,31 de agosto de 2017,https://www.corteidh.or.cr/docs/casos/articulos/seriec_366_esp.pdf
+Serie C No. 367,367,EXISTENTE,seriec_367.pdf,seriec_367.md,218.8,16,CASO VEREDA LA ESPERANZA VS. COLOMBIA,31 de agosto de 2017,https://www.corteidh.or.cr/docs/casos/articulos/seriec_367_esp.pdf
+Serie C No. 368,368,EXISTENTE,seriec_368.pdf,seriec_368.md,1072.1,93,CASO OMEARA CARRASCAL Y OTROS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_368_esp.pdf
+Serie C No. 369,369,EXISTENTE,seriec_369.pdf,seriec_369.md,178.9,21,CASO TRUEBA ARCINIEGA Y OTROS VS. MÉXICO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_369_esp.pdf
+Serie C No. 370,370,EXISTENTE,seriec_370.pdf,seriec_370.md,1584.6,119,CASO ALVARADO ESPINOZA Y OTROS VS. MÉXICO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_370_esp.pdf
+Serie C No. 371,371,EXISTENTE,seriec_371.pdf,seriec_371.md,1509.6,145,CASO MUJERES VÍCTIMAS DE TORTURA SEXUAL EN ATENCO VS. MÉXICO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_371_esp.pdf
+Serie C No. 372,372,EXISTENTE,seriec_372.pdf,seriec_372.md,572.3,38,CASO ÓRDENES GUERRA Y OTROS VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_372_esp.pdf
+Serie C No. 373,373,EXISTENTE,seriec_373.pdf,seriec_373.md,649.5,38,CASO COLINDRES SCHONENBERG VS. EL SALVADOR,"1 de enero de 
+2019",https://www.corteidh.or.cr/docs/casos/articulos/seriec_373_esp.pdf
+Serie C No. 374,374,EXISTENTE,seriec_374.pdf,seriec_374.md,764.3,56,CASO VILLASEÑOR VELARDE Y OTROS VS. GUATEMALA,1 de enero de 2019,https://www.corteidh.or.cr/docs/casos/articulos/seriec_374_esp.pdf
+Serie C No. 375,375,EXISTENTE,seriec_375.pdf,seriec_375.md,840.0,77,CASO MUELLE FLORES VS. PERÚ,1 de enero de 2019,https://www.corteidh.or.cr/docs/casos/articulos/seriec_375_esp.pdf
+Serie C No. 376,376,EXISTENTE,seriec_376.pdf,seriec_376.md,462.1,33,CASO MARTÍNEZ CORONADO VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_376_esp.pdf
+Serie C No. 377,377,EXISTENTE,seriec_377.pdf,seriec_377.md,555.7,47,CASO ARROM SUHURT Y OTROS VS. PARAGUAY,16 de enero de 2019,https://www.corteidh.or.cr/docs/casos/articulos/seriec_377_esp.pdf
+Serie C No. 378,378,EXISTENTE,seriec_378.pdf,seriec_378.md,148.1,7,CASO CUSCUL PIVARAL Y OTROS VS. GUATEMALA,23 de agosto de 2018,https://www.corteidh.or.cr/docs/casos/articulos/seriec_378_esp.pdf
+Serie C No. 379,379,EXISTENTE,seriec_379.pdf,seriec_379.md,159.3,8,CASO LÓPEZ SOTO Y OTROS VS. VENEZUELA,26 de septiembre de 2018,https://www.corteidh.or.cr/docs/casos/articulos/seriec_379_esp.pdf
+Serie C No. 380,380,EXISTENTE,seriec_380.pdf,seriec_380.md,601.4,50,CASO ÁLVAREZ RAMOS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_380_esp.pdf
+Serie C No. 381,381,EXISTENTE,seriec_381.pdf,seriec_381.md,119.6,8,CASO ALVARADO ESPINOZA Y OTROS VS. MÉXICO,28 de noviembre de 2018,https://www.corteidh.or.cr/docs/casos/articulos/seriec_381_esp.pdf
+Serie C No. 382,382,EXISTENTE,seriec_382.pdf,seriec_382.md,684.7,30,CASO GORIGOITÍA VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_382_esp.pdf
+Serie C No. 383,383,EXISTENTE,seriec_383.pdf,seriec_383.md,397.7,29,CASO RICO VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_383_esp.pdf
+Serie C No. 384,384,EXISTENTE,seriec_384.pdf,seriec_384.md,777.0,62,CASO RUIZ FUENTES Y OTRA VS. GUATEMALA**,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_384_esp.pdf
+Serie C No. 385,385,EXISTENTE,seriec_385.pdf,seriec_385.md,530.7,40,CASO PERRONE Y PRECKEL VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_385_esp.pdf
+Serie C No. 386,386,EXISTENTE,seriec_386.pdf,seriec_386.md,790.0,68,CASO VALENZUELA ÁVILA VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_386_esp.pdf
+Serie C No. 387,387,EXISTENTE,seriec_387.pdf,seriec_387.md,581.1,55,CASO RODRÍGUEZ REVOLORIO Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_387_esp.pdf
+Serie C No. 388,388,EXISTENTE,seriec_388.pdf,seriec_388.md,727.8,61,CASO ROSADIO VILLAVICENCIO VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_388_esp.pdf
+Serie C No. 389,389,EXISTENTE,seriec_389.pdf,seriec_389.md,137.0,6,CASO OMEARA CARRASCAL Y OTROS VS. COLOMBIA,"21 de noviembre de 
+2018",https://www.corteidh.or.cr/docs/casos/articulos/seriec_389_esp.pdf
+Serie C No. 390,390,EXISTENTE,seriec_390.pdf,seriec_390.md,557.1,42,CASO GIRÓN Y OTRO VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_390_esp.pdf
+Serie C No. 391,391,EXISTENTE,seriec_391.pdf,seriec_391.md,485.1,45,"En el Caso Romero Feris Vs. Argentina,",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_391_esp.pdf
+Serie C No. 392,392,EXISTENTE,seriec_392.pdf,seriec_392.md,597.1,55,"En el Caso Díaz Loreto y otros Vs. Venezuela,",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_392_esp.pdf
+Serie C No. 393,393,EXISTENTE,seriec_393.pdf,seriec_393.md,816.8,56,CASO GÓMEZ VIRULA Y OTROS VS. GUATEMALA,1 de enero de 2019,https://www.corteidh.or.cr/docs/casos/articulos/seriec_393_esp.pdf
+Serie C No. 394,394,EXISTENTE,seriec_394.pdf,seriec_394.md,1216.5,96,CASO ASOCIACIÓN NACIONAL DE CESANTES Y JUBILADOS DE LA SUPERINTENDENCIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_394_esp.pdf
+Serie C No. 395,395,EXISTENTE,seriec_395.pdf,seriec_395.md,668.7,60,CASO HERNÁNDEZ VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_395_esp.pdf
+Serie C No. 396,396,EXISTENTE,seriec_396.pdf,seriec_396.md,1104.0,95,CASO LÓPEZ Y OTROS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_396_esp.pdf
+Serie C No. 397,397,EXISTENTE,seriec_397.pdf,seriec_397.md,496.8,43,CASO JENKINS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_397_esp.pdf
+Serie C No. 398,398,EXISTENTE,seriec_398.pdf,seriec_398.md,588.7,55,CASO MONTESINOS MEJÍA VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_398_esp.pdf
+Serie C No. 399,399,EXISTENTE,seriec_399.pdf,seriec_399.md,455.7,32,CASO CARRANZA ALARCÓN VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_399_esp.pdf
+Serie C No. 400,400,EXISTENTE,seriec_400.pdf,seriec_400.md,2529.1,209,CASO COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_400_esp.pdf
+Serie C No. 401,401,EXISTENTE,seriec_401.pdf,seriec_401.md,403.5,35,CASO NOGUERA Y OTRA VS. PARAGUAY,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_401_esp.pdf
+Serie C No. 402,402,EXISTENTE,seriec_402.pdf,seriec_402.md,795.1,79,CASO AZUL ROJAS MARÍN Y OTRA VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_402_esp.pdf
+Serie C No. 403,403,EXISTENTE,seriec_403.pdf,seriec_403.md,648.3,57,CASO ROCHE AZAÑA Y OTROS VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_403_esp.pdf
+Serie C No. 404,404,EXISTENTE,seriec_404.pdf,seriec_404.md,715.4,69,CASO SPOLTORE VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_404_esp.pdf
+Serie C No. 405,405,EXISTENTE,seriec_405.pdf,seriec_405.md,927.5,85,CASO GUZMÁN ALBARRACÍN Y OTRAS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_405_esp.pdf
+Serie C No. 406,406,EXISTENTE,seriec_406.pdf,seriec_406.md,889.1,72,CASO PETRO URREGO VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_406_esp.pdf
+Serie C No. 407,407,EXISTENTE,seriec_407.pdf,seriec_407.md,2227.8,192,CASO EMPLEADOS DE LA FÁBRICA DE FUEGOS EN SANTO ANTÔNIO DE JESUS Y,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_407_esp.pdf
+Serie C No. 408,408,EXISTENTE,seriec_408.pdf,seriec_408.md,326.4,23,CASO VALLE AMBROSIO Y OTRO VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_408_esp.pdf
+Serie C No. 409,409,EXISTENTE,seriec_409.pdf,seriec_409.md,753.2,52,CASO URRUTIA LAUBREAUX VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_409_esp.pdf
+Serie C No. 410,410,EXISTENTE,seriec_410.pdf,seriec_410.md,505.5,47,CASO ACOSTA MARTÍNEZ Y OTROS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_410_esp.pdf
+Serie C No. 411,411,EXISTENTE,seriec_411.pdf,seriec_411.md,507.7,48,CASO FERNÁNDEZ PRIETO Y TUMBEIRO VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_411_esp.pdf
+Serie C No. 412,412,EXISTENTE,seriec_412.pdf,seriec_412.md,780.9,62,CASO MARTÍNEZ ESQUIVIA VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_412_esp.pdf
+Serie C No. 413,413,EXISTENTE,seriec_413.pdf,seriec_413.md,200.3,13,CASO ASOCIACIÓN NACIONAL DE CESANTES Y JUBILADOS DE LA,21 de noviembre de 2019,https://www.corteidh.or.cr/docs/casos/articulos/seriec_413_esp.pdf
+Serie C No. 414,414,EXISTENTE,seriec_414.pdf,seriec_414.md,187.2,9,CASO ROSADIO VILLAVICENCIO VS. PERÚ,14 de octubre de 2019,https://www.corteidh.or.cr/docs/casos/articulos/seriec_414_esp.pdf
+Serie C No. 415,415,EXISTENTE,seriec_415.pdf,seriec_415.md,597.2,56,CASO OLIVARES MUÑOZ Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_415_esp.pdf
+Serie C No. 416,416,EXISTENTE,seriec_416.pdf,seriec_416.md,317.4,26,CASO ALMEIDA VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_416_esp.pdf
+Serie C No. 417,417,EXISTENTE,seriec_417.pdf,seriec_417.md,580.6,52,CASO MOTA ABARULLO Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_417_esp.pdf
+Serie C No. 418,418,EXISTENTE,seriec_418.pdf,seriec_418.md,167.2,9,CASO ROCHE AZAÑA Y OTROS VS. NICARAGUA,3 de junio de 2020,https://www.corteidh.or.cr/docs/casos/articulos/seriec_418_esp.pdf
+Serie C No. 419,419,EXISTENTE,seriec_419.pdf,seriec_419.md,895.8,90,CASO CASA NINA VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_419_esp.pdf
+Serie C No. 420,420,EXISTENTE,seriec_420.pdf,seriec_420.md,412.7,10,CASO COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA,6 de febrero de 2020,https://www.corteidh.or.cr/docs/casos/articulos/seriec_420_esp.pdf
+Serie C No. 421,421,EXISTENTE,seriec_421.pdf,seriec_421.md,647.2,49,CASO CORDERO BERNAL VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_421_esp.pdf
+Serie C No. 422,422,EXISTENTE,seriec_422.pdf,seriec_422.md,1201.1,82,"En el Caso Vicky Hernández y otras Vs. Honduras,",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_422_esp.pdf
+Serie C No. 423,423,EXISTENTE,seriec_423.pdf,seriec_423.md,1448.3,127,CASO GUACHALÁ CHIMBO Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_423_esp.pdf
+Serie C No. 424,424,EXISTENTE,seriec_424.pdf,seriec_424.md,910.6,62,"CASO GUERRERO, MOLINA Y OTROS VS. VENEZUELA",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_424_esp.pdf
+Serie C No. 425,425,EXISTENTE,seriec_425.pdf,seriec_425.md,624.2,38,CASO MOYA SOLÍS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_425_esp.pdf
+Serie C No. 426,426,EXISTENTE,seriec_426.pdf,seriec_426.md,1015.2,53,CASO GRIJALVA BUENO VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_426_esp.pdf
+Serie C No. 427,427,EXISTENTE,seriec_427.pdf,seriec_427.md,386.4,10,CASO EMPLEADOS DE LA FÁBRICA DE FUEGOS EN SANTO ANTÔNIO DE JESUS Y,"15 
+de julio de 2020",https://www.corteidh.or.cr/docs/casos/articulos/seriec_427_esp.pdf
+Serie C No. 428,428,EXISTENTE,seriec_428.pdf,seriec_428.md,225.1,9,CASO MARTÍNEZ ESQUIVIA VS. COLOMBIA,6 de octubre de 2020,https://www.corteidh.or.cr/docs/casos/articulos/seriec_428_esp.pdf
+Serie C No. 429,429,EXISTENTE,seriec_429.pdf,seriec_429.md,912.1,63,CASO RÍOS AVALOS Y OTRO VS. PARAGUAY,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_429_esp.pdf
+Serie C No. 430,430,EXISTENTE,seriec_430.pdf,seriec_430.md,834.4,51,CASO VILLARROEL MERINO Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_430_esp.pdf
+Serie C No. 431,431,EXISTENTE,seriec_431.pdf,seriec_431.md,1082.4,92,CASO BEDOYA LIMA Y OTRA VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_431_esp.pdf
+Serie C No. 432,432,EXISTENTE,seriec_432.pdf,seriec_432.md,1150.6,93,CASO DE LOS BUZOS MISKITOS (LEMOTH MORRIS Y OTROS) VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_432_esp.pdf
+Serie C No. 433,433,EXISTENTE,seriec_433.pdf,seriec_433.md,406.5,11,CASO CASA NINA VS. PERÚ,24 de noviembre de 2020,https://www.corteidh.or.cr/docs/casos/articulos/seriec_433_esp.pdf
+Serie C No. 434,434,EXISTENTE,seriec_434.pdf,seriec_434.md,443.9,36,CASO GARZÓN GUZMÁN Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_434_esp.pdf
+Serie C No. 435,435,EXISTENTE,seriec_435.pdf,seriec_435.md,840.0,65,CASO BARBOSA DE SOUZA Y OTROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_435_esp.pdf
+Serie C No. 436,436,EXISTENTE,seriec_436.pdf,seriec_436.md,943.7,61,CASO GONZÁLEZ Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_436_esp.pdf
+Serie C No. 437,437,EXISTENTE,seriec_437.pdf,seriec_437.md,1184.8,100,CASO FAMILIA JULIEN GRISONAS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_437_esp.pdf
+Serie C No. 438,438,EXISTENTE,seriec_438.pdf,seriec_438.md,866.1,69,CASO CUYA LAVY Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_438_esp.pdf
+Serie C No. 439,439,EXISTENTE,seriec_439.pdf,seriec_439.md,892.0,81,CASO VERA ROJAS Y OTROS VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_439_esp.pdf
+Serie C No. 440,440,EXISTENTE,seriec_440.pdf,seriec_440.md,1335.4,106,CASO PUEBLOS INDÍGENAS MAYA KAQCHIKEL DE SUMPANGO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_440_esp.pdf
+Serie C No. 441,441,EXISTENTE,seriec_441.pdf,seriec_441.md,1235.9,121,CASO MANUELA* Y OTROS VS. EL SALVADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_441_esp.pdf
+Serie C No. 442,442,EXISTENTE,seriec_442.pdf,seriec_442.md,833.9,112,CASO MASACRE DE LA ALDEA LOS JOSEFINOS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_442_esp.pdf
+Serie C No. 443,443,EXISTENTE,seriec_443.pdf,seriec_443.md,2448.9,136,CASO PROFESORES DE CHAÑARAL Y OTRAS MUNICIPALIDADES VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_443_esp.pdf
+Serie C No. 444,444,EXISTENTE,seriec_444.pdf,seriec_444.md,745.1,82,CASO MAIDANIK Y OTROS VS. URUGUAY,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_444_esp.pdf
+Serie C No. 445,445,EXISTENTE,seriec_445.pdf,seriec_445.md,906.9,65,CASO EXTRABAJADORES DEL ORGANISMO JUDICIAL VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_445_esp.pdf
+Serie C No. 446,446,EXISTENTE,seriec_446.pdf,seriec_446.md,1310.3,114,CASO PALACIO URRUTIA Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_446_esp.pdf
+Serie C No. 447,447,EXISTENTE,seriec_447.pdf,seriec_447.md,580.1,63,CASO DIGNA OCHOA Y FAMILIARES VS. MÉXICO*,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_447_esp.pdf
+Serie C No. 448,448,EXISTENTE,seriec_448.pdf,seriec_448.md,874.3,65,CASO FEDERACIÓN NACIONAL DE TRABAJADORES MARÍTIMOS Y PORTUARIOS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_448_esp.pdf
+Serie C No. 449,449,EXISTENTE,seriec_449.pdf,seriec_449.md,836.3,58,CASO PAVEZ PAVEZ VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_449_esp.pdf
+Serie C No. 450,450,EXISTENTE,seriec_450.pdf,seriec_450.md,673.0,57,CASO CASIERRA QUIÑONEZ Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_450_esp.pdf
+Serie C No. 451,451,EXISTENTE,seriec_451.pdf,seriec_451.md,734.8,67,CASO MOYA CHACÓN Y OTRO VS. COSTA RICA*,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_451_esp.pdf
+Serie C No. 452,452,EXISTENTE,seriec_452.pdf,seriec_452.md,787.1,70,CASO MOVILLA GALARCIO Y OTROS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_452_esp.pdf
+Serie C No. 453,453,EXISTENTE,seriec_453.pdf,seriec_453.md,817.8,76,CASO GUEVARA DÍAZ VS. COSTA RICA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_453_esp.pdf
+Serie C No. 454,454,EXISTENTE,seriec_454.pdf,seriec_454.md,697.0,57,CASO SALES PIMENTA VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_454_esp.pdf
+Serie C No. 455,455,EXISTENTE,seriec_455.pdf,seriec_455.md,1863.3,200,CASO INTEGRANTES Y MILITANTES DE LA UNIÓN PATRIÓTICA VS. COLOMBIA,"27 de 
+julio de 2022",https://www.corteidh.or.cr/docs/casos/articulos/seriec_455_esp.pdf
+Serie C No. 456,456,EXISTENTE,seriec_456.pdf,seriec_456.md,145.3,8,CASO CUYA LAVY Y OTROS VS. PERÚ,28 de septiembre de 2021,https://www.corteidh.or.cr/docs/casos/articulos/seriec_456_esp.pdf
+Serie C No. 457,457,EXISTENTE,seriec_457.pdf,seriec_457.md,220.3,14,CASO PUEBLOS INDÍGENAS MAYA KAQCHIKEL DE SUMPANGO,"6 de octubre de 
+2021",https://www.corteidh.or.cr/docs/casos/articulos/seriec_457_esp.pdf
+Serie C No. 458,458,EXISTENTE,seriec_458.pdf,seriec_458.md,155.3,8,CASO MASACRE DE LA ALDEA LOS JOSEFINOS VS. GUATEMALA,"3 
+de noviembre de 2021",https://www.corteidh.or.cr/docs/casos/articulos/seriec_458_esp.pdf
+Serie C No. 459,459,EXISTENTE,seriec_459.pdf,seriec_459.md,158.6,8,CASO EXTRABAJADORES DEL ORGANISMO JUDICIAL VS. GUATEMALA,17 de noviembre de 2021,https://www.corteidh.or.cr/docs/casos/articulos/seriec_459_esp.pdf
+Serie C No. 460,460,EXISTENTE,seriec_460.pdf,seriec_460.md,195.4,16,CASO PROFESORES DE CHAÑARAL Y OTRAS MUNICIPALIDADES VS. CHILE,10 de noviembre de 2021,https://www.corteidh.or.cr/docs/casos/articulos/seriec_460_esp.pdf
+Serie C No. 461,461,EXISTENTE,seriec_461.pdf,seriec_461.md,207.7,9,CASO MANUELA Y OTROS VS. EL SALVADOR,2 de noviembre de 2021,https://www.corteidh.or.cr/docs/casos/articulos/seriec_461_esp.pdf
+Serie C No. 462,462,EXISTENTE,seriec_462.pdf,seriec_462.md,537.6,43,CASO DERAS GARCÍA Y OTROS VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_462_esp.pdf
+Serie C No. 463,463,EXISTENTE,seriec_463.pdf,seriec_463.md,512.8,40,CASO HABBAL Y OTROS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_463_esp.pdf
+Serie C No. 464,464,EXISTENTE,seriec_464.pdf,seriec_464.md,690.1,62,CASO MINA CUERO VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_464_esp.pdf
+Serie C No. 465,465,EXISTENTE,seriec_465.pdf,seriec_465.md,1066.4,82,CASO BENITES CABRERA Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_465_esp.pdf
+Serie C No. 466,466,EXISTENTE,seriec_466.pdf,seriec_466.md,269.8,20,CASO HUACÓN BAIDAL Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_466_esp.pdf
+Serie C No. 467,467,EXISTENTE,seriec_467.pdf,seriec_467.md,851.1,66,CASO FLORES BEDREGAL Y OTRAS VS. BOLIVIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_467_esp.pdf
+Serie C No. 468,468,EXISTENTE,seriec_468.pdf,seriec_468.md,536.1,48,CASO CORTEZ ESPINOZA VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_468_esp.pdf
+Serie C No. 469,469,EXISTENTE,seriec_469.pdf,seriec_469.md,1616.6,141,CASO VALENCIA CAMPOS Y OTROS VS. BOLIVIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_469_esp.pdf
+Serie C No. 470,470,EXISTENTE,seriec_470.pdf,seriec_470.md,694.4,63,CASO TZOMPAXTLE TECPILE Y OTROS VS. MÉXICO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_470_esp.pdf
+Serie C No. 471,471,EXISTENTE,seriec_471.pdf,seriec_471.md,442.0,34,CASO AROCA PALMA Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_471_esp.pdf
+Serie C No. 472,472,EXISTENTE,seriec_472.pdf,seriec_472.md,324.5,24,CASO BISSOON Y OTRO VS. TRINIDAD Y TOBAGO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_472_esp.pdf
+Serie C No. 473,473,EXISTENTE,seriec_473.pdf,seriec_473.md,514.0,44,CASO LEGUIZAMÓN ZAVÁN Y OTROS VS. PARAGUAY,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_473_esp.pdf
+Serie C No. 474,474,EXISTENTE,seriec_474.pdf,seriec_474.md,813.7,47,CASO BRÍTEZ ARCE Y OTROS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_474_esp.pdf
+Serie C No. 475,475,EXISTENTE,seriec_475.pdf,seriec_475.md,1525.3,116,CASO ANGULO LOSADA VS. BOLIVIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_475_esp.pdf
+Serie C No. 476,476,EXISTENTE,seriec_476.pdf,seriec_476.md,657.6,37,CASO DIAL Y OTRO VS. TRINIDAD Y TOBAGO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_476_esp.pdf
+Serie C No. 477,477,EXISTENTE,seriec_477.pdf,seriec_477.md,808.5,63,CASO NISSEN PESSOLANI VS. PARAGUAY,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_477_esp.pdf
+Serie C No. 478,478,EXISTENTE,seriec_478.pdf,seriec_478.md,151.0,7,CASO MAIDANIK Y OTROS VS. URUGUAY,15 de noviembre de 2021,https://www.corteidh.or.cr/docs/casos/articulos/seriec_478_esp.pdf
+Serie C No. 479,479,EXISTENTE,seriec_479.pdf,seriec_479.md,150.8,8,CASO FAMILIA JULIEN GRISONAS VS. ARGENTINA,23 de septiembre de 2021,https://www.corteidh.or.cr/docs/casos/articulos/seriec_479_esp.pdf
+Serie C No. 480,480,EXISTENTE,seriec_480.pdf,seriec_480.md,188.2,9,CASO FEDERACIÓN NACIONAL DE TRABAJADORES MARÍTIMOS Y PORTUARIOS,"1 de 
+febrero de 2022",https://www.corteidh.or.cr/docs/casos/articulos/seriec_480_esp.pdf
+Serie C No. 481,481,EXISTENTE,seriec_481.pdf,seriec_481.md,1160.8,101,CASO BARAONA BRAY VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_481_esp.pdf
+Serie C No. 482,482,EXISTENTE,seriec_482.pdf,seriec_482.md,778.7,89,CASO GARCÍA RODRÍGUEZ Y OTRO VS. MÉXICO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_482_esp.pdf
+Serie C No. 483,483,EXISTENTE,seriec_483.pdf,seriec_483.md,1033.1,82,CASO AGUINAGA AILLÓN VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_483_esp.pdf
+Serie C No. 484,484,EXISTENTE,seriec_484.pdf,seriec_484.md,553.5,66,CASO OLIVERA FUENTES VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_484_esp.pdf
+Serie C No. 485,485,EXISTENTE,seriec_485.pdf,seriec_485.md,1277.5,107,CASO HENDRIX VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_485_esp.pdf
+Serie C No. 486,486,EXISTENTE,seriec_486.pdf,seriec_486.md,684.2,52,CASO SCOT COCHRAN VS. COSTA RICA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_486_esp.pdf
+Serie C No. 487,487,EXISTENTE,seriec_487.pdf,seriec_487.md,781.4,68,CASO ÁLVAREZ VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_487_esp.pdf
+Serie C No. 488,488,EXISTENTE,seriec_488.pdf,seriec_488.md,1290.7,116,CASO COMUNIDAD INDÍGENA MAYA Q’EQCHI’ AGUA CALIENTE VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_488_esp.pdf
+Serie C No. 489,489,EXISTENTE,seriec_489.pdf,seriec_489.md,555.1,48,CASO LÓPEZ SOSA VS. PARAGUAY,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_489_esp.pdf
+Serie C No. 490,490,EXISTENTE,seriec_490.pdf,seriec_490.md,229.8,22,CASO BOLESO VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_490_esp.pdf
+Serie C No. 491,491,EXISTENTE,seriec_491.pdf,seriec_491.md,722.0,52,CASO TABARES TORO Y OTROS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_491_esp.pdf
+Serie C No. 492,492,EXISTENTE,seriec_492.pdf,seriec_492.md,676.9,60,CASO NÚÑEZ NARANJO Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_492_esp.pdf
+Serie C No. 493,493,EXISTENTE,seriec_493.pdf,seriec_493.md,446.8,32,CASO MEZA VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_493_esp.pdf
+Serie C No. 494,494,EXISTENTE,seriec_494.pdf,seriec_494.md,711.1,71,CASO MARÍA Y OTROS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_494_esp.pdf
+Serie C No. 495,495,EXISTENTE,seriec_495.pdf,seriec_495.md,652.2,47,CASO GUZMÁN MEDINA Y OTROS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_495_esp.pdf
+Serie C No. 496,496,EXISTENTE,seriec_496.pdf,seriec_496.md,1379.9,89,CASO COMUNIDAD GARÍFUNA DE SAN JUAN Y SUS MIEMBROS VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_496_esp.pdf
+Serie C No. 497,497,EXISTENTE,seriec_497.pdf,seriec_497.md,499.7,34,CASO BENDEZÚ TUNCAR VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_497_esp.pdf
+Serie C No. 498,498,EXISTENTE,seriec_498.pdf,seriec_498.md,142.1,8,CASO VALENCIA CAMPOS Y OTROS VS. BOLIVIA,18 de octubre de 2022,https://www.corteidh.or.cr/docs/casos/articulos/seriec_498_esp.pdf
+Serie C No. 499,499,EXISTENTE,seriec_499.pdf,seriec_499.md,123.5,7,CASO NISSEN PESSOLANI VS. PARAGUAY,21 de noviembre de 2022,https://www.corteidh.or.cr/docs/casos/articulos/seriec_499_esp.pdf
+Serie C No. 500,500,EXISTENTE,seriec_500.pdf,seriec_500.md,163.0,7,CASO LEGUIZAMÓN ZAVÁN Y OTROS VS. PARAGUAY,15 de noviembre de 2022,https://www.corteidh.or.cr/docs/casos/articulos/seriec_500_esp.pdf
+Serie C No. 501,501,EXISTENTE,seriec_501.pdf,seriec_501.md,130.6,7,CASO MINA CUERO VS. ECUADOR,7 de septiembre de 2022,https://www.corteidh.or.cr/docs/casos/articulos/seriec_501_esp.pdf
+Serie C No. 502,502,EXISTENTE,seriec_502.pdf,seriec_502.md,158.7,7,CASO SALES PIMENTA VS. BRASIL,30 de junio de 2022,https://www.corteidh.or.cr/docs/casos/articulos/seriec_502_esp.pdf
+Serie C No. 503,503,EXISTENTE,seriec_503.pdf,seriec_503.md,546.1,50,CASO BAPTISTE Y OTROS VS. HAITÍ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_503_esp.pdf
+Serie C No. 504,504,EXISTENTE,seriec_504.pdf,seriec_504.md,996.5,82,CASO RODRÍGUEZ PACHECO Y OTRA VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_504_esp.pdf
+Serie C No. 505,505,EXISTENTE,seriec_505.pdf,seriec_505.md,929.8,76,CASO CÓRDOBA VS. PARAGUAY,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_505_esp.pdf
+Serie C No. 506,506,EXISTENTE,seriec_506.pdf,seriec_506.md,4776.3,458,CASO MIEMBROS DE LA CORPORACIÓN COLECTIVO DE ABOGADOS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_506_esp.pdf
+Serie C No. 507,507,EXISTENTE,seriec_507.pdf,seriec_507.md,933.2,84,CASO TAVARES PEREIRA Y OTROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_507_esp.pdf
+Serie C No. 508,508,EXISTENTE,seriec_508.pdf,seriec_508.md,860.0,78,CASO HONORATO Y OTROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_508_esp.pdf
+Serie C No. 509,509,EXISTENTE,seriec_509.pdf,seriec_509.md,691.9,53,CASO CAJAHUANCA VÁSQUEZ VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_509_esp.pdf
+Serie C No. 510,510,EXISTENTE,seriec_510.pdf,seriec_510.md,1825.5,139,CASO VITERI UNGARETTI Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_510_esp.pdf
+Serie C No. 511,511,EXISTENTE,seriec_511.pdf,seriec_511.md,2722.1,224,CASO HABITANTES DE LA OROYA VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_511_esp.pdf
+Serie C No. 512,512,EXISTENTE,seriec_512.pdf,seriec_512.md,202.8,12,CASO OLIVERA FUENTES VS. PERÚ,"4 de 
+febrero de 2023",https://www.corteidh.or.cr/docs/casos/articulos/seriec_512_esp.pdf
+Serie C No. 513,513,EXISTENTE,seriec_513.pdf,seriec_513.md,239.7,12,CASO BENITES CABRERA Y OTROS VS. PERÚ,4 de octubre de 2022,https://www.corteidh.or.cr/docs/casos/articulos/seriec_513_esp.pdf
+Serie C No. 514,514,EXISTENTE,seriec_514.pdf,seriec_514.md,1171.4,101,CASO GUTIÉRREZ NAVAS Y OTROS VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_514_esp.pdf
+Serie C No. 515,515,EXISTENTE,seriec_515.pdf,seriec_515.md,460.4,37,CASO INTEGRANTES Y MILITANTES DE LA UNIÓN PATRIÓTICA VS. COLOMBIA,27 de julio de 2022,https://www.corteidh.or.cr/docs/casos/articulos/seriec_515_esp.pdf
+Serie C No. 516,516,EXISTENTE,seriec_516.pdf,seriec_516.md,1385.9,113,CASO ASOCIACIÓN CIVIL MEMORIA ACTIVA VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_516_esp.pdf
+Serie C No. 517,517,EXISTENTE,seriec_517.pdf,seriec_517.md,393.9,22,CASO AGUIRRE MAGAÑA VS. EL SALVADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_517_esp.pdf
+Serie C No. 518,518,EXISTENTE,seriec_518.pdf,seriec_518.md,894.7,68,CASO YANGALI IPARRAGUIRRE VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_518_esp.pdf
+Serie C No. 519,519,EXISTENTE,seriec_519.pdf,seriec_519.md,2142.2,193,CASO VEGA GONZÁLEZ Y OTROS VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_519_esp.pdf
+Serie C No. 520,520,EXISTENTE,seriec_520.pdf,seriec_520.md,265.8,17,CASO FLORES BEDREGAL Y OTRAS VS. BOLIVIA,20 de abril de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_520_esp.pdf
+Serie C No. 521,521,EXISTENTE,seriec_521.pdf,seriec_521.md,696.7,59,CASO CUÉLLAR SANDOVAL Y OTROS VS. EL SALVADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_521_esp.pdf
+Serie C No. 522,522,EXISTENTE,seriec_522.pdf,seriec_522.md,2249.0,191,"CASO PUEBLOS RAMA Y KRIOL, COMUNIDAD NEGRA CREOLE INDÍGENA DE BLUEFIELDS",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_522_esp.pdf
+Serie C No. 523,523,EXISTENTE,seriec_523.pdf,seriec_523.md,608.5,53,"En el caso Poggioli Pérez Vs. Venezuela,",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_523_esp.pdf
+Serie C No. 524,524,EXISTENTE,seriec_524.pdf,seriec_524.md,152.8,6,CASO BENDEZÚ TUNCAR VS. PERÚ,29 de agosto de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_524_esp.pdf
+Serie C No. 525,525,EXISTENTE,seriec_525.pdf,seriec_525.md,1045.4,89,CASO ARBOLEDA GÓMEZ VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_525_esp.pdf
+Serie C No. 526,526,EXISTENTE,seriec_526.pdf,seriec_526.md,2719.5,198,CASO MIEMBROS DEL SINDICATO ÚNICO DE TRABAJADORES DE ECASA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_526_esp.pdf
+Serie C No. 527,527,EXISTENTE,seriec_527.pdf,seriec_527.md,1818.1,162,CASO HUILCAMÁN PAILLAMA Y OTROS VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_527_esp.pdf
+Serie C No. 528,528,EXISTENTE,seriec_528.pdf,seriec_528.md,199.2,8,CASO MEZA VS. ECUADOR,14 de junio de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_528_esp.pdf
+Serie C No. 529,529,EXISTENTE,seriec_529.pdf,seriec_529.md,10066.9,164,CASO UBATÉ Y BOGOTÁ VS COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_529_esp.pdf
+Serie C No. 530,530,EXISTENTE,seriec_530.pdf,seriec_530.md,2171.3,193,CASO PUEBLO INDÍGENA U’WA Y SUS MIEMBROS VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_530_esp.pdf
+Serie C No. 531,531,EXISTENTE,seriec_531.pdf,seriec_531.md,962.8,82,CASO LEITE DE SOUZA Y OTROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_531_esp.pdf
+Serie C No. 532,532,EXISTENTE,seriec_532.pdf,seriec_532.md,1341.5,121,CASO GONZÁLEZ MÉNDEZ Y OTROS VS. MÉXICO,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_532_esp.pdf
+Serie C No. 533,533,EXISTENTE,seriec_533.pdf,seriec_533.md,2510.0,135,CASO REYES MANTILLA Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_533_esp.pdf
+Serie C No. 534,534,EXISTENTE,seriec_534.pdf,seriec_534.md,606.5,43,CASO HIDALGO Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_534_esp.pdf
+Serie C No. 535,535,EXISTENTE,seriec_535.pdf,seriec_535.md,234.6,12,CASO TABARES TORO Y OTROS VS. COLOMBIA,23 de mayo de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_535_esp.pdf
+Serie C No. 536,536,EXISTENTE,seriec_536.pdf,seriec_536.md,1807.8,103,CASO PÉREZ LUCAS Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_536_esp.pdf
+Serie C No. 537,537,EXISTENTE,seriec_537.pdf,seriec_537.md,4943.4,235,CASO PUEBLOS INDÍGENAS TAGAERI Y TAROMENANE VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_537_esp.pdf
+Serie C No. 538,538,EXISTENTE,seriec_538.pdf,seriec_538.md,582.5,40,CASO GALETOVIC SAPUNAR Y OTROS VS. CHILE,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_538_esp.pdf
+Serie C No. 539,539,EXISTENTE,seriec_539.pdf,seriec_539.md,1370.3,130,CASO DOS SANTOS NASCIMENTO Y FERREIRA GOMES VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_539_esp.pdf
+Serie C No. 540,540,EXISTENTE,seriec_540.pdf,seriec_540.md,2920.8,96,CASO AGUAS ACOSTA Y OTROS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_540_esp.pdf
+Serie C No. 541,541,EXISTENTE,seriec_541.pdf,seriec_541.md,2383.1,179,CASO CAPRILES VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_541_esp.pdf
+Serie C No. 542,542,EXISTENTE,seriec_542.pdf,seriec_542.md,204.2,9,CASO TAVARES PEREIRA Y OTROS VS. BRASIL,16 de noviembre de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_542_esp.pdf
+Serie C No. 543,543,EXISTENTE,seriec_543.pdf,seriec_543.md,3406.4,145,CASO GADEA MANTILLA VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_543_esp.pdf
+Serie C No. 544,544,EXISTENTE,seriec_544.pdf,seriec_544.md,397.1,27,CASO MIEMBROS DE LA CORPORACIÓN COLECTIVO DE ABOGADOS,18 de octubre de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_544_esp.pdf
+Serie C No. 545,545,EXISTENTE,seriec_545.pdf,seriec_545.md,779.6,75,CASO MUNIZ DA SILVA Y OTROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_545_esp.pdf
+Serie C No. 546,546,EXISTENTE,seriec_546.pdf,seriec_546.md,1206.9,56,CASO PERALTA ARMIJOS VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_546_esp.pdf
+Serie C No. 547,547,EXISTENTE,seriec_547.pdf,seriec_547.md,1397.2,131,CASO ADOLESCENTES RECLUIDOS EN CENTROS DE DETENCIÓN E,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_547_esp.pdf
+Serie C No. 548,548,EXISTENTE,seriec_548.pdf,seriec_548.md,1958.8,157,CASO COMUNIDADES QUILOMBOLAS DE ALCÂNTARA VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_548_esp.pdf
+Serie C No. 549,549,EXISTENTE,seriec_549.pdf,seriec_549.md,1217.7,105,CASO BEATRIZ1,20 de marzo de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_549_esp.pdf
+Serie C No. 550,550,EXISTENTE,seriec_550.pdf,seriec_550.md,1938.4,120,CASO CARRIÓN GONZÁLEZ Y OTROS VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_550_esp.pdf
+Serie C No. 551,551,EXISTENTE,seriec_551.pdf,seriec_551.md,180.1,7,CASO CUÉLLAR SANDOVAL Y OTROS VS. EL SALVADOR,18 de marzo de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_551_esp.pdf
+Serie C No. 552,552,EXISTENTE,seriec_552.pdf,seriec_552.md,485.3,39,CASO DA SILVA Y OTROS VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_552_esp.pdf
+Serie C No. 553,553,EXISTENTE,seriec_553.pdf,seriec_553.md,1282.0,30,CASO GATTASS SAHIH VS. ECUADOR,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_553_esp.pdf
+Serie C No. 554,554,EXISTENTE,seriec_554.pdf,seriec_554.md,596.1,8,CASO PÉREZ LUCAS Y OTROS VS. GUATEMALA,4 de septiembre de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_554_esp.pdf
+Serie C No. 555,555,EXISTENTE,seriec_555.pdf,seriec_555.md,568.0,9,CASO YANGALI IPARRAGUIRRE VS. PERÚ,11 de marzo de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_555_esp.pdf
+Serie C No. 556,556,EXISTENTE,seriec_556.pdf,seriec_556.md,3245.2,143,CASO LYNN VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_556_esp.pdf
+Serie C No. 557,557,EXISTENTE,seriec_557.pdf,seriec_557.md,1365.5,123,CASO RODRÍGUEZ PIGHI Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_557_esp.pdf
+Serie C No. 558,558,EXISTENTE,seriec_558.pdf,seriec_558.md,102.5,10,CASO LEITE DE SOUZA Y OTROS VS. BRASIL,4 de julio de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_558_esp.pdf
+Serie C No. 559,559,EXISTENTE,seriec_559.pdf,seriec_559.md,668.0,6,CASO REYES MANTILLA Y OTROS VS. ECUADOR,28 de agosto de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_559_esp.pdf
+Serie C No. 560,560,EXISTENTE,seriec_560.pdf,seriec_560.md,207.2,23,CASO HABITANTES DE LA OROYA VS. PERÚ,27 de noviembre de 2023,https://www.corteidh.or.cr/docs/casos/articulos/seriec_560_esp.pdf
+Serie C No. 561,561,EXISTENTE,seriec_561.pdf,seriec_561.md,1195.3,106,"CASO LEITE, PERES CRISPIM Y OTROS VS. BRASIL*",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_561_esp.pdf
+Serie C No. 562,562,EXISTENTE,seriec_562.pdf,seriec_562.md,793.4,22,CASO CHIRINOS SALAMANCA Y OTROS VS. VENEZUELA,3 de febrero de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_562_esp.pdf
+Serie C No. 563,563,EXISTENTE,seriec_563.pdf,seriec_563.md,3196.4,182,CASO GARCÍA ANDRADE Y OTROS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_563_esp.pdf
+Serie C No. 564,564,EXISTENTE,seriec_564.pdf,seriec_564.md,2844.1,123,"CASO ZAMBRANO, RODRÍGUEZ Y OTROS VS. ARGENTINA",,https://www.corteidh.or.cr/docs/casos/articulos/seriec_564_esp.pdf
+Serie C No. 565,565,EXISTENTE,seriec_565.pdf,seriec_565.md,492.2,16,CASO GALDEANO IBÁÑEZ VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_565_esp.pdf
+Serie C No. 566,566,EXISTENTE,seriec_566.pdf,seriec_566.md,957.2,101,CASO SILVA REYES Y OTROS VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_566_esp.pdf
+Serie C No. 567,567,EXISTENTE,seriec_567.pdf,seriec_567.md,1730.2,155,CASO ASCENCIO ROSARIO Y OTROS VS. MÉXICO,8 de enero de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_567_esp.pdf
+Serie C No. 568,568,EXISTENTE,seriec_568.pdf,seriec_568.md,2595.8,184,CASO LEONELA ZELAYA Y OTRA VS. HONDURAS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_568_esp.pdf
+Serie C No. 569,569,EXISTENTE,seriec_569.pdf,seriec_569.md,3645.9,194,CASO ZAPATA VS. COLOMBIA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_569_esp.pdf
+Serie C No. 570,570,EXISTENTE,seriec_570.pdf,seriec_570.md,952.8,76,CASO HERNÁNDEZ NORAMBUENA VS. BRASIL,6 de febrero de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_570_esp.pdf
+Serie C No. 571,571,EXISTENTE,seriec_571.pdf,seriec_571.md,1551.8,147,CASO GUEVARA RODRÍGUEZ Y OTROS VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_571_esp.pdf
+Serie C No. 572,572,EXISTENTE,seriec_572.pdf,seriec_572.md,81.7,6,CASO PUEBLO INDÍGENA U’WA Y SUS MIEMBROS VS. COLOMBIA,4 de julio de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_572_esp.pdf
+Serie C No. 573,573,EXISTENTE,seriec_573.pdf,seriec_573.md,139.9,10,CASO MIEMBROS DEL SINDICATO ÚNICO DE TRABAJADORES DE ECASA,6 de junio de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_573_esp.pdf
+Serie C No. 574,574,EXISTENTE,seriec_574.pdf,seriec_574.md,189.7,21,CASO ASOCIACIÓN CIVIL MEMORIA ACTIVA VS. ARGENTINA,26 de enero de 2024,https://www.corteidh.or.cr/docs/casos/articulos/seriec_574_esp.pdf
+Serie C No. 575,575,EXISTENTE,seriec_575.pdf,seriec_575.md,524.1,8,CASO PERALTA ARMIJOS VS. ECUADOR,"15 de 
+noviembre de 2024",https://www.corteidh.or.cr/docs/casos/articulos/seriec_575_esp.pdf
+Serie C No. 576,576,EXISTENTE,seriec_576.pdf,seriec_576.md,1191.2,125,CASO COMUNIDAD GARÍFUNA DE CAYOS COCHINOS Y SUS MIEMBROS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_576_esp.pdf
+Serie C No. 577,577,EXISTENTE,seriec_577.pdf,seriec_577.md,846.3,26,CASO H.R.P.* Y OTROS VS. GUATEMALA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_577_esp.pdf
+Serie C No. 578,578,EXISTENTE,seriec_578.pdf,seriec_578.md,1365.0,136,CASO CLEY MENDES Y OTROS (CHACINA DO TAPANÃ) VS. BRASIL,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_578_esp.pdf
+Serie C No. 579,579,EXISTENTE,seriec_579.pdf,seriec_579.md,2226.8,154,CASO RAMOS DURAND Y OTROS VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_579_esp.pdf
+Serie C No. 580,580,EXISTENTE,seriec_580.pdf,seriec_580.md,1088.5,109,CASO IGLESIAS Y OTROS VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_580_esp.pdf
+Serie C No. 581,581,EXISTENTE,seriec_581.pdf,seriec_581.md,703.6,11,CASO PARADA SÁNCHEZ VS. VENEZUELA,26 de noviembre de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_581_esp.pdf
+Serie C No. 582,582,EXISTENTE,seriec_582.pdf,seriec_582.md,146.9,11,CASO LARES RANGEL Y OTROS VS. VENEZUELA,26 de noviembre de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_582_esp.pdf
+Serie C No. 583,583,EXISTENTE,seriec_583.pdf,seriec_583.md,640.8,12,CASO PÉREZ Y OTROS (MASACRE DE EL JUNQUITO) VS. VENEZUELA,26 de noviembre de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_583_esp.pdf
+Serie C No. 584,584,EXISTENTE,seriec_584.pdf,seriec_584.md,696.0,12,CASO GRAFFE HENRÍQUEZ VS. VENEZUELA,26 de noviembre de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_584_esp.pdf
+Serie C No. 585,585,EXISTENTE,seriec_585.pdf,seriec_585.md,694.5,11,CASO RONDÓN GALLARDO VS. VENEZUELA,26 de noviembre de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_585_esp.pdf
+Serie C No. 586,586,EXISTENTE,seriec_586.pdf,seriec_586.md,2718.1,123,CASO CUADRA BRAVO VS. PERÚ,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_586_esp.pdf
+Serie C No. 587,587,EXISTENTE,seriec_587.pdf,seriec_587.md,647.1,10,CASO MANAURE FLORES Y OTRA VS. VENEZUELA,26 de noviembre de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_587_esp.pdf
+Serie C No. 588,588,EXISTENTE,seriec_588.pdf,seriec_588.md,1250.2,106,CASO CHAVARRÍA MORALES Y OTROS VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_588_esp.pdf
+Serie C No. 589,589,EXISTENTE,seriec_589.pdf,seriec_589.md,1409.4,44,CASO FIALLOS NAVARRO VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_589_esp.pdf
+Serie C No. 590,590,EXISTENTE,seriec_590.pdf,seriec_590.md,863.5,86,CASO BRAVO GARVICH Y OTROS,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_590_esp.pdf
+Serie C No. 591,591,EXISTENTE,seriec_591.pdf,seriec_591.md,4473.5,207,CASO PURACAL Y OTROS VS. NICARAGUA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_591_esp.pdf
+Serie C No. 592,592,EXISTENTE,seriec_592.pdf,seriec_592.md,1286.8,116,CASO ROJAS RIERA Y OTRA VS. VENEZUELA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_592_esp.pdf
+Serie C No. 593,593,EXISTENTE,seriec_593.pdf,seriec_593.md,292.2,16,CASO REVILLA SOTO VS. VENEZUELA,21 de abril de 2026,https://www.corteidh.or.cr/docs/casos/articulos/seriec_593_esp.pdf
+Serie C No. 594,594,EXISTENTE,seriec_594.pdf,seriec_594.md,820.1,13,CASO NAVARRO LÓPEZ Y OTROS VS. VENEZUELA,21 de abril de 2026,https://www.corteidh.or.cr/docs/casos/articulos/seriec_594_esp.pdf
+Serie C No. 595,595,EXISTENTE,seriec_595.pdf,seriec_595.md,808.1,12,CASO YGARZA Y OTROS VS. VENEZUELA,21 de abril de 2026,https://www.corteidh.or.cr/docs/casos/articulos/seriec_595_esp.pdf
+Serie C No. 596,596,EXISTENTE,seriec_596.pdf,seriec_596.md,1377.6,139,CASO LÓPEZ DE BELVA Y OTRO VS. ARGENTINA,,https://www.corteidh.or.cr/docs/casos/articulos/seriec_596_esp.pdf
+Serie C No. 597,597,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 598,598,EXISTENTE,seriec_598.pdf,seriec_598.md,152.4,10,CASO RODRÍGUEZ PIGHI Y OTROS VS. PERÚ,2 de julio de 2025,https://www.corteidh.or.cr/docs/casos/articulos/seriec_598_esp.pdf
+Serie C No. 599,599,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 600,600,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 601,601,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 602,602,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 603,603,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 604,604,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 605,605,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 606,606,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 607,607,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 608,608,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 609,609,NO_DISPONIBLE,,,0,0,,,
+Serie C No. 610,610,NO_DISPONIBLE,,,0,0,,,
+Serie A OC-1,1,NO_DISPONIBLE,,,0,0,,,
+Serie A OC-2,2,EXISTENTE,seriea_02.pdf,seriea_02.md,119.6,11,OPINIÓN CONSULTIVA OC-2/82,28 de junio de 1982,https://www.corteidh.or.cr/docs/opiniones/seriea_2_esp.pdf
+Serie A OC-3,3,EXISTENTE,seriea_03.pdf,seriea_03.md,165.0,26,OPINIÓN CONSULTIVA OC-3/83,,https://www.corteidh.or.cr/docs/opiniones/seriea_3_esp.pdf
+Serie A OC-4,4,EXISTENTE,seriea_04.pdf,seriea_04.md,140.0,38,OPINIÓN CONSULTIVA OC-4/84,,https://www.corteidh.or.cr/docs/opiniones/seriea_4_esp.pdf
+Serie A OC-5,5,EXISTENTE,seriea_05.pdf,seriea_05.md,151.0,42,OPINIÓN CONSULTIVA OC-5/85,,https://www.corteidh.or.cr/docs/opiniones/seriea_5_esp.pdf
+Serie A OC-6,6,EXISTENTE,seriea_06.pdf,seriea_06.md,90.8,10,OPINIÓN CONSULTIVA OC-6/86,,https://www.corteidh.or.cr/docs/opiniones/seriea_6_esp.pdf
+Serie A OC-7,7,EXISTENTE,seriea_07.pdf,seriea_07.md,153.5,40,OPINIÓN CONSULTIVA OC-7/86,31 de octubre de 1985,https://www.corteidh.or.cr/docs/opiniones/seriea_7_esp.pdf
+Serie A OC-8,8,EXISTENTE,seriea_08.pdf,seriea_08.md,102.5,13,OPINIÓN CONSULTIVA OC-8/87,,https://www.corteidh.or.cr/docs/opiniones/seriea_8_esp.pdf
+Serie A OC-9,9,EXISTENTE,seriea_09.pdf,seriea_09.md,96.3,12,OPINIÓN CONSULTIVA OC-9/87,,https://www.corteidh.or.cr/docs/opiniones/seriea_9_esp.pdf
+Serie A OC-10,10,EXISTENTE,seriea_10.pdf,seriea_10.md,104.4,15,OPINIÓN CONSULTIVA OC-10/89,,https://www.corteidh.or.cr/docs/opiniones/seriea_10_esp.pdf
+Serie A OC-11,11,EXISTENTE,seriea_11.pdf,seriea_11.md,107.1,11,OPINIÓN CONSULTIVA OC-11/90,,https://www.corteidh.or.cr/docs/opiniones/seriea_11_esp.pdf
+Serie A OC-12,12,EXISTENTE,seriea_12.pdf,seriea_12.md,117.1,10,OPINIÓN CONSULTIVA OC-12/91,,https://www.corteidh.or.cr/docs/opiniones/seriea_12_esp.pdf
+Serie A OC-13,13,EXISTENTE,seriea_13.pdf,seriea_13.md,59.2,15,OPINIÓN CONSULTIVA OC-13/93,,https://www.corteidh.or.cr/docs/opiniones/seriea_13_esp.pdf
+Serie A OC-14,14,EXISTENTE,seriea_14.pdf,seriea_14.md,62.1,17,OPINIÓN CONSULTIVA OC-14/94,,https://www.corteidh.or.cr/docs/opiniones/seriea_14_esp.pdf
+Serie A OC-15,15,EXISTENTE,seriea_15.pdf,seriea_15.md,335.3,34,OPINIÓN CONSULTIVA OC-15/97,,https://www.corteidh.or.cr/docs/opiniones/seriea_15_esp.pdf
+Serie A OC-16,16,EXISTENTE,seriea_16.pdf,seriea_16.md,399.9,96,OPINIÓN CONSULTIVA OC-16/99,,https://www.corteidh.or.cr/docs/opiniones/seriea_16_esp.pdf
+Serie A OC-17,17,EXISTENTE,seriea_17.pdf,seriea_17.md,745.9,126,OPINIÓN CONSULTIVA OC-17/2002,,https://www.corteidh.or.cr/docs/opiniones/seriea_17_esp.pdf
+Serie A OC-18,18,EXISTENTE,seriea_18.pdf,seriea_18.md,1137.7,191,OPINIÓN CONSULTIVA OC-18/03,,https://www.corteidh.or.cr/docs/opiniones/seriea_18_esp.pdf
+Serie A OC-19,19,NO_DISPONIBLE,,,0,0,,,
+Serie A OC-20,20,EXISTENTE,seriea_20.pdf,seriea_20.md,473.6,85,OPINIÓN CONSULTIVA OC-20/09,24 de marzo de 2009,https://www.corteidh.or.cr/docs/opiniones/seriea_20_esp.pdf
+Serie A OC-21,21,EXISTENTE,seriea_21.pdf,seriea_21.md,1017.3,110,OPINIÓN CONSULTIVA OC-21/14,,https://www.corteidh.or.cr/docs/opiniones/seriea_21_esp.pdf
+Serie A OC-22,22,EXISTENTE,seriea_22.pdf,seriea_22.md,666.7,71,OPINIÓN CONSULTIVA OC-22/16,,https://www.corteidh.or.cr/docs/opiniones/seriea_22_esp.pdf
+Serie A OC-23,23,EXISTENTE,seriea_23.pdf,seriea_23.md,1349.9,102,OPINIÓN CONSULTIVA OC-23/17,,https://www.corteidh.or.cr/docs/opiniones/seriea_23_esp.pdf
+Serie A OC-24,24,EXISTENTE,seriea_24.pdf,seriea_24.md,1218.0,145,OPINIÓN CONSULTIVA OC-24/17,,https://www.corteidh.or.cr/docs/opiniones/seriea_24_esp.pdf
+Serie A OC-25,25,EXISTENTE,seriea_25.pdf,seriea_25.md,766.1,65,OPINIÓN CONSULTIVA OC-25/18,,https://www.corteidh.or.cr/docs/opiniones/seriea_25_esp.pdf
+Serie A OC-26,26,EXISTENTE,seriea_26.pdf,seriea_26.md,1091.9,81,OPINIÓN CONSULTIVA OC-26/20,,https://www.corteidh.or.cr/docs/opiniones/seriea_26_esp.pdf
+Serie A OC-27,27,EXISTENTE,seriea_27.pdf,seriea_27.md,1092.7,93,OPINIÓN CONSULTIVA OC-27/21,,https://www.corteidh.or.cr/docs/opiniones/seriea_27_esp.pdf
+Serie A OC-28,28,EXISTENTE,seriea_28.pdf,seriea_28.md,1489.8,88,OPINIÓN CONSULTIVA OC-28/21,,https://www.corteidh.or.cr/docs/opiniones/seriea_28_esp.pdf
+Serie A OC-29,29,EXISTENTE,seriea_29.pdf,seriea_29.md,1634.8,166,OPINIÓN CONSULTIVA OC-29/22,,https://www.corteidh.or.cr/docs/opiniones/seriea_29_esp.pdf
+Serie A OC-30,30,EXISTENTE,seriea_30.pdf,seriea_30.md,1950.2,95,OPINIÓN CONSULTIVA OC-30/25,,https://www.corteidh.or.cr/docs/opiniones/seriea_30_esp.pdf
+Serie A OC-31,31,EXISTENTE,seriea_31.pdf,seriea_31.md,2696.6,230,OPINIÓN CONSULTIVA OC-31/25,,https://www.corteidh.or.cr/docs/opiniones/seriea_31_esp.pdf
+Serie A OC-32,32,EXISTENTE,seriea_32.pdf,seriea_32.md,2340.7,234,OPINIÓN CONSULTIVA OC-32/25,,https://www.corteidh.or.cr/docs/opiniones/seriea_32_esp.pdf
+Serie A OC-33,33,NO_DISPONIBLE,,,0,0,,,
+Serie A OC-34,34,NO_DISPONIBLE,,,0,0,,,
+Serie A OC-35,35,NO_DISPONIBLE,,,0,0,,,

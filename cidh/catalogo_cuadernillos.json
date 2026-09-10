@@ -1,0 +1,432 @@
+[
+  {
+    "num": 1,
+    "tema": "Pena de muerte",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-01-pena-de-muerte-corte-idh.md",
+    "archivo_pdf": "cuadernillo-01-pena-de-muerte.pdf",
+    "tamano_md_kb": 160.0,
+    "tamano_pdf_mb": 12.86,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1657?orderItemId=1657"
+  },
+  {
+    "num": 2,
+    "tema": "Personas  en  situación  de migración  o  refugio",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh.md",
+    "archivo_pdf": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio.pdf",
+    "tamano_md_kb": 370.7,
+    "tamano_pdf_mb": 14.38,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1656?orderItemId=1656"
+  },
+  {
+    "num": 3,
+    "tema": "Personas en situación de desplazamiento",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
+    "archivo_pdf": "cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
+    "tamano_md_kb": 134.1,
+    "tamano_pdf_mb": 13.07,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1655?orderItemId=1655"
+  },
+  {
+    "num": 4,
+    "tema": "Derechos humanos de las mujeres",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+    "archivo_pdf": "cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+    "tamano_md_kb": 690.9,
+    "tamano_pdf_mb": 15.24,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1654?orderItemId=1654"
+  },
+  {
+    "num": 5,
+    "tema": "Derechos de los niños, niñas y adolescentes",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+    "archivo_pdf": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+    "tamano_md_kb": 635.1,
+    "tamano_pdf_mb": 15.14,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1653?orderItemId=1653"
+  },
+  {
+    "num": 6,
+    "tema": "Desaparición forzada",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-06-desaparicion-forzada-corte-idh.md",
+    "archivo_pdf": "cuadernillo-06-desaparicion-forzada.pdf",
+    "tamano_md_kb": 422.5,
+    "tamano_pdf_mb": 14.32,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1652?orderItemId=1652"
+  },
+  {
+    "num": 7,
+    "tema": "Control de convencionalidad",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-07-control-de-convencionalidad-corte-idh.md",
+    "archivo_pdf": "cuadernillo-07-control-de-convencionalidad.pdf",
+    "tamano_md_kb": 250.7,
+    "tamano_pdf_mb": 13.47,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1651?orderItemId=1651"
+  },
+  {
+    "num": 8,
+    "tema": "Libertad personal",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-08-libertad-personal-corte-idh.md",
+    "archivo_pdf": "cuadernillo-08-libertad-personal.pdf",
+    "tamano_md_kb": 343.7,
+    "tamano_pdf_mb": 1.93,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1650?orderItemId=1650"
+  },
+  {
+    "num": 9,
+    "tema": "Personas privadas de libertad",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+    "archivo_pdf": "cuadernillo-09-personas-privadas-de-libertad.pdf",
+    "tamano_md_kb": 397.9,
+    "tamano_pdf_mb": 2.07,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1649?orderItemId=1649"
+  },
+  {
+    "num": 10,
+    "tema": "Integridad Personal",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-10-integridad-personal-corte-idh.md",
+    "archivo_pdf": "cuadernillo-10-integridad-personal.pdf",
+    "tamano_md_kb": 541.8,
+    "tamano_pdf_mb": 14.17,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1648?orderItemId=1648"
+  },
+  {
+    "num": 11,
+    "tema": "Pueblos indígenas y tribales",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
+    "archivo_pdf": "cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
+    "tamano_md_kb": 724.3,
+    "tamano_pdf_mb": 15.83,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1626?orderItemId=1626"
+  },
+  {
+    "num": 12,
+    "tema": "Debido Proceso",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-12-debido-proceso-corte-idh.md",
+    "archivo_pdf": "cuadernillo-12-debido-proceso.pdf",
+    "tamano_md_kb": 1067.8,
+    "tamano_pdf_mb": 2.73,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1647?orderItemId=1647"
+  },
+  {
+    "num": 13,
+    "tema": "Protección Judicial",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-13-proteccion-judicial-corte-idh.md",
+    "archivo_pdf": "cuadernillo-13-proteccion-judicial.pdf",
+    "tamano_md_kb": 391.0,
+    "tamano_pdf_mb": 1.72,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1646?orderItemId=1646"
+  },
+  {
+    "num": 14,
+    "tema": "Igualdad y no Discriminación",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
+    "archivo_pdf": "cuadernillo-14-igualdad-y-no-discriminacion.pdf",
+    "tamano_md_kb": 481.3,
+    "tamano_pdf_mb": 14.19,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1645?orderItemId=1645"
+  },
+  {
+    "num": 15,
+    "tema": "Justicia Transicional",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-15-justicia-transicional-corte-idh.md",
+    "archivo_pdf": "cuadernillo-15-justicia-transicional.pdf",
+    "tamano_md_kb": 595.5,
+    "tamano_pdf_mb": 15.34,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1632?orderItemId=1632"
+  },
+  {
+    "num": 16,
+    "tema": "Libertad de Pensamiento y de Expresión",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+    "archivo_pdf": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+    "tamano_md_kb": 497.6,
+    "tamano_pdf_mb": 18.5,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1627?orderItemId=1627"
+  },
+  {
+    "num": 17,
+    "tema": "Interacción entre el Derecho Internacional de los Derechos Humanos y el Derecho Internacional Humanitario",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh.md",
+    "archivo_pdf": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario.pdf",
+    "tamano_md_kb": 153.6,
+    "tamano_pdf_mb": 8.17,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1628?orderItemId=1628"
+  },
+  {
+    "num": 18,
+    "tema": "Casos contenciosos sobre El Salvador",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
+    "archivo_pdf": "cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
+    "tamano_md_kb": 441.7,
+    "tamano_pdf_mb": 18.04,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1633?orderItemId=1633"
+  },
+  {
+    "num": 19,
+    "tema": "Derechos humanos de las personas LGBTI",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh.md",
+    "archivo_pdf": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti.pdf",
+    "tamano_md_kb": 412.6,
+    "tamano_pdf_mb": 14.35,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1644?orderItemId=1644"
+  },
+  {
+    "num": 20,
+    "tema": "Derechos Políticos",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-20-derechos-politicos-corte-idh.md",
+    "archivo_pdf": "cuadernillo-20-derechos-politicos.pdf",
+    "tamano_md_kb": 378.3,
+    "tamano_pdf_mb": 17.71,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1671?orderItemId=1671"
+  },
+  {
+    "num": 21,
+    "tema": "Derecho a la vida",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-21-derecho-a-la-vida-corte-idh.md",
+    "archivo_pdf": "cuadernillo-21-derecho-a-la-vida.pdf",
+    "tamano_md_kb": 428.1,
+    "tamano_pdf_mb": 13.78,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1643?orderItemId=1643"
+  },
+  {
+    "num": 22,
+    "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+    "archivo_pdf": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+    "tamano_md_kb": 733.7,
+    "tamano_pdf_mb": 18.2,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1629?orderItemId=1629"
+  },
+  {
+    "num": 23,
+    "tema": "Corrupción y Derechos Humanos",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
+    "archivo_pdf": "cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
+    "tamano_md_kb": 307.3,
+    "tamano_pdf_mb": 13.31,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1642?orderItemId=1642"
+  },
+  {
+    "num": 24,
+    "tema": "Jurisprudencia sobre México",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
+    "archivo_pdf": "cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
+    "tamano_md_kb": 618.0,
+    "tamano_pdf_mb": 1.96,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1641?orderItemId=1641"
+  },
+  {
+    "num": 25,
+    "tema": "Orden público y uso de la fuerza",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
+    "archivo_pdf": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
+    "tamano_md_kb": 258.1,
+    "tamano_pdf_mb": 1.86,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1640?orderItemId=1640"
+  },
+  {
+    "num": 26,
+    "tema": "Restricción y suspensión de derechos humanos",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+    "archivo_pdf": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+    "tamano_md_kb": 443.6,
+    "tamano_pdf_mb": 2.17,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1639?orderItemId=1639"
+  },
+  {
+    "num": 27,
+    "tema": "Jurisprudencia sobre Panamá",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-27-jurisprudencia-sobre-panama-corte-idh.md",
+    "archivo_pdf": "cuadernillo-27-jurisprudencia-sobre-panama.pdf",
+    "tamano_md_kb": 389.4,
+    "tamano_pdf_mb": 13.89,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1638?orderItemId=1638"
+  },
+  {
+    "num": 28,
+    "tema": "Derecho a la salud",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+    "archivo_pdf": "cuadernillo-28-derecho-a-la-salud.pdf",
+    "tamano_md_kb": 653.8,
+    "tamano_pdf_mb": 22.01,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1637?orderItemId=1637"
+  },
+  {
+    "num": 29,
+    "tema": "Jurisprudencia sobre Honduras",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
+    "archivo_pdf": "cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
+    "tamano_md_kb": 587.1,
+    "tamano_pdf_mb": 12.63,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1636?orderItemId=1636"
+  },
+  {
+    "num": 30,
+    "tema": "Personas defensoras de derechos humanos",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh.md",
+    "archivo_pdf": "cuadernillo-30-personas-defensoras-de-derechos-humanos.pdf",
+    "tamano_md_kb": 204.6,
+    "tamano_pdf_mb": 1.08,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1635?orderItemId=1635"
+  },
+  {
+    "num": 31,
+    "tema": "Medidas provisionales emblemáticas de la Corte IDH",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh.md",
+    "archivo_pdf": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh.pdf",
+    "tamano_md_kb": 303.4,
+    "tamano_pdf_mb": 1.12,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1634?orderItemId=1634"
+  },
+  {
+    "num": 32,
+    "tema": "Medidas de Reparación",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+    "archivo_pdf": "cuadernillo-32-medidas-de-reparacion.pdf",
+    "tamano_md_kb": 821.4,
+    "tamano_pdf_mb": 14.52,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1630?orderItemId=1630"
+  },
+  {
+    "num": 33,
+    "tema": "Excepciones Preliminares",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-33-excepciones-preliminares-corte-idh.md",
+    "archivo_pdf": "cuadernillo-33-excepciones-preliminares.pdf",
+    "tamano_md_kb": 429.2,
+    "tamano_pdf_mb": 13.98,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1667?orderItemId=1667"
+  },
+  {
+    "num": 34,
+    "tema": "Jurisprudencia sobre Guatemala",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+    "archivo_pdf": "cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+    "tamano_md_kb": 1932.9,
+    "tamano_pdf_mb": 16.0,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1693?orderItemId=1693"
+  },
+  {
+    "num": 35,
+    "tema": "Jurisprudencia sobre Nicaragua",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
+    "archivo_pdf": "cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
+    "tamano_md_kb": 405.0,
+    "tamano_pdf_mb": 12.26,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1772?orderItemId=1772"
+  },
+  {
+    "num": 36,
+    "tema": "Jurisprudência sobre  o  Brasil",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
+    "archivo_pdf": "cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
+    "tamano_md_kb": 1386.6,
+    "tamano_pdf_mb": 17.52,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1928?orderItemId=1928"
+  },
+  {
+    "num": 37,
+    "tema": "Independencia judicial",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-37-independencia-judicial-corte-idh.md",
+    "archivo_pdf": "cuadernillo-37-independencia-judicial.pdf",
+    "tamano_md_kb": 295.9,
+    "tamano_pdf_mb": 20.22,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1944?orderItemId=1944"
+  },
+  {
+    "num": 38,
+    "tema": "Jurisprudencia sobre Uruguay",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh.md",
+    "archivo_pdf": "cuadernillo-38-jurisprudencia-sobre-uruguay.pdf",
+    "tamano_md_kb": 359.1,
+    "tamano_pdf_mb": 6.68,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1952?orderItemId=1952"
+  },
+  {
+    "num": 39,
+    "tema": "Jurisprudencia sobre Bolivia",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
+    "archivo_pdf": "cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
+    "tamano_md_kb": 637.6,
+    "tamano_pdf_mb": 17.59,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1996?orderItemId=1996"
+  },
+  {
+    "num": 40,
+    "tema": "Jurisprudencia sobre Paraguay",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh.md",
+    "archivo_pdf": "cuadernillo-40-jurisprudencia-sobre-paraguay.pdf",
+    "tamano_md_kb": 565.7,
+    "tamano_pdf_mb": 20.05,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/1995?orderItemId=1995"
+  },
+  {
+    "num": 41,
+    "tema": "Jurisprudencia sobre Costa Rica",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh.md",
+    "archivo_pdf": "cuadernillo-41-jurisprudencia-sobre-costa-rica.pdf",
+    "tamano_md_kb": 462.3,
+    "tamano_pdf_mb": 8.05,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/2553?orderItemId=2553"
+  },
+  {
+    "num": 42,
+    "tema": "Derechos humanos de las personas con discapacidad",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
+    "archivo_pdf": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
+    "tamano_md_kb": 258.6,
+    "tamano_pdf_mb": 12.93,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/2658?orderItemId=2658"
+  },
+  {
+    "num": 43,
+    "tema": "Ambiente y Derechos Humanos",
+    "estado": "COMPLETO",
+    "archivo_md": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
+    "archivo_pdf": "cuadernillo-43-ambiente-y-derechos-humanos.pdf",
+    "tamano_md_kb": 402.3,
+    "tamano_pdf_mb": 17.89,
+    "url": "https://bibliotecacorteidh.winkel.la/download/GetDownloadById/2752?orderItemId=2752"
+  }
+]
