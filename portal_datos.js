@@ -1353,32 +1353,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_017"
     },
     {
-      "id": "C_18",
-      "serie": "Serie C No. 18",
-      "numero": 18,
-      "tipo_serie": "C",
-      "caso": "Caso Maqueda Vs. Argentina",
-      "core_name": "Maqueda",
-      "pais": "Argentina",
-      "anio": 1994,
-      "fecha": "25 de mayo de 1994",
-      "tipo_fallo": "Excepciones Preliminares",
-      "resumen": "La Comisión Interamericana sometió este caso para que la Corte decidiera si hubo violación, por parte del Gobierno, de la Convención Americana sobre Derechos Humanos (en",
-      "hechos": "La Comisión Interamericana sometió este caso para que la Corte decidiera si hubo violación, por parte del Gobierno, de la Convención Americana sobre Derechos Humanos (en",
-      "decision": "1. Admitir el desistimiento de la acción deducida por la Comisión Interamericana de Derechos Humanos en el caso Maqueda contra la República Argentina. 2. Sobreseer el caso Maqueda. 3. Reservarse la facultad de reabrir y continuar la tramitación del caso si hubiere en el futuro un cambio de las circunstancias que dieron lugar al acuerdo. 4. Comunicar esta resolución a las partes. Héctor Fix-Zamudio Presidente Hernán Salgado Pesantes Alejandro Montiel Argüello Máximo Pacheco Gómez Antônio A. Cançado Trindade Manuel E. Ventura Robles Secretario",
-      "materias": [
-        "Derechos Humanos Generales"
-      ],
-      "materia_principal": "Derechos Humanos Generales",
-      "nombrado": false,
-      "total_citas": 0,
-      "cant_cuadernillos": 0,
-      "cuadernillos": [],
-      "archivo_md": "fallos/serie_c/seriec_018.md",
-      "archivo_pdf": "fallos/serie_c/seriec_018.pdf",
-      "doc_key": "seriec_018"
-    },
-    {
       "id": "C_19",
       "serie": "Serie C No. 19",
       "numero": 19,
@@ -1902,50 +1876,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_025.md",
       "archivo_pdf": "fallos/serie_c/seriec_025.pdf",
       "doc_key": "seriec_025"
-    },
-    {
-      "id": "C_26",
-      "serie": "Serie C No. 26",
-      "numero": 26,
-      "tipo_serie": "C",
-      "caso": "Caso Garrido y Baigorria Vs. Argentina",
-      "core_name": "Garrido y Baigorria",
-      "pais": "Argentina",
-      "anio": 1996,
-      "fecha": "2 de febrero de 1996",
-      "tipo_fallo": "Fondo",
-      "resumen": "Este caso fue sometido a la Corte Interamericana de Derechos Humanos (en adelante “la Corte”) por la Comisión mediante la demanda fechada el 29 de mayo de 1995, a la que acompañó el Informe 26/94 de 20 de septiembre de",
-      "hechos": "Este caso fue sometido a la Corte Interamericana de Derechos Humanos (en adelante “la Corte”) por la Comisión mediante la demanda fechada el 29 de mayo de 1995, a la que acompañó el Informe 26/94 de 20 de septiembre de",
-      "decision": "1. Toma nota del reconocimiento efectuado por la Argentina acerca de los hechos articulados en la demanda. 2. Toma nota igualmente de su reconocimiento de responsabilidad internacional por dichos hechos. 3. Concede a las partes un plazo de seis meses a partir de la fecha de la presente sentencia para llegar a un acuerdo sobre reparaciones e indemnizaciones. 4. Se reserva la facultad de revisar y aprobar dicho acuerdo y, en el caso de no llegar a él, de continuar el procedimiento sobre reparaciones e indemnizaciones.",
-      "materias": [
-        "Jurisprudencia Guatemala",
-        "Reparaciones y Costas"
-      ],
-      "materia_principal": "Jurisprudencia Guatemala",
-      "nombrado": true,
-      "total_citas": 3,
-      "cant_cuadernillos": 2,
-      "cuadernillos": [
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_026.md",
-      "archivo_pdf": "fallos/serie_c/seriec_026.pdf",
-      "doc_key": "seriec_026"
     },
     {
       "id": "C_27",
@@ -2745,50 +2675,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_038.md",
       "archivo_pdf": "fallos/serie_c/seriec_038.pdf",
       "doc_key": "seriec_038"
-    },
-    {
-      "id": "C_39",
-      "serie": "Serie C No. 39",
-      "numero": 39,
-      "tipo_serie": "C",
-      "caso": "Caso Garrido y Baigorria  Vs. Argentina",
-      "core_name": "Garrido y Baigorria",
-      "pais": "Argentina",
-      "anio": 1998,
-      "fecha": "27 de agosto de 1998",
-      "tipo_fallo": "Reparaciones y Costas",
-      "resumen": "El presente caso fue sometido a la Corte Interamericana de Derechos Humanos (en adelante “la Corte” o “la Corte Interamericana”) por la Comisión mediante la demanda fechada el 29 de mayo de 1995, a la que acompańó el Informe No. 26/94 de 20 de septiembre de",
-      "hechos": "El presente caso fue sometido a la Corte Interamericana de Derechos Humanos (en adelante “la Corte” o “la Corte Interamericana”) por la Comisión mediante la demanda fechada el 29 de mayo de 1995, a la que acompańó el Informe No. 26/94 de 20 de septiembre de",
-      "decision": "1. Fijar en 111.000 dólares de los Estados Unidos de América o su equivalente en moneda nacional, el monto que el Estado de la Argentina debe pagar en carácter de reparación a los familiares del seńor Adolfo Garrido y en 64.000 dólares de los Estados Unidos de América, o su equivalente en moneda nacional, el monto a pagar por el mismo concepto a los familiares del seńor Raúl Baigorria. Estos pagos deberán ser hechos por el Estado de la Argentina en la proporción y condiciones expresadas en la parte motiva de esta sentencia. 2. Fijar en 45.500 dólares de los Estados Unidos de América o su equivalente en moneda nacional, la suma que deberá paga",
-      "materias": [
-        "Jurisprudencia Guatemala",
-        "Reparaciones y Costas"
-      ],
-      "materia_principal": "Jurisprudencia Guatemala",
-      "nombrado": true,
-      "total_citas": 2,
-      "cant_cuadernillos": 2,
-      "cuadernillos": [
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_039.md",
-      "archivo_pdf": "fallos/serie_c/seriec_039.pdf",
-      "doc_key": "seriec_039"
     },
     {
       "id": "C_40",
@@ -6867,77 +6753,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_096"
     },
     {
-      "id": "C_97",
-      "serie": "Serie C No. 97",
-      "numero": 97,
-      "tipo_serie": "C",
-      "caso": "Caso Cantos Vs. Argentina",
-      "core_name": "Cantos",
-      "pais": "Argentina",
-      "anio": 2002,
-      "fecha": "28 de noviembre de 2002",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "El presente caso contra la República Argentina (en adelante “el Estado” o “la Argentina” o “el Estado argentino”) fue sometido a la Corte por la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión” o “la Comisión Interamericana”) el 10 de marzo de",
-      "hechos": "El presente caso contra la República Argentina (en adelante “el Estado” o “la Argentina” o “el Estado argentino”) fue sometido a la Corte por la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión” o “la Comisión Interamericana”) el 10 de marzo de",
-      "decision": "1. el Estado debe de abstenerse de cobrar al señor José María Cantos la tasa de justicia y la multa por falta de pago oportuno de la misma. 2. el Estado debe fijar en un monto razonable los honorarios regulados en el caso C1099 de la Corte Suprema de Justicia de la Nación Argentina, en los términos de los párrafos 70.b. y 3. 3. el Estado debe asumir el pago de los honorarios y costas correspondientes a todos los peritos y abogados del Estado y de la Provincia de Santiago del Estero, bajo las condiciones establecidas en el punto anterior. 4. el Estado debe levantar los embargos, la inhibición general y demás medidas que hayan sido decretadas s",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derechos de las Mujeres y Género",
-        "Excepciones Preliminares",
-        "Jurisprudencia Bolivia",
-        "Libertad Personal"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 7,
-      "cant_cuadernillos": 5,
-      "cuadernillos": [
-        {
-          "num": 4,
-          "tema": "Derechos humanos de las mujeres",
-          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
-          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 39,
-          "tema": "Jurisprudencia sobre Bolivia",
-          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
-          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
-          "citas": 3
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_097.md",
-      "archivo_pdf": "fallos/serie_c/seriec_097.pdf",
-      "doc_key": "seriec_097"
-    },
-    {
       "id": "C_98",
       "serie": "Serie C No. 98",
       "numero": 98,
@@ -7059,86 +6874,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_099.md",
       "archivo_pdf": "fallos/serie_c/seriec_099.pdf",
       "doc_key": "seriec_099"
-    },
-    {
-      "id": "C_100",
-      "serie": "Serie C No. 100",
-      "numero": 100,
-      "tipo_serie": "C",
-      "caso": "Caso Bulacio Vs. Argentina",
-      "core_name": "Bulacio",
-      "pais": "Argentina",
-      "anio": 2003,
-      "fecha": "18 de septiembre de 2003",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "El 24 de enero de 2001, de conformidad con lo dispuesto en los artículos 50 y 51 de la Convención Americana sobre Derechos Humanos, la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión” o “la Comisión Interamericana”) sometió a la Corte una demanda contra la República Argentina (en adelante “el Esta...",
-      "hechos": "El 24 de enero de 2001, de conformidad con lo dispuesto en los artículos 50 y 51 de la Convención Americana sobre Derechos Humanos, la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión” o “la Comisión Interamericana”) sometió a la Corte una demanda contra la República Argentina (en adelante “el Estado” o “Argentina”) que se originó en la denuncia No. 11.752, recibida en la Secretaría de la Comisión el 13 de mayo de",
-      "decision": "1. admitir el reconocimiento de responsabilidad internacional efectuado por el Estado. 2. aprobar el acuerdo, en los términos de la presente Sentencia, sobre el fondo y algunos aspectos sobre reparaciones de 26 de febrero de 2003 y el documento aclaratorio del mismo de 6 de marzo de 2003, ambos suscritos entre el Estado, la Comisión Interamericana de Derechos Humanos y los familiares de la víctima y sus representantes legales. DECLARA QUE: 3. conforme a los términos del reconocimiento de responsabilidad internacional efectuado por el Estado, éste violó los derechos consagrados en los artículos 4, 5, 7 y 19 de la Convención Americana sobre Der",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derechos de la Niñez",
-        "Jurisprudencia Honduras",
-        "Libertad Personal",
-        "Orden Público y Uso de la Fuerza",
-        "Reparaciones y Costas"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 10,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 25,
-          "tema": "Orden público y uso de la fuerza",
-          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
-          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 29,
-          "tema": "Jurisprudencia sobre Honduras",
-          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
-          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_100.md",
-      "archivo_pdf": "fallos/serie_c/seriec_100.pdf",
-      "doc_key": "seriec_100"
     },
     {
       "id": "C_101",
@@ -11973,77 +11708,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_163"
     },
     {
-      "id": "C_164",
-      "serie": "Serie C No. 164",
-      "numero": 164,
-      "tipo_serie": "C",
-      "caso": "Caso Bueno Alves Vs. Argentina",
-      "core_name": "Bueno Alves",
-      "pais": "Argentina",
-      "anio": 2007,
-      "fecha": "11 de mayo de 2007",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "El 31 de marzo de 2006, de conformidad con lo dispuesto en los artículos 50 y 61 de la Convención Americana, la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión” o “la Comisión Interamericana”) sometió a la Corte una demanda en contra de la República de Argentina (en adelante “el Estado” o “Argenti...",
-      "hechos": "El 31 de marzo de 2006, de conformidad con lo dispuesto en los artículos 50 y 61 de la Convención Americana, la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión” o “la Comisión Interamericana”) sometió a la Corte una demanda en contra de la República de Argentina (en adelante “el Estado” o “Argentina”), la cual se originó en la 1 El Juez Leonardo A. Franco se inhibió de conocer el presente caso, inhibitoria que fue aceptada por el Tribunal, de conformidad con los artículos 19 del Reglamento y 19 del Estatuto de la Corte. (expediente de fondo, Tomo III, folios 928-929). denuncia número 11.425, remitida a la Secretaría de l",
-      "decision": "1. El Estado debe realizar los pagos de las cantidades establecidas en la presente Sentencia por concepto de daños materiales, daños inmateriales y reintegro de costas y gastos dentro del plazo de un año, contado a partir de la notificación de la presente Sentencia, en los términos de los párrafos 196, 207 y 221 de la misma. 2. El Estado debe realizar inmediatamente las debidas investigaciones para determinar las correspondientes responsabilidades por los hechos de este caso y aplicar las consecuencias que la ley prevea, en los términos del párrafo 211 de esta Sentencia. 3. El Estado debe publicar, en el plazo de seis meses, en el Diario Ofic",
-      "materias": [
-        "Derechos de las Mujeres y Género",
-        "Integridad Personal y Tortura",
-        "Jurisprudencia México",
-        "Personas Privadas de Libertad",
-        "Reparaciones y Costas"
-      ],
-      "materia_principal": "Derechos de las Mujeres y Género",
-      "nombrado": true,
-      "total_citas": 8,
-      "cant_cuadernillos": 5,
-      "cuadernillos": [
-        {
-          "num": 4,
-          "tema": "Derechos humanos de las mujeres",
-          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
-          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 9,
-          "tema": "Personas privadas de libertad",
-          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
-          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 24,
-          "tema": "Jurisprudencia sobre México",
-          "archivo_md": "cidh/cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
-          "doc_key": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_164.md",
-      "archivo_pdf": "fallos/serie_c/seriec_164.pdf",
-      "doc_key": "seriec_164"
-    },
-    {
       "id": "C_165",
       "serie": "Serie C No. 165",
       "numero": 165,
@@ -13397,50 +13061,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_186.md",
       "archivo_pdf": "fallos/serie_c/seriec_186.pdf",
       "doc_key": "seriec_186"
-    },
-    {
-      "id": "C_187",
-      "serie": "Serie C No. 187",
-      "numero": 187,
-      "tipo_serie": "C",
-      "caso": "Caso Bayarri vs. Argentina",
-      "core_name": "Bayarri",
-      "pais": "Argentina",
-      "anio": 2008,
-      "fecha": "30 de octubre de 2008",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "La demanda de la Comisión Interamericana se relaciona con la alegada detención ilegal y arbitraria del señor Juan Carlos Bayarri el 18 de noviembre de 1991 en la provincia de Buenos Aires, Argentina, sus supuestas tortura, prisión preventiva excesiva y subsiguiente denegación de justicia, en el marco de un proceso pena...",
-      "hechos": "La demanda de la Comisión Interamericana se relaciona con la alegada detención ilegal y arbitraria del señor Juan Carlos Bayarri el 18 de noviembre de 1991 en la provincia de Buenos Aires, Argentina, sus supuestas tortura, prisión preventiva excesiva y subsiguiente denegación de justicia, en el marco de un proceso penal seguido en su contra por la supuesta comisión de secuestros extorsivos reiterados. La Comisión indicó que “el señor Bayarri estuvo privado de su libertad por casi 13 años sobre la base de una confesión que fue obtenida bajo tortura. No obstante que la Cámara Nacional de Apelaciones en lo Criminal y Correccional Federal de Arge",
-      "decision": "1. El Estado violó el derecho a la libertad personal reconocido en el artículo 7.1, 7.2 y 7.5 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de la misma, en perjuicio del señor Juan Carlos Bayarri, de conformidad con los párrafos 61, 68 y 77 de la presente Sentencia. 2. El Estado violó el derecho a la integridad personal reconocido en el artículo 5.1 y 5.2 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de la misma, en perjuicio del señor Juan Carlos Bayarri, de conformidad con los párrafos 87 y 94 de la presente Sentencia. 3. El Estado violó los derechos reconocidos en lo",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Personas Privadas de Libertad"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 2,
-      "cant_cuadernillos": 2,
-      "cuadernillos": [
-        {
-          "num": 9,
-          "tema": "Personas privadas de libertad",
-          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
-          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_187.md",
-      "archivo_pdf": "fallos/serie_c/seriec_187.pdf",
-      "doc_key": "seriec_187"
     },
     {
       "id": "C_188",
@@ -16686,43 +16306,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_228"
     },
     {
-      "id": "C_229",
-      "serie": "Serie C No. 229",
-      "numero": 229,
-      "tipo_serie": "C",
-      "caso": "CASO TORRES MILLACURA Y OTROS VS. ARGENTINA",
-      "core_name": "TORRES MILLACURA",
-      "pais": "Argentina",
-      "anio": 2009,
-      "fecha": "28 de \nnoviembre de 2009",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "La demanda se relaciona con la supuesta “detención arbitraria, tortura y desaparición forzada de Iván Eladio Torres [Millacura]1, ocurrida a partir del 3 de octubre de 2003 en la Ciudad de Comodoro Rivadavia, Provincia de Chubut, y la posterior falta de debida diligencia en la investigación de los hechos, así como la d...",
-      "hechos": "La demanda se relaciona con la supuesta “detención arbitraria, tortura y desaparición forzada de Iván Eladio Torres [Millacura]1, ocurrida a partir del 3 de octubre de 2003 en la Ciudad de Comodoro Rivadavia, Provincia de Chubut, y la posterior falta de debida diligencia en la investigación de los hechos, así como la denegación de justicia en perjuicio de los familiares de la víctima”.",
-      "decision": "1. Acepta el reconocimiento parcial de responsabilidad internacional efectuado por la República Argentina, en los términos de los párrafos 30 a 31 y 34 a 36 de la presente Sentencia. 2. El Estado es responsable por la violación del derecho a la libertad personal establecido en los artículos 7.1, 7.2 y 7.3 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 de la misma, en perjuicio de Iván Eladio Torres Millacura, en los términos de los párrafos 75, 79 a 81 y 107 del presente Fallo. 3. El Estado es responsable por la violación del derecho a la integridad personal establecido en los artículos 5.1 y 5.2 de l",
-      "materias": [
-        "Desaparición Forzada",
-        "Integridad Personal y Tortura",
-        "Libertad Personal"
-      ],
-      "materia_principal": "Desaparición Forzada",
-      "nombrado": true,
-      "total_citas": 1,
-      "cant_cuadernillos": 1,
-      "cuadernillos": [
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_229.md",
-      "archivo_pdf": "fallos/serie_c/seriec_229.pdf",
-      "doc_key": "seriec_229"
-    },
-    {
       "id": "C_230",
       "serie": "Serie C No. 230",
       "numero": 230,
@@ -16792,257 +16375,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_230.md",
       "archivo_pdf": "fallos/serie_c/seriec_230.pdf",
       "doc_key": "seriec_230"
-    },
-    {
-      "id": "C_231",
-      "serie": "Serie C No. 231",
-      "numero": 231,
-      "tipo_serie": "C",
-      "caso": "CASO GRANDE VS. ARGENTINA",
-      "core_name": "GRANDE",
-      "pais": "Argentina",
-      "anio": 2009,
-      "fecha": "28 de noviembre de 2009",
-      "tipo_fallo": "Excepciones Preliminares",
-      "resumen": "Los hechos alegados por la Comisión se refieren a que el Estado sometió al señor Grande “a un procedimiento penal marcado por irregularidades y demora indebida, el cual estuvo basado en prueba que luego fue declarada nula, y por no haberle brindado a la víctima un recurso adecuado para repararlo [a través del proceso c...",
-      "hechos": "Los hechos alegados por la Comisión se refieren a que el Estado sometió al señor Grande “a un procedimiento penal marcado por irregularidades y demora indebida, el cual estuvo basado en prueba que luego fue declarada nula, y por no haberle brindado a la víctima un recurso adecuado para repararlo [a través del proceso contencioso administrativo] por los daños y perjuicios ocurridos durante el mencionado proceso penal”. No obstante, la petición del señor Grande, presentada el 2 de noviembre de 1994, con que da inicio al procedimiento ante la Comisión, versaba sobre las alegadas violaciones en el proceso contencioso administrativo y señalaba a l",
-      "decision": "1. Archivar el expediente.",
-      "materias": [
-        "Derecho Internacional Humanitario",
-        "Derechos LGBTI+",
-        "Derechos Políticos",
-        "Derechos de la Niñez",
-        "Desaparición Forzada",
-        "Desplazamiento Forzado",
-        "Excepciones Preliminares",
-        "Igualdad y No Discriminación",
-        "Integridad Personal y Tortura",
-        "Jurisprudencia Brasil",
-        "Jurisprudencia Costa Rica",
-        "Jurisprudencia El Salvador",
-        "Jurisprudencia Guatemala",
-        "Jurisprudencia Honduras",
-        "Jurisprudencia Panamá",
-        "Libertad Personal",
-        "Libertad de Expresión",
-        "Medidas Provisionales",
-        "Orden Público y Uso de la Fuerza",
-        "Personas Privadas de Libertad",
-        "Personas con Discapacidad",
-        "Pueblos Indígenas y Tribales",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Derecho Internacional Humanitario",
-      "nombrado": true,
-      "total_citas": 68,
-      "cant_cuadernillos": 25,
-      "cuadernillos": [
-        {
-          "num": 3,
-          "tema": "Personas en situación de desplazamiento",
-          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
-          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 6,
-          "tema": "Desaparición forzada",
-          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
-          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 9,
-          "tema": "Personas privadas de libertad",
-          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
-          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 11,
-          "tema": "Pueblos indígenas y tribales",
-          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
-          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
-          "citas": 8
-        },
-        {
-          "num": 14,
-          "tema": "Igualdad y no Discriminación",
-          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
-          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 17,
-          "tema": "Interacción entre el Derecho Internacional de los Derechos Humanos y el Derecho Internacional Humanitario",
-          "archivo_md": "cidh/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario.pdf",
-          "doc_key": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 18,
-          "tema": "Casos contenciosos sobre El Salvador",
-          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
-          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 19,
-          "tema": "Derechos humanos de las personas LGBTI",
-          "archivo_md": "cidh/cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-19-derechos-humanos-de-las-personas-lgbti.pdf",
-          "doc_key": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 25,
-          "tema": "Orden público y uso de la fuerza",
-          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
-          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 27,
-          "tema": "Jurisprudencia sobre Panamá",
-          "archivo_md": "cidh/cuadernillo-27-jurisprudencia-sobre-panama-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-27-jurisprudencia-sobre-panama.pdf",
-          "doc_key": "cuadernillo-27-jurisprudencia-sobre-panama-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 5
-        },
-        {
-          "num": 29,
-          "tema": "Jurisprudencia sobre Honduras",
-          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
-          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 31,
-          "tema": "Medidas provisionales emblemáticas de la Corte IDH",
-          "archivo_md": "cidh/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh.pdf",
-          "doc_key": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 7
-        },
-        {
-          "num": 36,
-          "tema": "Jurisprudência sobre  o  Brasil",
-          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
-          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
-          "citas": 15
-        },
-        {
-          "num": 41,
-          "tema": "Jurisprudencia sobre Costa Rica",
-          "archivo_md": "cidh/cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-41-jurisprudencia-sobre-costa-rica.pdf",
-          "doc_key": "cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 42,
-          "tema": "Derechos humanos de las personas con discapacidad",
-          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
-          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_231.md",
-      "archivo_pdf": "fallos/serie_c/seriec_231.pdf",
-      "doc_key": "seriec_231"
     },
     {
       "id": "C_232",
@@ -17443,59 +16775,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_237"
     },
     {
-      "id": "C_238",
-      "serie": "Serie C No. 238",
-      "numero": 238,
-      "tipo_serie": "C",
-      "caso": "CASO FONTEVECCHIA Y D’AMICO VS. ARGENTINA",
-      "core_name": "FONTEVECCHIA Y D’AMICO",
-      "pais": "Argentina",
-      "anio": 2009,
-      "fecha": "28 de noviembre de 2009",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "el presente caso se relaciona con la alegada violación del derecho a la libertad de expresión de los señores Jorge Fontevecchia y Héctor D’Amico, quienes eran director y editor, respectivamente, de la revista Noticias. La supuesta violación se habría producido en virtud de la condena civil que les fue impuesta mediante...",
-      "hechos": "el presente caso se relaciona con la alegada violación del derecho a la libertad de expresión de los señores Jorge Fontevecchia y Héctor D’Amico, quienes eran director y editor, respectivamente, de la revista Noticias. La supuesta violación se habría producido en virtud de la condena civil que les fue impuesta mediante sentencias dictadas por tribunales argentinos como responsabilidad ulterior por la publicación de dos artículos, en noviembre de 1995, en la mencionada revista. Dichas publicaciones se referían a la existencia de un hijo no reconocido del señor Carlos Saúl Menem, entonces Presidente de la Nación, con una diputada, a la relación",
-      "decision": "1. El Estado violó el derecho a la libertad de expresión reconocido en el artículo 13 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de la misma, en perjuicio de los señores Jorge Fontevecchia y Hector D’Amico, en los términos de los párrafos 42 a 75 de la presente Sentencia. 2. El Estado no incumplió la obligación general de adoptar disposiciones de derecho interno, reconocida en el artículo 2 de la Convención Americana sobre Derechos Humanos, en perjuicio de los señores Jorge Fontevecchia y Hector D’Amico , en los términos de los párrafos 84 a 96 de la presente Sentencia. Y DISPONE por unanimidad, que: 3.",
-      "materias": [
-        "Libertad de Expresión",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Libertad de Expresión",
-      "nombrado": true,
-      "total_citas": 15,
-      "cant_cuadernillos": 3,
-      "cuadernillos": [
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 13
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_238.md",
-      "archivo_pdf": "fallos/serie_c/seriec_238.pdf",
-      "doc_key": "seriec_238"
-    },
-    {
       "id": "C_239",
       "serie": "Serie C No. 239",
       "numero": 239,
@@ -17727,67 +17006,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_241"
     },
     {
-      "id": "C_242",
-      "serie": "Serie C No. 242",
-      "numero": 242,
-      "tipo_serie": "C",
-      "caso": "CASO FORNERON E HIJA VS. ARGENTINA",
-      "core_name": "FORNERON E HIJA",
-      "pais": "Argentina",
-      "anio": 2010,
-      "fecha": "1 de enero de 2010",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "el presente caso se relaciona con la alegada violación del derecho a la protección a la familia del señor Fornerón y de su hija biológica",
-      "hechos": "el presente caso se relaciona con la alegada violación del derecho a la protección a la familia del señor Fornerón y de su hija biológica",
-      "decision": "1. El Estado es responsable por la violación de los derechos a las garantías judiciales y a la protección judicial consagrados en los artículos 8.1 y 25.1 de la Convención Americana, en relación con los artículos 1.1 y 17.1 de la misma, en perjuicio del señor Fornerón y de su hija M, así como en relación con el artículo 19 del mismo instrumento en perjuicio de esta última, de conformidad con lo establecido en los párrafos 44 a 57 y 65 a 111 de esta Sentencia. 2. El Estado es responsable por la violación del derecho a la protección a la familia reconocido en el artículo 17.1 de la Convención Americana, en relación con los artículos 1.1, 8.1 y",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derechos de la Niñez",
-        "Reparaciones y Costas"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 14,
-      "cant_cuadernillos": 4,
-      "cuadernillos": [
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 9
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 3
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_242.md",
-      "archivo_pdf": "fallos/serie_c/seriec_242.pdf",
-      "doc_key": "seriec_242"
-    },
-    {
       "id": "C_243",
       "serie": "Serie C No. 243",
       "numero": 243,
@@ -17936,129 +17154,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_245.md",
       "archivo_pdf": "fallos/serie_c/seriec_245.pdf",
       "doc_key": "seriec_245"
-    },
-    {
-      "id": "C_246",
-      "serie": "Serie C No. 246",
-      "numero": 246,
-      "tipo_serie": "C",
-      "caso": "CASO FURLAN Y FAMILIARES VS. ARGENTINA",
-      "core_name": "FURLAN Y FAMILIARES",
-      "pais": "Argentina",
-      "anio": 2009,
-      "fecha": "28 de noviembre de 2009",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "el presente caso se relaciona con la alegada responsabilidad internacional del Estado por la “falta de respuesta oportuna por parte de las autoridades judiciales argentinas, quienes [habrían] incurr[ido] en una demora excesiva en la resolución de una acción civil contra el Estado, de cuya respuesta dependía el tratamie...",
-      "hechos": "el presente caso se relaciona con la alegada responsabilidad internacional del Estado por la “falta de respuesta oportuna por parte de las autoridades judiciales argentinas, quienes [habrían] incurr[ido] en una demora excesiva en la resolución de una acción civil contra el Estado, de cuya respuesta dependía el tratamiento médico de la [presunta] víctima, en su condición de niño con discapacidad”. La Comisión solicitó a la Corte que declare la violación de los artículos 8.1 (Garantías Judiciales) y 25.1 (Protección Judicial), en relación con el artículo 1.1 (Obligación de respetar los derechos) de la Convención Americana en perjuicio de Sebast",
-      "decision": "1. El Estado es responsable por la vulneración del artículo 8.1, en relación con los artículos 19 y 1.1 de la Convención Americana, por haber excedido el plazo razonable, en perjuicio de Sebastián Claus Furlan, en los términos de los párrafos 147 a 152, 156 a 159, 164 a 175, 179 a 190 y 194 a 205 de la presente Sentencia. 2. El Estado es responsable por la vulneración al derecho a la protección judicial y el derecho a la propiedad privada, consagrados en los artículos 25.1, 25.2.c y 21, en relación con el artículo 1.1 de la Convención Americana, en perjuicio de Sebastián Claus Furlan, conforme a lo establecido en los párrafos 209 a 223 de est",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derechos de la Niñez",
-        "Excepciones Preliminares",
-        "Igualdad y No Discriminación",
-        "Integridad Personal y Tortura",
-        "Personas con Discapacidad",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 29,
-      "cant_cuadernillos": 11,
-      "cuadernillos": [
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 5
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 14,
-          "tema": "Igualdad y no Discriminación",
-          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
-          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
-          "citas": 5
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 42,
-          "tema": "Derechos humanos de las personas con discapacidad",
-          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
-          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
-          "citas": 6
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_246.md",
-      "archivo_pdf": "fallos/serie_c/seriec_246.pdf",
-      "doc_key": "seriec_246"
     },
     {
       "id": "C_247",
@@ -18764,67 +17859,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_254"
     },
     {
-      "id": "C_255",
-      "serie": "Serie C No. 255",
-      "numero": 255,
-      "tipo_serie": "C",
-      "caso": "CASO MOHAMED VS. ARGENTINA",
-      "core_name": "MOHAMED",
-      "pais": "Argentina",
-      "anio": 2009,
-      "fecha": "28 de noviembre de 2009",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "el presente caso se relaciona con el alegado desconocimiento de “una serie de garantías, incluyendo el principio de legalidad y no retroactividad y el derecho de defensa[, así como la falta de garantía del] derecho a recurrir el fallo condenatorio en los términos previstos en la Convención [y del derecho a contar con] ...",
-      "hechos": "el presente caso se relaciona con el alegado desconocimiento de “una serie de garantías, incluyendo el principio de legalidad y no retroactividad y el derecho de defensa[, así como la falta de garantía del] derecho a recurrir el fallo condenatorio en los términos previstos en la Convención [y del derecho a contar con] un recurso efectivo para subsanar dichas violaciones”. Las supuestas violaciones se habrían cometido a partir de la condena penal por homicidio culposo impuesta al señor Mohamed por primera vez en segunda instancia tras una absolución en primera instancia, en razón de un accidente de tránsito del que fue parte y a raíz del cual",
-      "decision": "1. No procede emitir un pronunciamiento sobre las alegadas violaciones a los artículos 8.2.c, 8.2.d, 8.2.e, 25.2.a y 25.2.b de la Convención Americana, de conformidad con lo establecido en el párrafo 85 de la presente Sentencia. 2. El Estado es responsable por la violación del derecho a recurrir del fallo, consagrado en el artículo 8.2.h de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 de la misma, en perjuicio del señor Oscar Alberto Mohamed, en los términos de los párrafos 86 a 117 de la presente Sentencia. 3. No procede emitir un pronunciamiento sobre las alegadas violaciones a los artículos 8.1, 8.2",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 6,
-      "cant_cuadernillos": 4,
-      "cuadernillos": [
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_255.md",
-      "archivo_pdf": "fallos/serie_c/seriec_255.pdf",
-      "doc_key": "seriec_255"
-    },
-    {
       "id": "C_256",
       "serie": "Serie C No. 256",
       "numero": 256,
@@ -19127,175 +18161,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_259.md",
       "archivo_pdf": "fallos/serie_c/seriec_259.pdf",
       "doc_key": "seriec_259"
-    },
-    {
-      "id": "C_260",
-      "serie": "Serie C No. 260",
-      "numero": 260,
-      "tipo_serie": "C",
-      "caso": "CASO MENDOZA Y OTROS VS. ARGENTINA",
-      "core_name": "MENDOZA",
-      "pais": "Argentina",
-      "anio": 2009,
-      "fecha": "28 de noviembre de 2009",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso de César Alberto Mendoza y otros contra la República Argentina (en adelante, “el Estado” o “Argentina”). El caso Mendoza y otros Vs. Argentina se refiere a la supuesta imposición de penas de privación perpetua de la libertad (“prisión perpetua” a César Alberto Mendoza, Luca...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso de César Alberto Mendoza y otros contra la República Argentina (en adelante, “el Estado” o “Argentina”). El caso Mendoza y otros Vs. Argentina se refiere a la supuesta imposición de penas de privación perpetua de la libertad (“prisión perpetua” a César Alberto Mendoza, Lucas Matías Mendoza, Ricardo David Videla Fernández y Saúl Cristian Roldán Cajal, y “reclusión perpetua” a Claudio David Núñez), “por hechos que ocurrieron cuando aún eran niños […] en aplicación de un sistema de justicia de adolescentes que permite que éstos sean tratados al igual que los adultos infractores”. El caso también se r",
-      "decision": "1. El Estado es responsable por la violación del derecho reconocido en el artículo 7.3 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 19 y 1.1 de dicho instrumento, en perjuicio de César Alberto Mendoza, Claudio David Núñez, Lucas Matías Mendoza, Ricardo David Videla Fernández y Saúl Cristian Roldán Cajal, en los términos de los párrafos 134 a 164 de esta Sentencia. 2. El Estado es responsable por la violación del derecho reconocido en el artículo 5.6 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 19 y 1.1 de la misma, en perjuicio de César Alberto Mendoza, Claudio David Núñe",
-      "materias": [
-        "Control de Convencionalidad",
-        "Corrupción y Derechos Humanos",
-        "Debido Proceso y Justicia",
-        "Derecho a la Vida y Pena de Muerte",
-        "Derechos Políticos",
-        "Derechos de la Niñez",
-        "Excepciones Preliminares",
-        "Jurisprudencia Bolivia",
-        "Jurisprudencia Guatemala",
-        "Libertad Personal",
-        "Medidas Provisionales",
-        "Personas Privadas de Libertad",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Control de Convencionalidad",
-      "nombrado": true,
-      "total_citas": 87,
-      "cant_cuadernillos": 16,
-      "cuadernillos": [
-        {
-          "num": 1,
-          "tema": "Pena de muerte",
-          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
-          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 9
-        },
-        {
-          "num": 7,
-          "tema": "Control de convencionalidad",
-          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
-          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 9,
-          "tema": "Personas privadas de libertad",
-          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
-          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
-          "citas": 6
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 21
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 23,
-          "tema": "Corrupción y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
-          "citas": 13
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 31,
-          "tema": "Medidas provisionales emblemáticas de la Corte IDH",
-          "archivo_md": "cidh/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh.pdf",
-          "doc_key": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 9
-        },
-        {
-          "num": 39,
-          "tema": "Jurisprudencia sobre Bolivia",
-          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
-          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
-          "citas": 3
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_260.md",
-      "archivo_pdf": "fallos/serie_c/seriec_260.pdf",
-      "doc_key": "seriec_260"
     },
     {
       "id": "C_261",
@@ -19662,68 +18527,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_264"
     },
     {
-      "id": "C_265",
-      "serie": "Serie C No. 265",
-      "numero": 265,
-      "tipo_serie": "C",
-      "caso": "CASO MÉMOLI VS. ARGENTINA",
-      "core_name": "MÉMOLI",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "El presente caso se refiere a la alegada “violación al derecho a la libertad de expresión de Carlos y Pablo Carlos Mémoli, por la condena penal impuesta a las [presuntas] víctimas debido a sus denuncias públicas de la venta supuestamente irregular de nichos del cementerio local, por parte de la Comisión Directiva de un...",
-      "hechos": "El presente caso se refiere a la alegada “violación al derecho a la libertad de expresión de Carlos y Pablo Carlos Mémoli, por la condena penal impuesta a las [presuntas] víctimas debido a sus denuncias públicas de la venta supuestamente irregular de nichos del cementerio local, por parte de la Comisión Directiva de una asociación mutual de la ciudad de San Andrés de Giles”. Asimismo, según la Comisión, el caso “se relaciona con la violación a la garantía de plazo razonable en perjuicio de las [presuntas] víctimas en el marco del proceso civil que se sigue en su contra y mediante el cual hace más de 15 años se pretende hacer valer una indemni",
-      "decision": "1. Desestimar las excepciones preliminares interpuestas por el Estado relativas a la alegada violación del debido proceso en el procedimiento ante la Comisión Interamericana y a la alegada falta de agotamiento de los recursos internos, en los términos de los párrafos 25 a 42 y 46 a 51 del Fallo. DECLARA, por cuatro votos a favor y tres en contra, que: 2. El Estado no es responsable por la violación del derecho a la libertad de expresión, reconocido en el artículo 13 de la Convención Americana, en relación con los artículos 1.1 y 2 de la misma, en perjuicio de Carlos y Pablo Mémoli, de conformidad con lo expuesto en los párrafos 117 a 149 y 18",
-      "materias": [
-        "Corrupción y Derechos Humanos",
-        "Debido Proceso y Justicia",
-        "Excepciones Preliminares",
-        "Libertad de Expresión"
-      ],
-      "materia_principal": "Corrupción y Derechos Humanos",
-      "nombrado": true,
-      "total_citas": 18,
-      "cant_cuadernillos": 4,
-      "cuadernillos": [
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 11
-        },
-        {
-          "num": 23,
-          "tema": "Corrupción y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 3
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_265.md",
-      "archivo_pdf": "fallos/serie_c/seriec_265.pdf",
-      "doc_key": "seriec_265"
-    },
-    {
       "id": "C_266",
       "serie": "Serie C No. 266",
       "numero": 266,
@@ -20049,77 +18852,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_270.md",
       "archivo_pdf": "fallos/serie_c/seriec_270.pdf",
       "doc_key": "seriec_270"
-    },
-    {
-      "id": "C_271",
-      "serie": "Serie C No. 271",
-      "numero": 271,
-      "tipo_serie": "C",
-      "caso": "CASO GUTIÉRREZ Y FAMILIA VS. ARGENTINA",
-      "core_name": "GUTIÉRREZ Y FAMILIA",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso de Jorge Omar Gutiérrez y familia contra la República Argentina (en adelante “el Estado” o “Argentina”). Según la Comisión, el caso se relaciona con “el asesinato del subcomisario Gutiérrez el 29 de agosto de 1994, quien se encontraba investigando un caso de corrupción post...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso de Jorge Omar Gutiérrez y familia contra la República Argentina (en adelante “el Estado” o “Argentina”). Según la Comisión, el caso se relaciona con “el asesinato del subcomisario Gutiérrez el 29 de agosto de 1994, quien se encontraba investigando un caso de corrupción posteriormente conocido como [el] ‘caso de la aduana paralela’[,] en el que se encontraban involucrados importantes empresarios y funcionarios gubernamentales de alta jerarquía”. Por los hechos materia del caso se habría abierto una investigación en el fuero penal ordinario, en la cual presuntamente “existieron deficiencias fundamen",
-      "decision": "1. El Estado es responsable por la violación del derecho a la vida reconocido en el artículo 4.1 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio del señor Jorge Omar Gutiérrez, de conformidad con lo expuesto en los párrafos 74 a 92 de esta Sentencia. 2. El Estado es responsable por la violación de los derechos a las garantías judiciales y a la protección judicial reconocidos en los artículos 8.1 y 25 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de Nilda del Valle Maldonado de Gutiérrez, Jorge Gabriel",
-      "materias": [
-        "Corrupción y Derechos Humanos",
-        "Debido Proceso y Justicia",
-        "Defensores de Derechos Humanos",
-        "Independencia Judicial",
-        "Orden Público y Uso de la Fuerza"
-      ],
-      "materia_principal": "Corrupción y Derechos Humanos",
-      "nombrado": true,
-      "total_citas": 8,
-      "cant_cuadernillos": 5,
-      "cuadernillos": [
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 23,
-          "tema": "Corrupción y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 25,
-          "tema": "Orden público y uso de la fuerza",
-          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
-          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 30,
-          "tema": "Personas defensoras de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-30-personas-defensoras-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 37,
-          "tema": "Independencia judicial",
-          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
-          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_271.md",
-      "archivo_pdf": "fallos/serie_c/seriec_271.pdf",
-      "doc_key": "seriec_271"
     },
     {
       "id": "C_272",
@@ -21352,86 +20084,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_287"
     },
     {
-      "id": "C_288",
-      "serie": "Serie C No. 288",
-      "numero": 288,
-      "tipo_serie": "C",
-      "caso": "CASO ARGÜELLES Y OTROS VS. ARGENTINA",
-      "core_name": "ARGÜELLES",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "el caso se relaciona con la alegada violación del derecho a la libertad personal y el derecho a un juicio justo en los procesos internos iniciados en 1980 contra 20 oficiales militares por el delito de fraude militar, en cumplimiento de las disposiciones del Código de Justicia Militar de Argentina (en adelante “CJM”). ...",
-      "hechos": "el caso se relaciona con la alegada violación del derecho a la libertad personal y el derecho a un juicio justo en los procesos internos iniciados en 1980 contra 20 oficiales militares por el delito de fraude militar, en cumplimiento de las disposiciones del Código de Justicia Militar de Argentina (en adelante “CJM”). Esos delitos consistieron, entre otros, en: i) la asignación irregular de créditos de diversas unidades de la Fuerza Aérea Argentina para posteriormente obtener, en beneficio propio, el importe de tales fondos; ii) la apropiación personal de fondos de las respectivas unidades de la Fuerza Aérea, y iii) la falsificación de docume",
-      "decision": "1. El Estado es responsable por la violación del derecho a la libertad personal, reconocido en los artículos 7.1, 7.3 y 7.5, así como por la violación del derecho a la presunción de inocencia, reconocido en el artículo 8.2 de la Convención Americana sobre Derechos Humanos, todos en relación con el artículo 1.1 del mismo instrumento, en perjuicio de los señores Argüelles, Aracena, Arancibia, Candurra, Cardozo, Di Rosa, Galluzzi, Giordano, Machín, Maluf, Marcial, Mercau, Morón, Muñoz, Óbolo, Pérez, Pontecorvo, y Tomasek, en los términos de los párrafos 113 a 137 de la presente Sentencia. 2. El Estado es responsable por la violación del derecho",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derechos Políticos",
-        "Excepciones Preliminares",
-        "Independencia Judicial",
-        "Libertad Personal",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 8,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 37,
-          "tema": "Independencia judicial",
-          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
-          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_288.md",
-      "archivo_pdf": "fallos/serie_c/seriec_288.pdf",
-      "doc_key": "seriec_288"
-    },
-    {
       "id": "C_289",
       "serie": "Serie C No. 289",
       "numero": 289,
@@ -21785,86 +20437,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_293.md",
       "archivo_pdf": "fallos/serie_c/seriec_293.pdf",
       "doc_key": "seriec_293"
-    },
-    {
-      "id": "C_294",
-      "serie": "Serie C No. 294",
-      "numero": 294,
-      "tipo_serie": "C",
-      "caso": "CASO ARGÜELLES Y OTROS VS. ARGENTINA",
-      "core_name": "ARGÜELLES",
-      "pais": "Argentina",
-      "anio": 2014,
-      "fecha": "20 de noviembre de 2014",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "El 20 de noviembre de 2014 la Corte emitió la Sentencia, la cual fue notificada a las partes y a la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión Interamericana” o “la Comisión”) el 15 de diciembre del mismo año.",
-      "hechos": "El 20 de noviembre de 2014 la Corte emitió la Sentencia, la cual fue notificada a las partes y a la Comisión Interamericana de Derechos Humanos (en adelante “la Comisión Interamericana” o “la Comisión”) el 15 de diciembre del mismo año.",
-      "decision": "1. Rechazar por improcedentes las solicitudes de interpretación de la Sentencia de Excepción Preliminar, Fondo, Reparaciones y Costas dictada en el caso Argüelles y otros Vs. Argentina, interpuestas por los representantes de las víctimas Mauricio Cueto y Alberto De Vita, y por los Defensores Interamericanos, por las razones señaladas en los párrafos relevantes de la presente Sentencia. 2. Disponer que la Secretaría de la Corte notifique la presente Sentencia al Estado de Argentina, a los representantes de las víctimas, a los Defensores Interamericanos, y a la Comisión Interamericana de Derechos Humanos. Sentencia de Interpretación de la Sente",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derechos Políticos",
-        "Excepciones Preliminares",
-        "Independencia Judicial",
-        "Libertad Personal",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 10,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 37,
-          "tema": "Independencia judicial",
-          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
-          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_294.md",
-      "archivo_pdf": "fallos/serie_c/seriec_294.pdf",
-      "doc_key": "seriec_294"
     },
     {
       "id": "C_295",
@@ -28582,103 +27154,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_381"
     },
     {
-      "id": "C_382",
-      "serie": "Serie C No. 382",
-      "numero": 382,
-      "tipo_serie": "C",
-      "caso": "CASO GORIGOITÍA VS. ARGENTINA",
-      "core_name": "GORIGOITÍA",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso Gorigoitía contra la República de Argentina (en adelante “el Estado de Argentina”, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la inexistencia de un recurso ordinario que permita la revisión integral de la sentencia conde...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso Gorigoitía contra la República de Argentina (en adelante “el Estado de Argentina”, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la inexistencia de un recurso ordinario que permita la revisión integral de la sentencia condenatoria impuesta a Oscar Raúl Gorigoitía por el delito de homicidio simple en el marco de un proceso penal en la Provincia de Mendoza, Argentina, en 1997. La Comisión consideró que el señor Gorigoitía no contó con un recurso ante autoridad superior que efectuara una revisión integral de dicha sentencia, incluyendo las cuestiones",
-      "decision": "1. El Estado es responsable por la violación al derecho a recurrir el fallo contenido en el artículo 8.2.h) de la Convención Americana, en relación con el artículo 1.1 del mismo instrumento, en perjuicio del señor Oscar Raúl Gorigoitía, en los términos de los párrafos 47 a 53 de la presente Sentencia. 2. El Estado es responsable por la violación al deber de adoptar disposiciones del derecho interno, establecido en el artículo 2 de la Convención Americana, en relación con el artículo 8.2.h) del referido instrumento, en los términos de los párrafos 55 y 56 de la presente Sentencia. 3. El Estado no es responsable por la violación al derecho a la",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Excepciones Preliminares"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 4,
-      "cant_cuadernillos": 2,
-      "cuadernillos": [
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_382.md",
-      "archivo_pdf": "fallos/serie_c/seriec_382.pdf",
-      "doc_key": "seriec_382"
-    },
-    {
-      "id": "C_383",
-      "serie": "Serie C No. 383",
-      "numero": 383,
-      "tipo_serie": "C",
-      "caso": "CASO RICO VS. ARGENTINA",
-      "core_name": "RICO",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo",
-      "resumen": "La controversia versa sobre la alegada responsabilidad internacional del Estado por la destitución de Eduardo Rico (en adelante también “la presunta víctima” o “el señor Rico”) como Juez del Tribunal de Trabajo Nº 6 del Departamento Judicial de San Isidro en Argentina, así como su inhabilitación para ocupar otro cargo ...",
-      "hechos": "La controversia versa sobre la alegada responsabilidad internacional del Estado por la destitución de Eduardo Rico (en adelante también “la presunta víctima” o “el señor Rico”) como Juez del Tribunal de Trabajo Nº 6 del Departamento Judicial de San Isidro en Argentina, así como su inhabilitación para ocupar otro cargo en el Poder Judicial por supuestamente haber incurrido en faltas disciplinarias. La Comisión consideró que el Estado vulneró el derecho a recurrir del fallo en relación con la obligación de respetar los derechos y el deber de adoptar disposiciones de derecho interno, dado que el señor Rico no habría podido obtener una revisión d",
-      "decision": "1. El Estado no es responsable de la violación del artículo 8 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en los términos de los párrafos 49 a 85 de la presente Sentencia. 2. El Estado no es responsable de la violación del artículo 9 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en los términos de los párrafos 102 a 109 de la presente Sentencia. 3. El Estado no es responsable de la violación del artículo 23 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en los térm",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Excepciones Preliminares",
-        "Independencia Judicial"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 5,
-      "cant_cuadernillos": 3,
-      "cuadernillos": [
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 37,
-          "tema": "Independencia judicial",
-          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
-          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
-          "citas": 3
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_383.md",
-      "archivo_pdf": "fallos/serie_c/seriec_383.pdf",
-      "doc_key": "seriec_383"
-    },
-    {
       "id": "C_384",
       "serie": "Serie C No. 384",
       "numero": 384,
@@ -28739,59 +27214,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_384.md",
       "archivo_pdf": "fallos/serie_c/seriec_384.pdf",
       "doc_key": "seriec_384"
-    },
-    {
-      "id": "C_385",
-      "serie": "Serie C No. 385",
-      "numero": 385,
-      "tipo_serie": "C",
-      "caso": "CASO PERRONE Y PRECKEL VS. ARGENTINA",
-      "core_name": "PERRONE Y PRECKEL",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “Perrone y Preckel” contra la República de Argentina (en adelante “el Estado de Argentina”, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la violación de los derechos a las garantías judiciales y protección judicial en los ...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “Perrone y Preckel” contra la República de Argentina (en adelante “el Estado de Argentina”, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la violación de los derechos a las garantías judiciales y protección judicial en los procesos administrativos y judiciales iniciados por Elba Clotilde Perrone y Juan José Preckel a efectos de solicitar el pago de los salarios y beneficios sociales dejados de percibir en la entidad estatal en la que laboraban, como consecuencia de su alegada privación arbitraria de libertad por parte de agentes estatales durante",
-      "decision": "1. El Estado no es internacionalmente responsable por la violación a los derechos reconocidos en los artículos 8 y 25 de la Convención Americana, en los términos de los párrafos 113 a 140 de esta Sentencia. 2. El Estado es responsable de la violación de la garantía del plazo razonable prevista en el artículo 8.1. de la Convención, en los términos de los párrafos 141 a 154 de esta sentencia. Y DISPONE, por unanimidad: 3. Esta Sentencia constituye, por sí misma, una forma de reparación. 4. El Estado debe pagar las cantidades fijadas en los párrafos 171 y 176 de la presente Sentencia por concepto de indemnización por daño inmaterial y costas y g",
-      "materias": [
-        "Derecho a la Vida y Pena de Muerte",
-        "Excepciones Preliminares",
-        "Jurisprudencia Guatemala"
-      ],
-      "materia_principal": "Derecho a la Vida y Pena de Muerte",
-      "nombrado": true,
-      "total_citas": 41,
-      "cant_cuadernillos": 3,
-      "cuadernillos": [
-        {
-          "num": 1,
-          "tema": "Pena de muerte",
-          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
-          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
-          "citas": 7
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 33
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_385.md",
-      "archivo_pdf": "fallos/serie_c/seriec_385.pdf",
-      "doc_key": "seriec_385"
     },
     {
       "id": "C_386",
@@ -29139,50 +27561,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_390"
     },
     {
-      "id": "C_391",
-      "serie": "Serie C No. 391",
-      "numero": 391,
-      "tipo_serie": "C",
-      "caso": "En el Caso Romero Feris Vs. Argentina,",
-      "core_name": "En el Caso Romero Feris",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "La controversia versa sobre la supuesta detención ilegal y arbitraria en contra de Raúl Rolando Romero Feris (en adelante, “el señor Romero Feris”) en",
-      "hechos": "La controversia versa sobre la supuesta detención ilegal y arbitraria en contra de Raúl Rolando Romero Feris (en adelante, “el señor Romero Feris”) en",
-      "decision": "1. El Estado es responsable por la violación al derecho a la libertad personal contenido en los artículos 7.1, 7.2, 7.3, 7.5 y 7.6 de la Convención Americana sobre Derechos Humanos, y al derecho a la presunción de inocencia contenido en el artículo 8.2 del mismo instrumento, en relación con la obligación de garantizar los derechos establecida en el artículo 1.1 de la Convención, en perjuicio del señor Romero Feris, en los términos de los párrafos 76 a 83 y 87 a 123 de la presente Sentencia. 2. El Estado no es responsable por la violación al derecho a la protección judicial establecido en el artículo 25 de la Convención Americana sobre Derecho",
-      "materias": [
-        "Libertad Personal",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Libertad Personal",
-      "nombrado": true,
-      "total_citas": 8,
-      "cant_cuadernillos": 2,
-      "cuadernillos": [
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 6
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_391.md",
-      "archivo_pdf": "fallos/serie_c/seriec_391.pdf",
-      "doc_key": "seriec_391"
-    },
-    {
       "id": "C_392",
       "serie": "Serie C No. 392",
       "numero": 392,
@@ -29342,834 +27720,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_394"
     },
     {
-      "id": "C_395",
-      "serie": "Serie C No. 395",
-      "numero": 395,
-      "tipo_serie": "C",
-      "caso": "CASO HERNÁNDEZ VS. ARGENTINA",
-      "core_name": "HERNÁNDEZ",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “José Luis Hernández” contra la República de Argentina (en adelante, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la violación a la integridad personal de José Luis Hernández mientras se encontraba privado de libertad debi...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “José Luis Hernández” contra la República de Argentina (en adelante, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la violación a la integridad personal de José Luis Hernández mientras se encontraba privado de libertad debido a que la enfermedad que adquirió mientras estuvo detenido no se trató oportunamente, ni en condiciones de equivalencia a una persona no privada de libertad, lo cual tuvo secuelas neurológicas como la pérdida absoluta de visión en un ojo, incapacidad parcial y permanente de un brazo, y pérdida de memoria; la violación a su lib",
-      "decision": "1. Desestimar la excepción preliminar planteada por el Estado, por resultar extemporánea, de conformidad con los párrafos 15 a 20 de la presente Sentencia. DECLARA: Por 5 votos a favor y uno en contra, que: 2. El Estado es responsable por la violación al derecho a la integridad personal en los artículos 5.1 y 5.2 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio del señor José Luis Hernández, en los términos de los párrafos 54 al 61 de la presente Sentencia. Disiente el juez L. Patricio Pazmiño Freire. Por 4 votos a favor y 2 en contra, que: 3. El Estado es responsable por l",
-      "materias": [
-        "Control de Convencionalidad",
-        "Corrupción y Derechos Humanos",
-        "Debido Proceso y Justicia",
-        "Derecho Internacional Humanitario",
-        "Derecho a la Vida y Pena de Muerte",
-        "Derechos LGBTI+",
-        "Derechos Políticos",
-        "Derechos de la Niñez",
-        "Derechos de las Mujeres y Género",
-        "Desaparición Forzada",
-        "Desplazamiento Forzado",
-        "Excepciones Preliminares",
-        "Igualdad y No Discriminación",
-        "Independencia Judicial",
-        "Integridad Personal y Tortura",
-        "Jurisprudencia Bolivia",
-        "Jurisprudencia Brasil",
-        "Jurisprudencia Costa Rica",
-        "Jurisprudencia El Salvador",
-        "Jurisprudencia Guatemala",
-        "Jurisprudencia Honduras",
-        "Jurisprudencia México",
-        "Jurisprudencia Nicaragua",
-        "Jurisprudencia Panamá",
-        "Jurisprudencia Paraguay",
-        "Jurisprudencia Uruguay",
-        "Justicia Transicional y Amnistías",
-        "Libertad Personal",
-        "Libertad de Expresión",
-        "Medio Ambiente y Derechos Humanos",
-        "Migración y Refugio",
-        "Orden Público y Uso de la Fuerza",
-        "Personas Privadas de Libertad",
-        "Personas con Discapacidad",
-        "Pueblos Indígenas y Tribales",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Control de Convencionalidad",
-      "nombrado": true,
-      "total_citas": 474,
-      "cant_cuadernillos": 41,
-      "cuadernillos": [
-        {
-          "num": 1,
-          "tema": "Pena de muerte",
-          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
-          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 2,
-          "tema": "Personas  en  situación  de migración  o  refugio",
-          "archivo_md": "cidh/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio.pdf",
-          "doc_key": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 3,
-          "tema": "Personas en situación de desplazamiento",
-          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
-          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 4,
-          "tema": "Derechos humanos de las mujeres",
-          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
-          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
-          "citas": 11
-        },
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 11
-        },
-        {
-          "num": 6,
-          "tema": "Desaparición forzada",
-          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
-          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
-          "citas": 19
-        },
-        {
-          "num": 7,
-          "tema": "Control de convencionalidad",
-          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
-          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
-          "citas": 10
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 9,
-          "tema": "Personas privadas de libertad",
-          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
-          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 17
-        },
-        {
-          "num": 11,
-          "tema": "Pueblos indígenas y tribales",
-          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
-          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 10
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 14,
-          "tema": "Igualdad y no Discriminación",
-          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
-          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
-          "citas": 8
-        },
-        {
-          "num": 15,
-          "tema": "Justicia Transicional",
-          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
-          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
-          "citas": 5
-        },
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 17,
-          "tema": "Interacción entre el Derecho Internacional de los Derechos Humanos y el Derecho Internacional Humanitario",
-          "archivo_md": "cidh/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario.pdf",
-          "doc_key": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 18,
-          "tema": "Casos contenciosos sobre El Salvador",
-          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
-          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
-          "citas": 22
-        },
-        {
-          "num": 19,
-          "tema": "Derechos humanos de las personas LGBTI",
-          "archivo_md": "cidh/cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-19-derechos-humanos-de-las-personas-lgbti.pdf",
-          "doc_key": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh",
-          "citas": 62
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 21,
-          "tema": "Derecho a la vida",
-          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
-          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
-          "citas": 35
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 23,
-          "tema": "Corrupción y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 24,
-          "tema": "Jurisprudencia sobre México",
-          "archivo_md": "cidh/cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
-          "doc_key": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh",
-          "citas": 15
-        },
-        {
-          "num": 25,
-          "tema": "Orden público y uso de la fuerza",
-          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
-          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
-          "citas": 12
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 27,
-          "tema": "Jurisprudencia sobre Panamá",
-          "archivo_md": "cidh/cuadernillo-27-jurisprudencia-sobre-panama-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-27-jurisprudencia-sobre-panama.pdf",
-          "doc_key": "cuadernillo-27-jurisprudencia-sobre-panama-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 29,
-          "tema": "Jurisprudencia sobre Honduras",
-          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
-          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
-          "citas": 100
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 6
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 44
-        },
-        {
-          "num": 35,
-          "tema": "Jurisprudencia sobre Nicaragua",
-          "archivo_md": "cidh/cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
-          "doc_key": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 36,
-          "tema": "Jurisprudência sobre  o  Brasil",
-          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
-          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
-          "citas": 35
-        },
-        {
-          "num": 37,
-          "tema": "Independencia judicial",
-          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
-          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 38,
-          "tema": "Jurisprudencia sobre Uruguay",
-          "archivo_md": "cidh/cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-38-jurisprudencia-sobre-uruguay.pdf",
-          "doc_key": "cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 39,
-          "tema": "Jurisprudencia sobre Bolivia",
-          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
-          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 40,
-          "tema": "Jurisprudencia sobre Paraguay",
-          "archivo_md": "cidh/cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-40-jurisprudencia-sobre-paraguay.pdf",
-          "doc_key": "cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 41,
-          "tema": "Jurisprudencia sobre Costa Rica",
-          "archivo_md": "cidh/cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-41-jurisprudencia-sobre-costa-rica.pdf",
-          "doc_key": "cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 42,
-          "tema": "Derechos humanos de las personas con discapacidad",
-          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
-          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 43,
-          "tema": "Ambiente y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_395.md",
-      "archivo_pdf": "fallos/serie_c/seriec_395.pdf",
-      "doc_key": "seriec_395"
-    },
-    {
-      "id": "C_396",
-      "serie": "Serie C No. 396",
-      "numero": 396,
-      "tipo_serie": "C",
-      "caso": "CASO LÓPEZ Y OTROS VS. ARGENTINA",
-      "core_name": "LÓPEZ",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "La controversia versa sobre la alegada responsabilidad internacional del Estado por los traslados de Rolando Néstor Horacio López, Miguel Ángel González Mendoza, José Heriberto Muñoz Zabala y Hugo Alberto Blanco a centros de detención ubicados a distancias entre 800 y 2000 kilómetros de sus familias, de las autoridades...",
-      "hechos": "La controversia versa sobre la alegada responsabilidad internacional del Estado por los traslados de Rolando Néstor Horacio López, Miguel Ángel González Mendoza, José Heriberto Muñoz Zabala y Hugo Alberto Blanco a centros de detención ubicados a distancias entre 800 y 2000 kilómetros de sus familias, de las autoridades judiciales a cargo de la ejecución de la pena y de sus defensores. La Comisión consideró que el Estado violó el derecho a una pena con fines de resocialización, así como el derecho a la protección de la familia. Además, concluyó que el Estado violó el derecho a un trato digno y a respetar la integridad psíquica y moral de las p",
-      "decision": "1. Desestimar la excepción preliminar interpuesta por el Estado relativa a la incompetencia de la Corte por no agotamiento de los recursos internos, en los términos de los párrafos 20 a 24 de la presente Sentencia. Disiente el juez Eduardo Vio Grossi. Por cuatro votos a favor y uno en contra, 2. Desestimar la excepción preliminar interpuesta por el Estado relativa al incumplimiento del mandato contemplado por el artículo 48.1.b de la Convención Americana, en los términos de los párrafos 28 y 29 de la presente Sentencia. Disiente el juez Eduardo Vio Grossi. DECLARA, Por cuatro votos a favor y uno en contra, 3. El Estado es responsable por la v",
-      "materias": [
-        "Control de Convencionalidad",
-        "Corrupción y Derechos Humanos",
-        "Debido Proceso y Justicia",
-        "Defensores de Derechos Humanos",
-        "Derecho a la Vida y Pena de Muerte",
-        "Derechos LGBTI+",
-        "Derechos Políticos",
-        "Derechos de la Niñez",
-        "Derechos de las Mujeres y Género",
-        "Desaparición Forzada",
-        "Desplazamiento Forzado",
-        "Excepciones Preliminares",
-        "Igualdad y No Discriminación",
-        "Independencia Judicial",
-        "Integridad Personal y Tortura",
-        "Jurisprudencia Bolivia",
-        "Jurisprudencia Brasil",
-        "Jurisprudencia Costa Rica",
-        "Jurisprudencia El Salvador",
-        "Jurisprudencia Guatemala",
-        "Jurisprudencia Honduras",
-        "Jurisprudencia Nicaragua",
-        "Jurisprudencia Panamá",
-        "Jurisprudencia Paraguay",
-        "Jurisprudencia Uruguay",
-        "Justicia Transicional y Amnistías",
-        "Libertad Personal",
-        "Libertad de Expresión",
-        "Medio Ambiente y Derechos Humanos",
-        "Migración y Refugio",
-        "Orden Público y Uso de la Fuerza",
-        "Personas Privadas de Libertad",
-        "Personas con Discapacidad",
-        "Pueblos Indígenas y Tribales",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Control de Convencionalidad",
-      "nombrado": true,
-      "total_citas": 416,
-      "cant_cuadernillos": 40,
-      "cuadernillos": [
-        {
-          "num": 1,
-          "tema": "Pena de muerte",
-          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
-          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
-          "citas": 7
-        },
-        {
-          "num": 2,
-          "tema": "Personas  en  situación  de migración  o  refugio",
-          "archivo_md": "cidh/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio.pdf",
-          "doc_key": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 3,
-          "tema": "Personas en situación de desplazamiento",
-          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
-          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 4,
-          "tema": "Derechos humanos de las mujeres",
-          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
-          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
-          "citas": 19
-        },
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 12
-        },
-        {
-          "num": 6,
-          "tema": "Desaparición forzada",
-          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
-          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 7,
-          "tema": "Control de convencionalidad",
-          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
-          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 8
-        },
-        {
-          "num": 9,
-          "tema": "Personas privadas de libertad",
-          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
-          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 20
-        },
-        {
-          "num": 11,
-          "tema": "Pueblos indígenas y tribales",
-          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
-          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
-          "citas": 6
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 28
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 14,
-          "tema": "Igualdad y no Discriminación",
-          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
-          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
-          "citas": 11
-        },
-        {
-          "num": 15,
-          "tema": "Justicia Transicional",
-          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
-          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 17
-        },
-        {
-          "num": 18,
-          "tema": "Casos contenciosos sobre El Salvador",
-          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
-          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 19,
-          "tema": "Derechos humanos de las personas LGBTI",
-          "archivo_md": "cidh/cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-19-derechos-humanos-de-las-personas-lgbti.pdf",
-          "doc_key": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 38
-        },
-        {
-          "num": 21,
-          "tema": "Derecho a la vida",
-          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
-          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
-          "citas": 13
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 6
-        },
-        {
-          "num": 23,
-          "tema": "Corrupción y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
-          "citas": 35
-        },
-        {
-          "num": 25,
-          "tema": "Orden público y uso de la fuerza",
-          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
-          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 27,
-          "tema": "Jurisprudencia sobre Panamá",
-          "archivo_md": "cidh/cuadernillo-27-jurisprudencia-sobre-panama-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-27-jurisprudencia-sobre-panama.pdf",
-          "doc_key": "cuadernillo-27-jurisprudencia-sobre-panama-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 8
-        },
-        {
-          "num": 29,
-          "tema": "Jurisprudencia sobre Honduras",
-          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
-          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
-          "citas": 91
-        },
-        {
-          "num": 30,
-          "tema": "Personas defensoras de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-30-personas-defensoras-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh",
-          "citas": 14
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 27
-        },
-        {
-          "num": 35,
-          "tema": "Jurisprudencia sobre Nicaragua",
-          "archivo_md": "cidh/cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
-          "doc_key": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 36,
-          "tema": "Jurisprudência sobre  o  Brasil",
-          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
-          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 37,
-          "tema": "Independencia judicial",
-          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
-          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
-          "citas": 5
-        },
-        {
-          "num": 38,
-          "tema": "Jurisprudencia sobre Uruguay",
-          "archivo_md": "cidh/cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-38-jurisprudencia-sobre-uruguay.pdf",
-          "doc_key": "cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 39,
-          "tema": "Jurisprudencia sobre Bolivia",
-          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
-          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 40,
-          "tema": "Jurisprudencia sobre Paraguay",
-          "archivo_md": "cidh/cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-40-jurisprudencia-sobre-paraguay.pdf",
-          "doc_key": "cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 41,
-          "tema": "Jurisprudencia sobre Costa Rica",
-          "archivo_md": "cidh/cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-41-jurisprudencia-sobre-costa-rica.pdf",
-          "doc_key": "cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 42,
-          "tema": "Derechos humanos de las personas con discapacidad",
-          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
-          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 43,
-          "tema": "Ambiente y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_396.md",
-      "archivo_pdf": "fallos/serie_c/seriec_396.pdf",
-      "doc_key": "seriec_396"
-    },
-    {
-      "id": "C_397",
-      "serie": "Serie C No. 397",
-      "numero": 397,
-      "tipo_serie": "C",
-      "caso": "CASO JENKINS VS. ARGENTINA",
-      "core_name": "JENKINS",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "el caso se relaciona con la alegada privación arbitraria de la libertad del señor Jenkins desde el 8 de junio de 1994 hasta el 13 de noviembre de 1997 en el marco de la causa conocida como “Padilla Echeverry y otros” seguida por el Tribunal Oral en lo Criminal Federal No. 6 por los delitos de tráfico ilícito de estupef...",
-      "hechos": "el caso se relaciona con la alegada privación arbitraria de la libertad del señor Jenkins desde el 8 de junio de 1994 hasta el 13 de noviembre de 1997 en el marco de la causa conocida como “Padilla Echeverry y otros” seguida por el Tribunal Oral en lo Criminal Federal No. 6 por los delitos de tráfico ilícito de estupefacientes y asociación ilícita, de los cuales fue finalmente absuelto. Asimismo, la Comisión estableció que durante el tiempo en que el señor Jenkins estuvo privado de libertad, no se realizó ninguna revisión de su detención preventiva y la necesidad de mantenerla. Agregó que los recursos judiciales interpuestos no posibilitaron",
-      "decision": "1. El Estado es responsable por la violación de los derechos consagrados en los artículos 7.1, 7.3 y 8.2 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio del señor Gabriel Óscar Jenkins, en los términos de los párrafos 72 a 82 de la presente Sentencia. 2. El Estado es responsable por la violación de los derechos consagrados en los 7.1, 7.3, 7.5, 8.2 y 24 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo instrumento, en perjuicio del señor Gabriel Óscar Jenkins, en los términos de los párrafos 83 a 98 de la presente Sentencia.",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Libertad Personal",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 6,
-      "cant_cuadernillos": 3,
-      "cuadernillos": [
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_397.md",
-      "archivo_pdf": "fallos/serie_c/seriec_397.pdf",
-      "doc_key": "seriec_397"
-    },
-    {
       "id": "C_398",
       "serie": "Serie C No. 398",
       "numero": 398,
@@ -30292,85 +27842,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_399.md",
       "archivo_pdf": "fallos/serie_c/seriec_399.pdf",
       "doc_key": "seriec_399"
-    },
-    {
-      "id": "C_400",
-      "serie": "Serie C No. 400",
-      "numero": 400,
-      "tipo_serie": "C",
-      "caso": "CASO COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA",
-      "core_name": "COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "el caso se refiere a la presunta violación al derecho de propiedad sobre el territorio ancestral de las comunidades indígenas reunidas en la Asociación de Comunidades Aborígenes Lhaka Honhat (infra, párr. 61; en adelante también “Asociación Lhaka Honhat” o “Lhaka Honhat”). Indicó que, al momento en que emitió el Inform...",
-      "hechos": "el caso se refiere a la presunta violación al derecho de propiedad sobre el territorio ancestral de las comunidades indígenas reunidas en la Asociación de Comunidades Aborígenes Lhaka Honhat (infra, párr. 61; en adelante también “Asociación Lhaka Honhat” o “Lhaka Honhat”). Indicó que, al momento en que emitió el Informe de Fondo No. 2/12 (en adelante también “Informe de Fondo”), habían “transcurrido dos décadas” desde que, en 1991, las comunidades “present[aron] la solicitud inicial de titulación”. Indicó que, pese a ello, la República Argentina (en adelante también “el Estado” o “Argentina”)1 no les proveyó “acceso efectivo al título de prop",
-      "decision": "1. Sin embargo, en esta Sentencia el Tribunal va mucho más allá, la Carta de la OEA no contiene ninguna referencia al derecho al agua, lo cual no permite realizar la secuencia argumentativa que he venido describiendo. Por tanto, decide que ya no es necesario buscar siquiera la mención dentro de la Carta de la OEA a un derecho que se pretende justiciable, si su existencia se extrae de otros derechos referenciados en esta, así se afirma en el párrafo 222: “El derecho al agua se encuentra protegido por el artículo 26 de la Convención Americana. Ello se desprende de las normas de la Carta de la OEA, en tanto las mismas permiten derivar derechos d",
-      "materias": [
-        "Derechos Políticos",
-        "Medio Ambiente y Derechos Humanos",
-        "Pueblos Indígenas y Tribales",
-        "Reparaciones y Costas",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Derechos Políticos",
-      "nombrado": true,
-      "total_citas": 37,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 11,
-          "tema": "Pueblos indígenas y tribales",
-          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
-          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
-          "citas": 8
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 15
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 43,
-          "tema": "Ambiente y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
-          "citas": 8
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_400.md",
-      "archivo_pdf": "fallos/serie_c/seriec_400.pdf",
-      "doc_key": "seriec_400"
     },
     {
       "id": "C_401",
@@ -30896,41 +28367,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_407"
     },
     {
-      "id": "C_408",
-      "serie": "Serie C No. 408",
-      "numero": 408,
-      "tipo_serie": "C",
-      "caso": "CASO VALLE AMBROSIO Y OTRO VS. ARGENTINA",
-      "core_name": "VALLE AMBROSIO",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "el caso se relaciona con la alegada violación del derecho de los señores del Valle Ambrosio y Domínguez Linares a recurrir la sentencia dictada por la Cámara Novena del Crimen de Córdoba, la cual los condenó a una pena de tres años y seis meses de prisión por la comisión del delito de defraudación. Al respecto, la Comi...",
-      "hechos": "el caso se relaciona con la alegada violación del derecho de los señores del Valle Ambrosio y Domínguez Linares a recurrir la sentencia dictada por la Cámara Novena del Crimen de Córdoba, la cual los condenó a una pena de tres años y seis meses de prisión por la comisión del delito de defraudación. Al respecto, la Comisión Interamericana determinó que los recursos de casación interpuestos contra la referida sentencia fueron declarados inadmisibles sin que se hiciera un análisis de fondo de los mismos y, por tanto, no se contó con una revisión integral, en violación del derecho a recurrir el fallo amparado por el artículo 8.2.h de la Convenció",
-      "decision": "1. El Estado es responsable por la violación del derecho a recurrir el fallo contenido en el artículo 8.2.h de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo instrumento, en perjuicio de los señores Julio César Ramón del Valle Ambrosio y Carlos Eduardo Domínguez Linares, en los términos de los párrafos 42 a 54 de la presente Sentencia. Y DISPONE: Por unanimidad que: 2. Esta Sentencia constituye, por sí misma, una forma de reparación. 3. El Estado realizará las publicaciones indicadas en el párrafo 63 de la presente Sentencia. 4. El Estado adecuará, dentro de un plazo razonable, su ordenamiento",
-      "materias": [
-        "Debido Proceso y Justicia"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 2,
-      "cant_cuadernillos": 1,
-      "cuadernillos": [
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_408.md",
-      "archivo_pdf": "fallos/serie_c/seriec_408.pdf",
-      "doc_key": "seriec_408"
-    },
-    {
       "id": "C_409",
       "serie": "Serie C No. 409",
       "numero": 409,
@@ -31000,139 +28436,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_409.md",
       "archivo_pdf": "fallos/serie_c/seriec_409.pdf",
       "doc_key": "seriec_409"
-    },
-    {
-      "id": "C_410",
-      "serie": "Serie C No. 410",
-      "numero": 410,
-      "tipo_serie": "C",
-      "caso": "CASO ACOSTA MARTÍNEZ Y OTROS VS. ARGENTINA",
-      "core_name": "ACOSTA MARTÍNEZ",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso José Delfín Acosta Martínez y familiares respecto de la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la detención ilegal y arbitraria, y posterior muerte de José Delfín Acosta Martínez (en adelante tamb...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso José Delfín Acosta Martínez y familiares respecto de la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la detención ilegal y arbitraria, y posterior muerte de José Delfín Acosta Martínez (en adelante también “el señor Acosta Martínez” o la “presunta víctima”), ocurridas el 5 de abril de",
-      "decision": "1. El Estado es responsable por la violación de los derechos contenidos en los artículos 4.1, 5.1 y 5.2 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de José Delfín Acosta Martínez, en los términos de los párrafos 21 y 26 de la presente Sentencia. 2. El Estado es responsable por la violación de los derechos contenidos en los artículos 7.1, 7.2, 7.3, 7.4 y 24 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo instrumento, en perjuicio de José Delfín Acosta Martínez, en los términos de los párrafos 21, 25 y 102 a 103 de la pr",
-      "materias": [
-        "Igualdad y No Discriminación",
-        "Jurisprudencia Brasil",
-        "Libertad Personal",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Igualdad y No Discriminación",
-      "nombrado": true,
-      "total_citas": 8,
-      "cant_cuadernillos": 5,
-      "cuadernillos": [
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 14,
-          "tema": "Igualdad y no Discriminación",
-          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
-          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 36,
-          "tema": "Jurisprudência sobre  o  Brasil",
-          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
-          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_410.md",
-      "archivo_pdf": "fallos/serie_c/seriec_410.pdf",
-      "doc_key": "seriec_410"
-    },
-    {
-      "id": "C_411",
-      "serie": "Serie C No. 411",
-      "numero": 411,
-      "tipo_serie": "C",
-      "caso": "CASO FERNÁNDEZ PRIETO Y TUMBEIRO VS. ARGENTINA",
-      "core_name": "FERNÁNDEZ PRIETO Y TUMBEIRO",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso Carlos Alberto Fernández Prieto y Carlos Alejandro Tumbeiro respecto a la República Argentina (en adelante “el Estado”, “el Estado de Argentina”, “el Estado argentino” o “Argentina”). La Comisión señaló que el caso se relaciona con las detenciones ilegales y arbitrarias en ...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso Carlos Alberto Fernández Prieto y Carlos Alejandro Tumbeiro respecto a la República Argentina (en adelante “el Estado”, “el Estado de Argentina”, “el Estado argentino” o “Argentina”). La Comisión señaló que el caso se relaciona con las detenciones ilegales y arbitrarias en perjuicio de Carlos Alberto Fernández Prieto (en adelante también “señor Fernández Prieto”) en mayo de 1992 por parte de agentes de la Policía de la Provincia de Buenos Aires y de Carlos Alejandro Tumbeiro (en adelante también “señor Tumbeiro”) en enero de 1998 por agentes de la Policía Federal Argentina, respectivamente. La Com",
-      "decision": "1. El Estado es responsable por la violación del derecho a la libertad personal, contenido en los artículos 7.1, 7.2, y 7.3 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Carlos Alberto Fernández Prieto, en los términos de los párrafos 19 a 21, 62 a 75 y 88 a 101 de la presente Sentencia; por la violación del derecho a la libertad personal, a la igualdad ante la ley y la prohibición de discriminación contenido en los artículos 7.1, 7.2, 7.3 y 24 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo instrumento, en perj",
-      "materias": [
-        "Control de Convencionalidad",
-        "Libertad Personal",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Control de Convencionalidad",
-      "nombrado": true,
-      "total_citas": 9,
-      "cant_cuadernillos": 4,
-      "cuadernillos": [
-        {
-          "num": 7,
-          "tema": "Control de convencionalidad",
-          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
-          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_411.md",
-      "archivo_pdf": "fallos/serie_c/seriec_411.pdf",
-      "doc_key": "seriec_411"
     },
     {
       "id": "C_412",
@@ -31391,59 +28694,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_415"
     },
     {
-      "id": "C_416",
-      "serie": "Serie C No. 416",
-      "numero": 416,
-      "tipo_serie": "C",
-      "caso": "CASO ALMEIDA VS. ARGENTINA",
-      "core_name": "ALMEIDA",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso Rufino Jorge Almeida respecto de la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la falta de indemnización, en aplicación de la Ley No. 24.043 de 27 de noviembre de 1991, al señor Rufino Jorge Almeida (...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso Rufino Jorge Almeida respecto de la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la falta de indemnización, en aplicación de la Ley No. 24.043 de 27 de noviembre de 1991, al señor Rufino Jorge Almeida (en adelante el “señor Almeida” o “la presunta víctima”) por el tiempo que permaneció bajo un régimen similar al de libertad vigilada durante la dictadura cívico-militar. La Comisión solicitó que se declarara al Estado responsable por la violación de los derechos a contar con una motivación adecuada, igualdad ante la ley y a la p",
-      "decision": "1. El Estado es responsable por la violación de los derechos contenidos en los artículos 8.1, 24 y 25.1 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Rufino Jorge Almeida, en los términos de los párrafos 20 y 48 a 53 de la presente Sentencia. Y DISPONE: Por unanimidad, que: 2. Esta Sentencia constituye, por sí misma, una forma de reparación. 3. El Estado pagará la suma prevista en el párrafo 62, en los términos de los párrafos 87 a 92 de esta Sentencia. 4. El Estado realizará las publicaciones indicadas en el párrafo 65 de la presente Sentencia.",
-      "materias": [
-        "Jurisprudencia Brasil",
-        "Justicia Transicional y Amnistías",
-        "Reparaciones y Costas"
-      ],
-      "materia_principal": "Jurisprudencia Brasil",
-      "nombrado": true,
-      "total_citas": 6,
-      "cant_cuadernillos": 3,
-      "cuadernillos": [
-        {
-          "num": 15,
-          "tema": "Justicia Transicional",
-          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
-          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 36,
-          "tema": "Jurisprudência sobre  o  Brasil",
-          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
-          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_416.md",
-      "archivo_pdf": "fallos/serie_c/seriec_416.pdf",
-      "doc_key": "seriec_416"
-    },
-    {
       "id": "C_417",
       "serie": "Serie C No. 417",
       "numero": 417,
@@ -31637,85 +28887,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_419.md",
       "archivo_pdf": "fallos/serie_c/seriec_419.pdf",
       "doc_key": "seriec_419"
-    },
-    {
-      "id": "C_420",
-      "serie": "Serie C No. 420",
-      "numero": 420,
-      "tipo_serie": "C",
-      "caso": "CASO COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA",
-      "core_name": "COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA",
-      "pais": "Argentina",
-      "anio": 2020,
-      "fecha": "6 de febrero de 2020",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "resuelve la solicitud de interpretación de la Sentencia sobre Fondo, Reparaciones y Costas emitida por este Tribunal el 6 de febrero de 2020 en el presente caso (en adelante también “la Sentencia”), interpuesta el 13 de agosto de 2020 por los representantes de las víctimas (en adelante también “los representantes”).  ...",
-      "hechos": "resuelve la solicitud de interpretación de la Sentencia sobre Fondo, Reparaciones y Costas emitida por este Tribunal el 6 de febrero de 2020 en el presente caso (en adelante también “la Sentencia”), interpuesta el 13 de agosto de 2020 por los representantes de las víctimas (en adelante también “los representantes”).  El Juez Eugenio Raúl Zaffaroni, de nacionalidad argentina, no participó en la tramitación del presente caso ni en la deliberación y firma de esta Sentencia, de conformidad con lo dispuesto en los artículos 19.1 y 19.2 del Reglamento de la Corte.  La Secretaria Adjunta, Romina I. Sijniensky, no participó en la tramitación del p",
-      "decision": "1. Declarar admisible la solicitud de interpretación de la Sentencia de Fondo, Reparaciones y Costas, emitida en el Caso Comunidades Indígenas Miembros de la Asociación Lhaka Honhat (Nuestra Tierra) Vs. Argentina, presentada por los representantes de las víctimas, en los términos de los párrafos 6, 7, 17 y 18 de la presente Sentencia de Interpretación. 2. Aclarar, por medio de Interpretación, la Sentencia de Fondo, Reparaciones y Costas emitida en el Caso Comunidades Indígenas Miembros de la Asociación Lhaka Honhat (Nuestra Tierra) Vs. Argentina, en el extremo que se refiere a la orden, dispuesta en el punto resolutivo 15 de dicha Sentencia,",
-      "materias": [
-        "Derechos Políticos",
-        "Medio Ambiente y Derechos Humanos",
-        "Pueblos Indígenas y Tribales",
-        "Reparaciones y Costas",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Derechos Políticos",
-      "nombrado": true,
-      "total_citas": 39,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 11,
-          "tema": "Pueblos indígenas y tribales",
-          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
-          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
-          "citas": 15
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 12
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 43,
-          "tema": "Ambiente y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
-          "citas": 6
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_420.md",
-      "archivo_pdf": "fallos/serie_c/seriec_420.pdf",
-      "doc_key": "seriec_420"
     },
     {
       "id": "C_421",
@@ -32967,44 +30138,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_436.md",
       "archivo_pdf": "fallos/serie_c/seriec_436.pdf",
       "doc_key": "seriec_436"
-    },
-    {
-      "id": "C_437",
-      "serie": "Serie C No. 437",
-      "numero": 437,
-      "tipo_serie": "C",
-      "caso": "CASO FAMILIA JULIEN GRISONAS VS. ARGENTINA",
-      "core_name": "FAMILIA JULIEN GRISONAS",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “Familia Julien-Grisonas” contra la República Argentina (en adelante también “el Estado”, “el Estado argentino” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la alegada responsabilidad internacional del Estado por la desaparición forza...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “Familia Julien-Grisonas” contra la República Argentina (en adelante también “el Estado”, “el Estado argentino” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la alegada responsabilidad internacional del Estado por la desaparición forzada de Mario Roger Julien Cáceres y Victoria Lucía Grisonas Andrijauskaite, las que habrían “iniciad[o] en un operativo policial y militar llevado a cabo [el 26 de septiembre de 1976,] durante la dictadura”, y que “continúan hasta el presente”. Asimismo, el caso tiene relación con la falta de una adecuada investigación, sanción y",
-      "decision": "1. El Estado es responsable por la violación de los derechos al reconocimiento de la personalidad jurídica, a la vida, a la integridad personal y a la libertad personal reconocidos, respectivamente, en los artículos 3, 4.1, 5.1, 5.2 y 7.1 de la Convención Americana sobre Derechos Humanos, en relación con las obligaciones de respetar y garantizar los derechos que establece el artículo 1.1 del mismo instrumento, y con lo dispuesto en el artículo I, inciso a), de la Convención Interamericana sobre Desaparición Forzada de Personas, en perjuicio de Mario Roger Julien Cáceres y Victoria Lucía Grisonas Andrijauskaite, en los términos de los párrafos",
-      "materias": [
-        "Desaparición Forzada",
-        "Integridad Personal y Tortura",
-        "Libertad Personal",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Desaparición Forzada",
-      "nombrado": true,
-      "total_citas": 1,
-      "cant_cuadernillos": 1,
-      "cuadernillos": [
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_437.md",
-      "archivo_pdf": "fallos/serie_c/seriec_437.pdf",
-      "doc_key": "seriec_437"
     },
     {
       "id": "C_438",
@@ -34767,68 +31900,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_462"
     },
     {
-      "id": "C_463",
-      "serie": "Serie C No. 463",
-      "numero": 463,
-      "tipo_serie": "C",
-      "caso": "CASO HABBAL Y OTROS VS. ARGENTINA",
-      "core_name": "HABBAL",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “Raghda Habbal e hijos [contra] la República Argentina” (en adelante, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la privación arbitraria de la nacionalidad argentina de la señora Raghda Habbal, adquirida por naturalización, ...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “Raghda Habbal e hijos [contra] la República Argentina” (en adelante, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la privación arbitraria de la nacionalidad argentina de la señora Raghda Habbal, adquirida por naturalización, y de la anulación de la residencia permanente de sus tres hijas, así como a las afectaciones a las garantías judiciales que se dieron en el marco de ambos procesos. La Comisión determinó que las autoridades migratorias omitieron considerar la calidad de nacional de la señora Habbal, su estatus de ciudadana, y su posible exposici",
-      "decision": "1. El Estado no es responsable por la violación de los derechos a la circulación y residencia, y a las garantías judiciales, en relación con la obligación de respetar los derechos, establecidos en los artículos 22.5, 8.1, 8.2.b), c), d) y h) de la Convención Americana, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de Raghda Habbal, en los términos de los párrafos 58 a 84 de la presente Sentencia. 2. El Estado no es responsable por la violación de los derechos a la circulación y residencia, a las garantías judiciales, y a la niñez, en relación con la obligación de respetar los derechos, establecidos en los artículos 22.6,",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Excepciones Preliminares",
-        "Migración y Refugio",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 8,
-      "cant_cuadernillos": 4,
-      "cuadernillos": [
-        {
-          "num": 2,
-          "tema": "Personas  en  situación  de migración  o  refugio",
-          "archivo_md": "cidh/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio.pdf",
-          "doc_key": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh",
-          "citas": 5
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_463.md",
-      "archivo_pdf": "fallos/serie_c/seriec_463.pdf",
-      "doc_key": "seriec_463"
-    },
-    {
       "id": "C_464",
       "serie": "Serie C No. 464",
       "numero": 464,
@@ -35475,85 +32546,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_473"
     },
     {
-      "id": "C_474",
-      "serie": "Serie C No. 474",
-      "numero": 474,
-      "tipo_serie": "C",
-      "caso": "CASO BRÍTEZ ARCE Y OTROS VS. ARGENTINA",
-      "core_name": "BRÍTEZ ARCE",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "el caso se relaciona con la alegada responsabilidad internacional de Argentina por los hechos relacionados con la muerte de Cristina Brítez Arce y la falta de debida diligencia y violación del plazo razonable en la investigación y los procesos judiciales que se siguieron sobre este asunto. La presunta víctima estaba em...",
-      "hechos": "el caso se relaciona con la alegada responsabilidad internacional de Argentina por los hechos relacionados con la muerte de Cristina Brítez Arce y la falta de debida diligencia y violación del plazo razonable en la investigación y los procesos judiciales que se siguieron sobre este asunto. La presunta víctima estaba embarazada de nueve meses. El 1 de junio de 1992 se presentó al Hospital Público “Ramón Sardá” de la ciudad de Buenos Aires, donde se le practicó una ecografía que resultó indicativa de feto muerto, por lo que fue internada para inducirle el parto. Según certificado de defunción, la señora Brítez Arce falleció ese mismo día por “p",
-      "decision": "1. El Estado es responsable por la violación de los derechos a la vida y a la integridad personal reconocidos en los artículos 4.1 y 5.1 de la Convención Americana, en relación con lo dispuesto en el artículo 1.1 de ese Tratado en perjuicio de la señora Cristina Brítez Arce, en los términos de los párrafos 57 a 85 de la presente Sentencia. Por cuatro votos a favor y dos en contra: 2. El Estado es responsable por la violación del derecho a la salud reconocido en el artículo 26 de la Convención Americana, en relación con lo dispuesto en el artículo 1.1 de ese Tratado en perjuicio de la señora Cristina Brítez Arce, en los términos de los párrafo",
-      "materias": [
-        "Derecho a la Vida y Pena de Muerte",
-        "Derechos de las Mujeres y Género",
-        "Integridad Personal y Tortura",
-        "Reparaciones y Costas",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Derecho a la Vida y Pena de Muerte",
-      "nombrado": true,
-      "total_citas": 18,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 4,
-          "tema": "Derechos humanos de las mujeres",
-          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
-          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 21,
-          "tema": "Derecho a la vida",
-          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
-          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 11
-        },
-        {
-          "num": 28,
-          "tema": "Derecho a la salud",
-          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
-          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_474.md",
-      "archivo_pdf": "fallos/serie_c/seriec_474.pdf",
-      "doc_key": "seriec_474"
-    },
-    {
       "id": "C_475",
       "serie": "Serie C No. 475",
       "numero": 475,
@@ -35889,41 +32881,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_478.md",
       "archivo_pdf": "fallos/serie_c/seriec_478.pdf",
       "doc_key": "seriec_478"
-    },
-    {
-      "id": "C_479",
-      "serie": "Serie C No. 479",
-      "numero": 479,
-      "tipo_serie": "C",
-      "caso": "CASO FAMILIA JULIEN GRISONAS VS. ARGENTINA",
-      "core_name": "FAMILIA JULIEN GRISONAS",
-      "pais": "Argentina",
-      "anio": 2021,
-      "fecha": "23 de septiembre de 2021",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "resuelve la solicitud de interpretación de la Sentencia sobre Excepciones Preliminares, Fondo, Reparaciones y Costas, emitida por este Tribunal el 23 de septiembre de 2021 en el presente caso (en adelante también “la Sentencia”), interpuesta el 21 de marzo de 2022 por el representante de las víctimas (en adelante tambi...",
-      "hechos": "resuelve la solicitud de interpretación de la Sentencia sobre Excepciones Preliminares, Fondo, Reparaciones y Costas, emitida por este Tribunal el 23 de septiembre de 2021 en el presente caso (en adelante también “la Sentencia”), interpuesta el 21 de marzo de 2022 por el representante de las víctimas (en adelante también “el representante”).  El Juez Eugenio Raúl Zaffaroni, de nacionalidad argentina, no participó en la tramitación del presente caso ni en la deliberación y firma de esta Sentencia, de conformidad con lo dispuesto en los artículos 19.1 y 19.2 del Reglamento de la Corte. El Juez Ricardo Pérez Manrique se excusó de participar en",
-      "decision": "1. 11 Cfr. Informe de Admisibilidad y Fondo No. 56/19, Caso 13.392, OEA/Ser.L/V/II.172, de 4 de mayo de 2019, párr. 2. Desestimar por improcedente la solicitud de interpretación de la Sentencia de Excepciones Preliminares, Fondo, Reparaciones y Costas emitida en el Caso Familia Julien Grisonas Vs. Argentina, presentada por el representante de las víctimas, en los términos de los párrafos 15 a 18, y 22 a 27 de la presente Sentencia de Interpretación. 3. Disponer que la Secretaría de la Corte notifique la presente Sentencia de Interpretación a la República Argentina, al representante de las víctimas y a la Comisión Interamericana de Derechos Hu",
-      "materias": [
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Restricción y Suspensión de Derechos",
-      "nombrado": true,
-      "total_citas": 1,
-      "cant_cuadernillos": 1,
-      "cuadernillos": [
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_479.md",
-      "archivo_pdf": "fallos/serie_c/seriec_479.pdf",
-      "doc_key": "seriec_479"
     },
     {
       "id": "C_480",
@@ -36412,302 +33369,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_486"
     },
     {
-      "id": "C_487",
-      "serie": "Serie C No. 487",
-      "numero": 487,
-      "tipo_serie": "C",
-      "caso": "CASO ÁLVAREZ VS. ARGENTINA",
-      "core_name": "ÁLVAREZ",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “Guillermo Antonio Álvarez” contra la República Argentina (en adelante también “Estado”, “Estado argentino” o “Argentina”). De acuerdo con la Comisión, el caso se relaciona con la alegada responsabilidad internacional del Estado argentino por una serie de violaciones que se...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “Guillermo Antonio Álvarez” contra la República Argentina (en adelante también “Estado”, “Estado argentino” o “Argentina”). De acuerdo con la Comisión, el caso se relaciona con la alegada responsabilidad internacional del Estado argentino por una serie de violaciones que se habrían cometido en el marco del proceso penal seguido contra el señor Guillermo Antonio Álvarez, en virtud del cual le fue impuesta la “pena única de reclusión perpetua, más la accesoria de reclusión por tiempo indeterminado de efectivo cumplimiento”. Sostuvo la Comisión que, tras la revocación del patrocinio a los abogados de",
-      "decision": "1. El Estado es responsable por la violación de los derechos a las garantías judiciales y a la protección judicial reconocidos, respectivamente, en los artículos 8.1, 8.2, 8.2.c, 8.2.d, 8.2.e, 8.2.f y 25.1 de la Convención Americana sobre Derechos Humanos, en relación con las obligaciones de respetar y garantizar los derechos que establece el artículo 1.1 del mismo instrumento internacional, así como en el artículo 8.2.h de la Convención, en relación con las obligaciones de respetar y garantizar los derechos y de adoptar disposiciones de Derecho interno que establecen los artículos 1.1 y 2 del mismo instrumento, en perjuicio del señor Guiller",
-      "materias": [
-        "Control de Convencionalidad",
-        "Corrupción y Derechos Humanos",
-        "Debido Proceso y Justicia",
-        "Defensores de Derechos Humanos",
-        "Derecho Internacional Humanitario",
-        "Derecho a la Vida y Pena de Muerte",
-        "Derechos Políticos",
-        "Derechos de la Niñez",
-        "Derechos de las Mujeres y Género",
-        "Desaparición Forzada",
-        "Desplazamiento Forzado",
-        "Excepciones Preliminares",
-        "Independencia Judicial",
-        "Integridad Personal y Tortura",
-        "Jurisprudencia El Salvador",
-        "Jurisprudencia Guatemala",
-        "Jurisprudencia Honduras",
-        "Jurisprudencia México",
-        "Jurisprudencia Nicaragua",
-        "Jurisprudencia Paraguay",
-        "Justicia Transicional y Amnistías",
-        "Libertad Personal",
-        "Libertad de Expresión",
-        "Medidas Provisionales",
-        "Orden Público y Uso de la Fuerza",
-        "Personas Privadas de Libertad",
-        "Pueblos Indígenas y Tribales",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos",
-        "Salud y DESCA"
-      ],
-      "materia_principal": "Control de Convencionalidad",
-      "nombrado": true,
-      "total_citas": 259,
-      "cant_cuadernillos": 30,
-      "cuadernillos": [
-        {
-          "num": 3,
-          "tema": "Personas en situación de desplazamiento",
-          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
-          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 4,
-          "tema": "Derechos humanos de las mujeres",
-          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
-          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 6,
-          "tema": "Desaparición forzada",
-          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
-          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 7,
-          "tema": "Control de convencionalidad",
-          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
-          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 8,
-          "tema": "Libertad personal",
-          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
-          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
-          "citas": 9
-        },
-        {
-          "num": 9,
-          "tema": "Personas privadas de libertad",
-          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
-          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 11,
-          "tema": "Pueblos indígenas y tribales",
-          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
-          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
-          "citas": 7
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 15,
-          "tema": "Justicia Transicional",
-          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
-          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 30
-        },
-        {
-          "num": 17,
-          "tema": "Interacción entre el Derecho Internacional de los Derechos Humanos y el Derecho Internacional Humanitario",
-          "archivo_md": "cidh/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario.pdf",
-          "doc_key": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 18,
-          "tema": "Casos contenciosos sobre El Salvador",
-          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
-          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
-          "citas": 22
-        },
-        {
-          "num": 20,
-          "tema": "Derechos Políticos",
-          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
-          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 21,
-          "tema": "Derecho a la vida",
-          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
-          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
-          "citas": 5
-        },
-        {
-          "num": 22,
-          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
-          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
-          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 23,
-          "tema": "Corrupción y Derechos Humanos",
-          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 24,
-          "tema": "Jurisprudencia sobre México",
-          "archivo_md": "cidh/cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
-          "doc_key": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 25,
-          "tema": "Orden público y uso de la fuerza",
-          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
-          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 13
-        },
-        {
-          "num": 29,
-          "tema": "Jurisprudencia sobre Honduras",
-          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
-          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
-          "citas": 51
-        },
-        {
-          "num": 30,
-          "tema": "Personas defensoras de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-30-personas-defensoras-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 31,
-          "tema": "Medidas provisionales emblemáticas de la Corte IDH",
-          "archivo_md": "cidh/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh.pdf",
-          "doc_key": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 34,
-          "tema": "Jurisprudencia sobre Guatemala",
-          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
-          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
-          "citas": 74
-        },
-        {
-          "num": 35,
-          "tema": "Jurisprudencia sobre Nicaragua",
-          "archivo_md": "cidh/cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
-          "doc_key": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh",
-          "citas": 8
-        },
-        {
-          "num": 37,
-          "tema": "Independencia judicial",
-          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
-          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 40,
-          "tema": "Jurisprudencia sobre Paraguay",
-          "archivo_md": "cidh/cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-40-jurisprudencia-sobre-paraguay.pdf",
-          "doc_key": "cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_487.md",
-      "archivo_pdf": "fallos/serie_c/seriec_487.pdf",
-      "doc_key": "seriec_487"
-    },
-    {
       "id": "C_488",
       "serie": "Serie C No. 488",
       "numero": 488,
@@ -36812,43 +33473,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_489.md",
       "archivo_pdf": "fallos/serie_c/seriec_489.pdf",
       "doc_key": "seriec_489"
-    },
-    {
-      "id": "C_490",
-      "serie": "Serie C No. 490",
-      "numero": 490,
-      "tipo_serie": "C",
-      "caso": "CASO BOLESO VS. ARGENTINA",
-      "core_name": "BOLESO",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "el caso se relaciona con las alegadas violaciones a la Convención Americana, que habrían sido cometidas debido a la demora en el trámite de una acción de amparo relativa a la remuneración del señor Boleso, quien se desempeñaba como juez laboral en la provincia de Corrientes. A juicio de la Comisión, el retraso de más d...",
-      "hechos": "el caso se relaciona con las alegadas violaciones a la Convención Americana, que habrían sido cometidas debido a la demora en el trámite de una acción de amparo relativa a la remuneración del señor Boleso, quien se desempeñaba como juez laboral en la provincia de Corrientes. A juicio de la Comisión, el retraso de más de 21 años en el trámite del recurso judicial vulneró la garantía del plazo razonable e implicó la violación de los derechos a la protección judicial y a las garantías judiciales del señor Boleso.",
-      "decision": "1. El Estado es responsable por la violación de los derechos a las garantías judiciales y protección judicial, reconocidos en los artículos 8.1 y 25.1 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo Tratado, en perjuicio del señor Héctor Hugo Boleso, en los términos de los párrafos 46 a 50 de la presente Sentencia. 2. El Estado no es responsable por la violación del derecho a la propiedad, reconocido en el artículo 21 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo Tratado, en perjuicio del señor Héctor Hugo Boleso, en los términos de los párrafos 53 a 5",
-      "materias": [
-        "Control de Convencionalidad",
-        "Debido Proceso y Justicia",
-        "Excepciones Preliminares"
-      ],
-      "materia_principal": "Control de Convencionalidad",
-      "nombrado": true,
-      "total_citas": 1,
-      "cant_cuadernillos": 1,
-      "cuadernillos": [
-        {
-          "num": 33,
-          "tema": "Excepciones Preliminares",
-          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
-          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
-          "citas": 1
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_490.md",
-      "archivo_pdf": "fallos/serie_c/seriec_490.pdf",
-      "doc_key": "seriec_490"
     },
     {
       "id": "C_491",
@@ -36966,85 +33590,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_493.md",
       "archivo_pdf": "fallos/serie_c/seriec_493.pdf",
       "doc_key": "seriec_493"
-    },
-    {
-      "id": "C_494",
-      "serie": "Serie C No. 494",
-      "numero": 494,
-      "tipo_serie": "C",
-      "caso": "CASO MARÍA Y OTROS VS. ARGENTINA",
-      "core_name": "MARÍA",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “María” y su hijo “Mariano” respecto de la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la alegada responsabilidad del Estado por la violación de diversos derechos en el marco del proceso administrativo...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “María” y su hijo “Mariano” respecto de la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la alegada responsabilidad del Estado por la violación de diversos derechos en el marco del proceso administrativo y judicial de guarda y adopción del niño Mariano, en contra del propio niño, de su madre María – quien tenía 13 años al momento del nacimiento de Marianoy de la madre de María1. Indicó que, durante todo el proceso, diversos actores estatales incumplieron con su deber de garantizar el derecho a la familia de las presuntas víctim",
-      "decision": "1. El Estado es responsable por la violación a los derechos a la integridad personal, a la vida familiar, a la protección a la familia y a los derechos de la niñez, reconocidos por los artículos 5, 11.2, 17 y 19 en relación con el artículo 1.1, todos de la Convención Americana en perjuicio de María. Asimismo, es responsable de la violación a los derechos a la vida familiar, a la protección a la familia, a la identidad y a los derechos de la niñez, reconocidos por los artículos 11.2, 17 y 19 en relación con el artículo 1.1, todos de la Convención Americana, en perjuicio de Mariano. También, es responsable de la violación de los derechos a la v",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derechos de la Niñez",
-        "Derechos de las Mujeres y Género",
-        "Integridad Personal y Tortura",
-        "Reparaciones y Costas"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 20,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 4,
-          "tema": "Derechos humanos de las mujeres",
-          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
-          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 5,
-          "tema": "Derechos de los niños, niñas y adolescentes",
-          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
-          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
-          "citas": 10
-        },
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 12,
-          "tema": "Debido Proceso",
-          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
-          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 3
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_494.md",
-      "archivo_pdf": "fallos/serie_c/seriec_494.pdf",
-      "doc_key": "seriec_494"
     },
     {
       "id": "C_495",
@@ -38713,86 +35258,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_515.md",
       "archivo_pdf": "fallos/serie_c/seriec_515.pdf",
       "doc_key": "seriec_515"
-    },
-    {
-      "id": "C_516",
-      "serie": "Serie C No. 516",
-      "numero": 516,
-      "tipo_serie": "C",
-      "caso": "CASO ASOCIACIÓN CIVIL MEMORIA ACTIVA VS. ARGENTINA",
-      "core_name": "ASOCIACIÓN CIVIL MEMORIA ACTIVA",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “Asociación Civil Memoria Activa (Víctimas y familiares de las víctimas del atentado terrorista del 18 de julio de 1994 a la sede de la Asociación Mutual Israelita Argentina)” contra la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló ...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “Asociación Civil Memoria Activa (Víctimas y familiares de las víctimas del atentado terrorista del 18 de julio de 1994 a la sede de la Asociación Mutual Israelita Argentina)” contra la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la alegada responsabilidad del Estado “en relación con el atentado terrorista perpetrado contra la sede de la Asociación Mutual Israelita Argentina ([en adelante] “AMIA”) ocurrido el 18 de julio de 1994 en Buenos Aires, el cual provocó la muerte de 85 personas y heridas de gravedad en perjuicio de al",
-      "decision": "1. El Estado es responsable de la violación a los derechos a la vida y a la integridad personal reconocidos en los artículos 4.1 y 5 de la Convención Americana, en relación con el artículo 1 del mismo instrumento en perjuicio de las víctimas del atentado establecidas en la listas del Anexo 1 y 2, en los términos establecidos en los párrafos 128 a 137 de la presente Sentencia. 2. El Estado es responsable por la violación al principio de igualdad y no discriminación, consagrados en los artículos 1.1 y 24 de la Convención, en perjuicio de las víctimas del atentado y sus familiares, establecidos en las listas de los Anexos 1, 2 y 3 en los término",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derecho a la Vida y Pena de Muerte",
-        "Integridad Personal y Tortura",
-        "Libertad de Expresión",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 27,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 16
-        },
-        {
-          "num": 21,
-          "tema": "Derecho a la vida",
-          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
-          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 2
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_516.md",
-      "archivo_pdf": "fallos/serie_c/seriec_516.pdf",
-      "doc_key": "seriec_516"
     },
     {
       "id": "C_517",
@@ -41501,35 +37966,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_555"
     },
     {
-      "id": "C_556",
-      "serie": "Serie C No. 556",
-      "numero": 556,
-      "tipo_serie": "C",
-      "caso": "CASO LYNN VS. ARGENTINA",
-      "core_name": "LYNN",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “Guillermo Patricio Lynn” contra la República Argentina (en adelante también “Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso tiene relación con la alegada responsabilidad internacional del Estado por las violaciones a los derechos a la integrida...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “Guillermo Patricio Lynn” contra la República Argentina (en adelante también “Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso tiene relación con la alegada responsabilidad internacional del Estado por las violaciones a los derechos a la integridad personal, a la libertad personal, a las garantías judiciales y a la protección judicial, las que se habrían cometido en el marco del procedimiento sancionatorio instruido contra el señor Lynn en el año 2000. Según señaló la Comisión, en la época de los hechos, la presunta víctima se encontraba cumpliendo una condena penal en u",
-      "decision": "1. Parte resolutiva de este voto Por las consideraciones anteriores, este Juez vota en los siguientes términos: 2. Concurrir con la declaración de responsabilidad internacional del Estado y con las violaciones establecidas en la Sentencia, en particular con la violación del artículo 25.1 de la Convención Americana por falta de un recurso sencillo, rápido y efectivo durante la ejecución de la pena, y con la afirmación de garantías del artículo 8 en el marco específico de decisiones administrativas que inciden directamente en la libertad personal. 3. Disentir del párrafo 25 en cuanto afirma que el reconocimiento de responsabilidad produce “plen",
-      "materias": [
-        "Control de Convencionalidad",
-        "Debido Proceso y Justicia",
-        "Integridad Personal y Tortura",
-        "Libertad Personal"
-      ],
-      "materia_principal": "Control de Convencionalidad",
-      "nombrado": false,
-      "total_citas": 0,
-      "cant_cuadernillos": 0,
-      "cuadernillos": [],
-      "archivo_md": "fallos/serie_c/seriec_556.md",
-      "archivo_pdf": "fallos/serie_c/seriec_556.pdf",
-      "doc_key": "seriec_556"
-    },
-    {
       "id": "C_557",
       "serie": "Serie C No. 557",
       "numero": 557,
@@ -41931,32 +38367,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_563"
     },
     {
-      "id": "C_564",
-      "serie": "Serie C No. 564",
-      "numero": 564,
-      "tipo_serie": "C",
-      "caso": "CASO ZAMBRANO, RODRÍGUEZ Y OTROS VS. ARGENTINA",
-      "core_name": "ZAMBRANO, RODRÍGUEZ",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “José Segundo Zambrano y Pablo Marcelo Rodríguez” contra la República Argentina (en adelante “Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por la desaparición forzada y posterior...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “José Segundo Zambrano y Pablo Marcelo Rodríguez” contra la República Argentina (en adelante “Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por la desaparición forzada y posterior ejecución de los señores Zambrano y Rodríguez. Según la Comisión, en la consumación de los hechos, ocurridos en el 2000, habrían intervenido agentes estatales, específicamente miembros de la Policía de la Provincia de Mendoza. Asimismo, se indicó que las autoridades no emprendieron una investigación de manera diligente, por lo",
-      "decision": "1. Razones por las cuales me aparto de declarar la responsabilidad del estado por la violación del “derecho a la verdad”. Párrafos 134 a 137 y 139 de la Sentencia. Como ya lo he señalado en otras oportunidades, considero que en ningún momento se le otorgó a la Corte IDH, ni por la vía de la interpretación, ni por la vía de la aplicación práctica de la Convención, la posibilidad de adicionar al articulado del pacto internacional nuevos derechos que los Estados parte deban respetar y garantizar. La creación de nuevas obligaciones para los estados, para luego sancionarlos por su incumplimiento, convierte a la Corte en un ente creador y ejecutor",
-      "materias": [
-        "Desaparición Forzada"
-      ],
-      "materia_principal": "Desaparición Forzada",
-      "nombrado": false,
-      "total_citas": 0,
-      "cant_cuadernillos": 0,
-      "cuadernillos": [],
-      "archivo_md": "fallos/serie_c/seriec_564.md",
-      "archivo_pdf": "fallos/serie_c/seriec_564.pdf",
-      "doc_key": "seriec_564"
-    },
-    {
       "id": "C_565",
       "serie": "Serie C No. 565",
       "numero": 565,
@@ -42312,86 +38722,6 @@ window.PORTAL_DATA = {
       "doc_key": "seriec_573"
     },
     {
-      "id": "C_574",
-      "serie": "Serie C No. 574",
-      "numero": 574,
-      "tipo_serie": "C",
-      "caso": "CASO ASOCIACIÓN CIVIL MEMORIA ACTIVA VS. ARGENTINA",
-      "core_name": "ASOCIACIÓN CIVIL MEMORIA ACTIVA",
-      "pais": "Argentina",
-      "anio": 2024,
-      "fecha": "26 de enero de 2024",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "El 26 de enero de 2024 la Corte Interamericana emitió la Sentencia de Fondo, Reparaciones y Costas en el caso Asociación Civil Memoria Activa Vs. Argentina, la cual fue notificada a las partes y a la Comisión Interamericana de Derechos Humanos (en adelante también “la Comisión” o “la Comisión Interamericana”) el 14 de ...",
-      "hechos": "El 26 de enero de 2024 la Corte Interamericana emitió la Sentencia de Fondo, Reparaciones y Costas en el caso Asociación Civil Memoria Activa Vs. Argentina, la cual fue notificada a las partes y a la Comisión Interamericana de Derechos Humanos (en adelante también “la Comisión” o “la Comisión Interamericana”) el 14 de junio de",
-      "decision": "1. Declarar admisible las solicitudes de interpretación de la Sentencia de Fondo, Reparaciones y Costas emitida en el caso Asociación Civil Memoria Activa Vs. Argentina presentada por el Estado y los representantes en los términos de los párrafos 16 a 21 de la presente Sentencia de Interpretación y las solicitudes de interpretación presentadas por los representantes en los términos de los párrafos 24 a 28 y 65 a 2. 2. Aclarar, por medio de interpretación, la Sentencia de Fondo, Reparaciones y Costas emitida en el caso Asociación Civil Memoria Activa Vs. Argentina, en lo que respecta a: i) el punto resolutivo 20, en los términos del párrafo 21",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Derecho a la Vida y Pena de Muerte",
-        "Integridad Personal y Tortura",
-        "Libertad de Expresión",
-        "Reparaciones y Costas",
-        "Restricción y Suspensión de Derechos"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": true,
-      "total_citas": 30,
-      "cant_cuadernillos": 6,
-      "cuadernillos": [
-        {
-          "num": 10,
-          "tema": "Integridad Personal",
-          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
-          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
-          "citas": 2
-        },
-        {
-          "num": 13,
-          "tema": "Protección Judicial",
-          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
-          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-          "citas": 1
-        },
-        {
-          "num": 16,
-          "tema": "Libertad de Pensamiento y de Expresión",
-          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
-          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
-          "citas": 16
-        },
-        {
-          "num": 21,
-          "tema": "Derecho a la vida",
-          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
-          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
-          "citas": 3
-        },
-        {
-          "num": 26,
-          "tema": "Restricción y suspensión de derechos humanos",
-          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
-          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
-          "citas": 4
-        },
-        {
-          "num": 32,
-          "tema": "Medidas de Reparación",
-          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
-          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
-          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
-          "citas": 4
-        }
-      ],
-      "archivo_md": "fallos/serie_c/seriec_574.md",
-      "archivo_pdf": "fallos/serie_c/seriec_574.pdf",
-      "doc_key": "seriec_574"
-    },
-    {
       "id": "C_575",
       "serie": "Serie C No. 575",
       "numero": 575,
@@ -42563,33 +38893,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_579.md",
       "archivo_pdf": "fallos/serie_c/seriec_579.pdf",
       "doc_key": "seriec_579"
-    },
-    {
-      "id": "C_580",
-      "serie": "Serie C No. 580",
-      "numero": 580,
-      "tipo_serie": "C",
-      "caso": "CASO IGLESIAS Y OTROS VS. ARGENTINA",
-      "core_name": "IGLESIAS",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “Marcela Brenda Iglesias y otros respecto de la República Argentina” (en adelante “el Estado argentino” o “el Estado”). Según la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por las supuestas violaciones de los derechos a la vida, a la ...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “Marcela Brenda Iglesias y otros respecto de la República Argentina” (en adelante “el Estado argentino” o “el Estado”). Según la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por las supuestas violaciones de los derechos a la vida, a la integridad personal y los derechos de la niñez, de Marcela Brenda Iglesias Ribaudo, de 6 años de edad, derivadas de su fallecimiento el 5 de febrero de 1996 durante una actividad organizada para los hijos e hijas de empleados de una institución bancaria en el complejo recreativo “Paseo de la Infanta”, un área pública, donde una",
-      "decision": "1. El Estado es responsable por la violación de los derechos a la vida, la integridad personal y de la niñez, reconocidos en los artículos 4.1, 5.1 y 19 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de Marcela Brenda Iglesias, de conformidad con los párrafos 26 y 79 a 105 de la presente Sentencia. 2. El Estado es responsable por la violación a los derechos a las garantías judiciales y a la protección judicial, reconocidos en los artículos 8.1 y 25.1 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de E",
-      "materias": [
-        "Debido Proceso y Justicia",
-        "Integridad Personal y Tortura"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": false,
-      "total_citas": 0,
-      "cant_cuadernillos": 0,
-      "cuadernillos": [],
-      "archivo_md": "fallos/serie_c/seriec_580.md",
-      "archivo_pdf": "fallos/serie_c/seriec_580.pdf",
-      "doc_key": "seriec_580"
     },
     {
       "id": "C_581",
@@ -43346,32 +39649,6 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_c/seriec_595.md",
       "archivo_pdf": "fallos/serie_c/seriec_595.pdf",
       "doc_key": "seriec_595"
-    },
-    {
-      "id": "C_596",
-      "serie": "Serie C No. 596",
-      "numero": 596,
-      "tipo_serie": "C",
-      "caso": "CASO LÓPEZ DE BELVA Y OTRO VS. ARGENTINA",
-      "core_name": "LÓPEZ DE BELVA",
-      "pais": "Argentina",
-      "anio": null,
-      "fecha": "",
-      "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-      "resumen": "sometió a la jurisdicción de la Corte el caso “López De Belva y otro respecto de la República Argentina” (en adelante “el Estado argentino”, “Argentina” o “el Estado”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por las violaciones cometidas en e...",
-      "hechos": "sometió a la jurisdicción de la Corte el caso “López De Belva y otro respecto de la República Argentina” (en adelante “el Estado argentino”, “Argentina” o “el Estado”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por las violaciones cometidas en el proceso penal seguido contra los señores Arturo Jorge Podestá y Carlos Alberto López De Belva, por hechos relacionados con el ejercicio de sus labores profesionales como abogados representantes de una tercera persona en un juicio civil de daños y perjuicios que su cliente mantuvo contra la Municipalidad de La Matanza, en la pr",
-      "decision": "1. Desestimar la excepción preliminar ratione temporis interpuesta por el Estado, de conformidad con el párrafo 22 de la presente Sentencia. ### DECLARA, Por tres votos a favor, dos en contra y uno parcialmente en contra, que: 2. El Estado es responsable por la violación del derecho a ser oído por un juez imparcial, reconocido en el artículo 8.1 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de Carlos López de Belva y Arturo Jorge Podestá, de conformidad con los párrafos 126 a 146 de la presente Sentencia. Disienten la Jueza Patricia Pérez Goldberg y el Juez Alberto Borea",
-      "materias": [
-        "Debido Proceso y Justicia"
-      ],
-      "materia_principal": "Debido Proceso y Justicia",
-      "nombrado": false,
-      "total_citas": 0,
-      "cant_cuadernillos": 0,
-      "cuadernillos": [],
-      "archivo_md": "fallos/serie_c/seriec_596.md",
-      "archivo_pdf": "fallos/serie_c/seriec_596.pdf",
-      "doc_key": "seriec_596"
     },
     {
       "id": "C_598",
@@ -45248,15 +41525,5344 @@ window.PORTAL_DATA = {
       "archivo_md": "fallos/serie_a/seriea_32.md",
       "archivo_pdf": "fallos/serie_a/seriea_32.pdf",
       "doc_key": "seriea_32"
+    },
+    {
+      "id": "ARG_1",
+      "serie": "Serie C (Argentina)",
+      "numero": 1,
+      "tipo_serie": "C",
+      "caso": "Caso Asociación Civil Memoria Activa Y Otros Vs. Argentina",
+      "core_name": "Asociación Civil Memoria Activa Y Otros",
+      "pais": "Argentina",
+      "anio": 2024,
+      "fecha": "26 de enero de 2024",
+      "tipo_fallo": "Atentado terrorista, derecho a la verdad, acceso a la información, encubrimiento estatal e impunidad.",
+      "hechos": "Hechos: sometió a la jurisdicción de la Corte el caso “Asociación Civil Memoria Activa (Víctimas y familiares de las víctimas del atentado terrorista del 18 de julio de 1994 a la sede de la Asociación Mutual Israelita Argentina)” contra la República Argentina (en adelante también “el Estado” o “Argentina”). La Comisión señaló que el caso se relaciona con la alegada responsabilidad del Estado “en relación con el atentado terrorista perpetrado contra la sede de la Asociación Mutual Israelita Argentina ([en adelante] “AMIA”) ocurrido el 18 de julio de 1994 en Buenos Aires, el cual provocó la muerte de 85 personas y heridas de gravedad en perjuicio de al",
+      "resumen": "Hechos: sometió a la jurisdicción de la Corte el caso “Asociación Civil Memoria Activa (Víctimas y familiares de las víctimas del atentado terrorista del 18 de julio de 1994 a la sede de la Asociación Mutual Israelita Argentina)” contra la República Argentina (en adelante también “el Estado” o “Arge",
+      "decision": "Continuar, reabrir o impulsar las investigaciones necesarias.; Remover obstáculos de hecho y de derecho que mantengan la impunidad.; Acto público de reconocimiento de responsabilidad.",
+      "materias": [
+        "Respecto de las víctimas del atentado",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Igualdad y no discriminación",
+        "Respecto de familiares y sobrevivientes",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derecho de acceso a la información"
+      ],
+      "materia_principal": "Respecto de las víctimas del atentado",
+      "nombrado": true,
+      "total_citas": 27,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 16
+        },
+        {
+          "num": 21,
+          "tema": "Derecho a la vida",
+          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
+          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Respecto de las víctimas del atentado",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Igualdad y no discriminación",
+        "Respecto de familiares y sobrevivientes",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derecho de acceso a la información",
+        "Derecho a la verdad",
+        "Integridad personal"
+      ],
+      "articulos_cadh": [
+        "Artículo 4.1",
+        "Artículo 5",
+        "Artículo 8",
+        "Artículo 13",
+        "Artículo 24",
+        "Artículo 25.1",
+        "En relación con los artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [
+        "Jurisprudencia sobre derecho a la verdad. .Jurisprudencia sobre desaparición forzada e impunidad. .Estándares interamericanos sobre acceso a la información e investigaciones estatales"
+      ],
+      "reparaciones_ordenadas": [
+        "Continuar, reabrir o impulsar las investigaciones necesarias.",
+        "Remover obstáculos de hecho y de derecho que mantengan la impunidad.",
+        "Acto público de reconocimiento de responsabilidad.",
+        "Creación de un archivo histórico.",
+        "Producción de un documental audiovisual.",
+        "Publicación de la sentencia.",
+        "Reformar reglas sobre información de inteligencia.",
+        "Garantizar acceso a la documentación vinculada al atentado.",
+        "Indemnizaciones por daños materiales e inmateriales.",
+        "Costas y gastos."
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "incorpora una visión estructural del fenómeno de la impunidad y de las obligaciones estatales frente a ataques masivos contra grupos históricamente vulnerables",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_512_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_516.md",
+      "doc_key": "seriec_516"
+    },
+    {
+      "id": "ARG_2",
+      "serie": "Serie C (Argentina)",
+      "numero": 2,
+      "tipo_serie": "C",
+      "caso": "Caso Asociación Civil Memoria Activa Vs. Argentina",
+      "core_name": "Asociación Civil Memoria Activa",
+      "pais": "Argentina",
+      "anio": 2025,
+      "fecha": "28 de octubre de 2025",
+      "tipo_fallo": "Interpretación de sentencia, alcance de las reparaciones y cumplimiento de medidas de verdad y justicia",
+      "hechos": "Hechos: El 26 de enero de 2024 la Corte Interamericana emitió la Sentencia de Fondo, Reparaciones y Costas en el caso Asociación Civil Memoria Activa Vs. Argentina, la cual fue notificada a las partes y a la Comisión Interamericana de Derechos Humanos (en adelante también “la Comisión” o “la Comisión Interamericana”) el 14 de junio de",
+      "resumen": "Hechos: El 26 de enero de 2024 la Corte Interamericana emitió la Sentencia de Fondo, Reparaciones y Costas en el caso Asociación Civil Memoria Activa Vs. Argentina, la cual fue notificada a las partes y a la Comisión Interamericana de Derechos Humanos (en adelante también “la Comisión” o “la Comisió",
+      "decision": "Cumplimiento indemnizatorio; Archivo histórico; Acceso documental",
+      "materias": [
+        "Acceso a la justicia",
+        "Reparación integral",
+        "Acceso a la información"
+      ],
+      "materia_principal": "Acceso a la justicia",
+      "nombrado": true,
+      "total_citas": 30,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 16
+        },
+        {
+          "num": 21,
+          "tema": "Derecho a la vida",
+          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
+          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 4
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Acceso a la justicia",
+        "Reparación integral",
+        "Acceso a la información"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Cumplimiento indemnizatorio",
+        "Archivo histórico",
+        "Acceso documental"
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "fallos/serie_c/seriec_574.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_574.md",
+      "doc_key": "seriec_574"
+    },
+    {
+      "id": "ARG_3",
+      "serie": "Serie C (Argentina)",
+      "numero": 3,
+      "tipo_serie": "C",
+      "caso": "Caso Familia Julien Grisonas Vs. Argentina",
+      "core_name": "Familia Julien Grisonas",
+      "pais": "Argentina",
+      "anio": 2022,
+      "fecha": "21 de noviembre de 2022",
+      "tipo_fallo": "Desaparición forzada, apropiación de niños durante la dictadura, derecho a la identidad y reparaciones por crímenes de lesa humanidad.",
+      "hechos": "Hechos: resuelve la solicitud de interpretación de la Sentencia sobre Excepciones Preliminares, Fondo, Reparaciones y Costas, emitida por este Tribunal el 23 de septiembre de 2021 en el presente caso (en adelante también “la Sentencia”), interpuesta el 21 de marzo de 2022 por el representante de las víctimas (en adelante también “el representante”).  El Juez Eugenio Raúl Zaffaroni, de nacionalidad argentina, no participó en la tramitación del presente caso ni en la deliberación y firma de esta Sentencia, de conformidad con lo dispuesto en los artículos 19.1 y 19.2 del Reglamento de la Corte. El Juez Ricardo Pérez Manrique se excusó de participar en",
+      "resumen": "Hechos: resuelve la solicitud de interpretación de la Sentencia sobre Excepciones Preliminares, Fondo, Reparaciones y Costas, emitida por este Tribunal el 23 de septiembre de 2021 en el presente caso (en adelante también “la Sentencia”), interpuesta el 21 de marzo de 2022 por el representante de las",
+      "decision": "USD 40.000 para cada víctima por daño inmaterial.; La Corte confirmó que ese monto incluía la afectación al proyecto de vida",
+      "materias": [
+        "Derecho a la integridad personal",
+        "Derecho a conocer la verdad",
+        "Derecho de acceso a la justicia",
+        "Afectación al proyecto de vida",
+        "Derechos de la niñez",
+        "Desaparición forzada",
+        "Dictadura militar",
+        "Niños apropiados"
+      ],
+      "materia_principal": "Derecho a la integridad personal",
+      "nombrado": true,
+      "total_citas": 1,
+      "cant_cuadernillos": 1,
+      "cuadernillos": [
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la integridad personal",
+        "Derecho a conocer la verdad",
+        "Derecho de acceso a la justicia",
+        "Afectación al proyecto de vida",
+        "Derechos de la niñez"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [
+        "Caso Loayza Tamayo vs. Perú (interpretación de sentencia). .Caso Salvador Chiriboga vs. Ecuador. .Caso Escher y otros vs. Brasil. .Caso Manuela y otros vs. El Salvador."
+      ],
+      "reparaciones_ordenadas": [
+        "USD 40.000 para cada víctima por daño inmaterial.",
+        "La Corte confirmó que ese monto incluía la afectación al proyecto de vida"
+      ],
+      "palabras_clave": [
+        "Desaparición forzada",
+        "Dictadura militar",
+        "Niños apropiados",
+        "Derecho a la identidad",
+        "Derecho a la verdad",
+        "Proyecto de vida",
+        "Impunidad",
+        "Daño inmaterial",
+        "Reparaciones",
+        "Interpretación de sentencia"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_462_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_479.md",
+      "doc_key": "seriec_479"
+    },
+    {
+      "id": "ARG_4",
+      "serie": "Serie C (Argentina)",
+      "numero": 4,
+      "tipo_serie": "C",
+      "caso": "Caso Iglesias Y Otros Vs. Argentina",
+      "core_name": "Iglesias Y Otros",
+      "pais": "Argentina",
+      "anio": 2025,
+      "fecha": "26 de noviembre de 2025",
+      "tipo_fallo": "Responsabilidad estatal por omisión, protección de la niñez y deber de prevención frente a riesgos en espacios públicos. (Fondo, Reparaciones y Costas)",
+      "hechos": "Hechos: sometió a la jurisdicción de la Corte el caso “Marcela Brenda Iglesias y otros respecto de la República Argentina” (en adelante “el Estado argentino” o “el Estado”). Según la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por las supuestas violaciones de los derechos a la vida, a la integridad personal y los derechos de la niñez, de Marcela Brenda Iglesias Ribaudo, de 6 años de edad, derivadas de su fallecimiento el 5 de febrero de 1996 durante una actividad organizada para los hijos e hijas de empleados de una institución bancaria en el complejo recreativo “Paseo de la Infanta”, un área pública, donde una",
+      "resumen": "Hechos: sometió a la jurisdicción de la Corte el caso “Marcela Brenda Iglesias y otros respecto de la República Argentina” (en adelante “el Estado argentino” o “el Estado”). Según la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por las supuestas violaciones de l",
+      "decision": "Acto público de reconocimiento de responsabilidad.; Publicación de la sentencia.; Gastos médicos y psicológicos para los padres.",
+      "materias": [
+        "Respecto de Marcela Iglesias",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derechos de la niñez",
+        "Respecto de sus padres",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Integridad personal"
+      ],
+      "materia_principal": "Respecto de Marcela Iglesias",
+      "nombrado": false,
+      "total_citas": 0,
+      "cant_cuadernillos": 0,
+      "cuadernillos": [],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Respecto de Marcela Iglesias",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derechos de la niñez",
+        "Respecto de sus padres",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Integridad personal",
+        "Protección de la familia",
+        "Proyecto de vida"
+      ],
+      "articulos_cadh": [
+        "Convención Americana",
+        "Artículo 4.1 (vida)",
+        "Artículo 5.1 (integridad personal)",
+        "Artículo 19 (derechos de la niñez)",
+        "Artículo 8.1 (garantías judiciales)",
+        "Artículo 25.1 (protección judicial)",
+        "Artículo 17.1 (protección de la familia)",
+        "Todos en relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Corpus iuris internacional de protección de la niñez. .Convención sobre los .Derechos del Niño, artículo 31. .Principios Rectores sobre Empresas y Derechos Humanos."
+      ],
+      "reparaciones_ordenadas": [
+        "Acto público de reconocimiento de responsabilidad.",
+        "Publicación de la sentencia.",
+        "Gastos médicos y psicológicos para los padres.",
+        "Creación de un espacio memorial y recreativo para niños en honor a Marcela.",
+        "Indemnizaciones por daños materiales e inmateriales."
+      ],
+      "palabras_clave": [
+        "Derecho a la vida",
+        "Muerte de niña",
+        "Espacio público",
+        "Seguridad pública",
+        "Deber de prevención",
+        "Responsabilidad estatal por omisión",
+        "Protección reforzada de la niñez",
+        "Investigación eficaz",
+        "Plazo razonable",
+        "Reparaciones"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "fallos/serie_c/seriec_580.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_580.md",
+      "doc_key": "seriec_580"
+    },
+    {
+      "id": "ARG_5",
+      "serie": "Serie C (Argentina)",
+      "numero": 5,
+      "tipo_serie": "C",
+      "caso": "Caso López De Belva Y Otro Vs. Argentina",
+      "core_name": "López De Belva Y Otro",
+      "pais": "Argentina",
+      "anio": 2026,
+      "fecha": "15 de mayo de 2026",
+      "tipo_fallo": "Debido proceso penal, imparcialidad judicial y derecho de defensa.",
+      "hechos": "Hechos: sometió a la jurisdicción de la Corte el caso “López De Belva y otro respecto de la República Argentina” (en adelante “el Estado argentino”, “Argentina” o “el Estado”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por las violaciones cometidas en el proceso penal seguido contra los señores Arturo Jorge Podestá y Carlos Alberto López De Belva, por hechos relacionados con el ejercicio de sus labores profesionales como abogados representantes de una tercera persona en un juicio civil de daños y perjuicios que su cliente mantuvo contra la Municipalidad de La Matanza, en la pr",
+      "resumen": "Hechos: sometió a la jurisdicción de la Corte el caso “López De Belva y otro respecto de la República Argentina” (en adelante “el Estado argentino”, “Argentina” o “el Estado”). De acuerdo con lo indicado por la Comisión, el caso se refiere a la alegada responsabilidad internacional del Estado por la",
+      "decision": "Publicación de la sentencia y su resumen oficial.; Difusión por medios oficiales y redes sociales.; Pago por daño inmaterial.",
+      "materias": [
+        "Derecho a ser oído por un juez imparcial",
+        "Derecho a ser juzgado dentro de un plazo razonable",
+        "Derecho de la defensa a interrogar testigos",
+        "Debido proceso",
+        "Juez imparcial",
+        "Imparcialidad objetiva",
+        "Plazo razonable",
+        "Derecho de defensa"
+      ],
+      "materia_principal": "Derecho a ser oído por un juez imparcial",
+      "nombrado": false,
+      "total_citas": 0,
+      "cant_cuadernillos": 0,
+      "cuadernillos": [],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a ser oído por un juez imparcial",
+        "Derecho a ser juzgado dentro de un plazo razonable",
+        "Derecho de la defensa a interrogar testigos"
+      ],
+      "articulos_cadh": [
+        "Convención Americana",
+        "Artículo 8.1 (imparcialidad judicial)",
+        "Artículo 8.1 (plazo razonable)",
+        "Artículo 8.2.f (interrogación de testigos)",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Publicación de la sentencia y su resumen oficial.",
+        "Difusión por medios oficiales y redes sociales.",
+        "Pago por daño inmaterial.",
+        "Reintegro de costas y gastos"
+      ],
+      "palabras_clave": [
+        "Debido proceso",
+        "Juez imparcial",
+        "Imparcialidad objetiva",
+        "Plazo razonable",
+        "Derecho de defensa",
+        "Interrogatorio de testigos",
+        "Garantías judiciales",
+        "Proceso penal",
+        "Prescripción",
+        "Defensa técnica"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "fallos/serie_c/seriec_596.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_596.md",
+      "doc_key": "seriec_596"
+    },
+    {
+      "id": "ARG_6",
+      "serie": "Serie C (Argentina)",
+      "numero": 6,
+      "tipo_serie": "C",
+      "caso": "Caso Lynn Vs. Argentina",
+      "core_name": "Lynn",
+      "pais": "Argentina",
+      "anio": 2025,
+      "fecha": "2 de julio de 2025",
+      "tipo_fallo": "",
+      "hechos": "Hechos:  sometió a la jurisdicción de la Corte el caso “Guillermo Patricio Lynn” contra la República Argentina (en adelante también “Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso tiene relación con la alegada responsabilidad internacional del Estado por las violaciones a los derechos a la integridad personal, a la libertad personal, a las garantías judiciales y a la protección judicial, las que se habrían cometido en el marco del procedimiento sancionatorio instruido contra el señor Lynn en el año 2000. Según señaló la Comisión, en la época de los hechos, la presunta víctima se encontraba cumpliendo una condena penal",
+      "resumen": "Hechos:  sometió a la jurisdicción de la Corte el caso “Guillermo Patricio Lynn” contra la República Argentina (en adelante también “Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso tiene relación con la alegada responsabilidad internacional del Estado por las violaciones ",
+      "decision": "Publicación del resumen oficial de la sentencia.; Publicación íntegra del fallo en sitios oficiales.; Difusión en redes institucionales.",
+      "materias": [
+        " Derecho a las garantías judiciales y al debido proceso",
+        " Derecho a la protección judicial",
+        " Derecho a la libertad personal",
+        " Fines de reinserción y reintegración social"
+      ],
+      "materia_principal": " Derecho a las garantías judiciales y al debido proceso",
+      "nombrado": false,
+      "total_citas": 0,
+      "cant_cuadernillos": 0,
+      "cuadernillos": [],
+      "paginas": null,
+      "derechos_vulnerados": [
+        " Derecho a las garantías judiciales y al debido proceso",
+        " Derecho a la protección judicial",
+        " Derecho a la libertad personal",
+        " Fines de reinserción y reintegración social"
+      ],
+      "articulos_cadh": [
+        "5.6",
+        "7.1",
+        "7.2",
+        "7.3",
+        "8.1",
+        "8.2",
+        "8.2",
+        "8.2.c",
+        "8.2.d",
+        "8.2.f",
+        "8.2.h",
+        "25.1"
+      ],
+      "precedentes_citados": [
+        "<Personas privadas de libertad y posición especial de garante .Bulacio vs. Argentina .Instituto de Reeducación del Menor vs. Paraguay .López y otros vs. Argentina",
+        "<Aplicación del debido proceso a procedimientos administrativos sancionatorios .Baena Ricardo y otros vs. Panamá .Tribunal Constitucional vs. Perú .Mina Cuero vs. Ecuador",
+        "<Defensa técnica, tiempo y medios adecuados .López y otros vs. Argentina .Barreto Leiva vs. Venezuela .Álvarez vs. Argentina",
+        "<Motivación y presunción de inocencia .Apitz Barbera y otros vs. Venezuela .Peralta Armijos vs. Ecuador .Yatama vs. Nicaragua .Ricardo Canese vs. Paraguay",
+        "<Principio de legalidad .Baena Ricardo y otros vs. Panamá .López Lone y otros vs. Honduras .Cajahuanca Vásquez vs. Perú"
+      ],
+      "reparaciones_ordenadas": [
+        "Publicación del resumen oficial de la sentencia.",
+        "Publicación íntegra del fallo en sitios oficiales.",
+        "Difusión en redes institucionales.",
+        "Capacitación obligatoria para funcionarios penitenciarios.",
+        "Capacitación obligatoria para jueces de ejecución penal.",
+        "Indemnización por daño inmaterial.",
+        "Reintegro al Fondo de Asistencia de Víctimas de la Corte IDH"
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_497_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_556.md",
+      "doc_key": "seriec_556"
+    },
+    {
+      "id": "ARG_7",
+      "serie": "Serie C (Argentina)",
+      "numero": 7,
+      "tipo_serie": "C",
+      "caso": "Caso Zambrano, Rodríguez Y Otros Vs. Argentina",
+      "core_name": "Zambrano, Rodríguez Y Otros",
+      "pais": "Argentina",
+      "anio": 2025,
+      "fecha": "28 de agosto de 2025",
+      "tipo_fallo": "Desaparición forzada, ejecución extrajudicial e impunidad.",
+      "hechos": "Hechos: La Corte Interamericana declaró responsable a Argentina por la desaparición forzada y posterior ejecución de José Segundo Zambrano y Pablo Marcelo Rodríguez ocurridas en Mendoza en el año 2000. También declaró la responsabilidad estatal por la falta de investigación efectiva, la persistencia de la impunidad y la vulneración de derechos de sus familiares.",
+      "resumen": "Hechos: La Corte Interamericana declaró responsable a Argentina por la desaparición forzada y posterior ejecución de José Segundo Zambrano y Pablo Marcelo Rodríguez ocurridas en Mendoza en el año 2000. También declaró la responsabilidad estatal por la falta de investigación efectiva, la persistencia",
+      "decision": "Continuar la investigación y remover obstáculos para esclarecer los hechos.; Atención médica y psicológica a los familiares.; Acto público de reconocimiento de responsabilidad.",
+      "materias": [
+        "Derecho al reconocimiento de la personalidad jurídica",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Desaparición forzada",
+        "Ejecución extrajudicial",
+        "Violencia policial",
+        "Derecho a la verdad"
+      ],
+      "materia_principal": "Derecho al reconocimiento de la personalidad jurídica",
+      "nombrado": false,
+      "total_citas": 0,
+      "cant_cuadernillos": 0,
+      "cuadernillos": [],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho al reconocimiento de la personalidad jurídica",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal"
+      ],
+      "articulos_cadh": [
+        "Artículo 3 (personalidad jurídica)",
+        "Artículo 4.1 (vida)",
+        "Artículo 5.1 (integridad personal)",
+        "Artículo 7.1 (libertad personal)",
+        "Artículos 8.1 y 25.1 (garantías y protección judicial)",
+        "Artículo 13.1 (derecho a la verdad derivado del acceso a la información)",
+        "Todos en relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Continuar la investigación y remover obstáculos para esclarecer los hechos.",
+        "Atención médica y psicológica a los familiares.",
+        "Acto público de reconocimiento de responsabilidad.",
+        "Publicación y difusión de la sentencia.",
+        "Indemnizaciones por daños materiales e inmateriales."
+      ],
+      "palabras_clave": [
+        "Desaparición forzada",
+        "Ejecución extrajudicial",
+        "Violencia policial",
+        "Derecho a la verdad",
+        "Impunidad",
+        "Investigación deficiente",
+        "Habeas corpus",
+        "Libertad personal",
+        "Integridad personal",
+        "Responsabilidad estatal"
+      ],
+      "nota_jurisprudencial": ".Continuar la investigación y remover obstáculos para esclarecer los hechos.\n.Atención médica y psicológica a los familiares.\n.Acto público de reconocimiento de responsabilidad.\n.Publicación y difusión de la sentencia.\n.Indemnizaciones por daños materiales e inmateriales.",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_499_esp.pdf",
+      "fuente_excel": true
+    },
+    {
+      "id": "ARG_8",
+      "serie": "Serie C (Argentina)",
+      "numero": 8,
+      "tipo_serie": "C",
+      "caso": "Caso Acosta Martínez Y Otros Vs. Argentina",
+      "core_name": "Acosta Martínez Y Otros",
+      "pais": "Argentina",
+      "anio": 2020,
+      "fecha": "31 de agosto de 2020",
+      "tipo_fallo": "Violencia policial, discriminación racial y muerte bajo custodia estatal.",
+      "hechos": "Hechos: La Corte declaró responsable a Argentina por la detención ilegal, arbitraria y racialmente discriminatoria de José Delfín Acosta Martínez, afrodescendiente uruguayo, seguida de su muerte bajo custodia policial en una comisaría de Buenos Aires el 5 de abril de 1996. También responsabilizó al Estado por la falta de investigación efectiva y por las afectaciones sufridas por sus familiares.",
+      "resumen": "Hechos: La Corte declaró responsable a Argentina por la detención ilegal, arbitraria y racialmente discriminatoria de José Delfín Acosta Martínez, afrodescendiente uruguayo, seguida de su muerte bajo custodia policial en una comisaría de Buenos Aires el 5 de abril de 1996. También responsabilizó al ",
+      "decision": "Reapertura y continuación de la investigación.; Capacitación policial en discriminación racial.; Sistema de registro de denuncias por perfiles raciales.",
+      "materias": [
+        "Respecto de José Delfín Acosta Martínez",
+        "Derecho a la vida",
+        "Integridad personal",
+        "Libertad personal",
+        "Igualdad y no discriminación",
+        "Respecto de sus familiares",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "materia_principal": "Respecto de José Delfín Acosta Martínez",
+      "nombrado": true,
+      "total_citas": 8,
+      "cant_cuadernillos": 5,
+      "cuadernillos": [
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 14,
+          "tema": "Igualdad y no Discriminación",
+          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
+          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 36,
+          "tema": "Jurisprudência sobre  o  Brasil",
+          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
+          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Respecto de José Delfín Acosta Martínez",
+        "Derecho a la vida",
+        "Integridad personal",
+        "Libertad personal",
+        "Igualdad y no discriminación",
+        "Respecto de sus familiares",
+        "Integridad personal",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 4.1",
+        "Artículos 5.1 y 5.2",
+        "Artículos 7.1, 7.2, 7.3 y 7.4",
+        "Artículo 24",
+        "Artículos 8.1 y 25.1",
+        "En relación con los artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [
+        "Bulacio vs. Argentina. .Torres Millacura vs. Argentina. .Azul Rojas Marín vs. Perú. .Personas Dominicanas y Haitianas Expulsadas vs. República Dominicana."
+      ],
+      "reparaciones_ordenadas": [
+        "Reapertura y continuación de la investigación.",
+        "Capacitación policial en discriminación racial.",
+        "Sistema de registro de denuncias por perfiles raciales.",
+        "Indemnizaciones.",
+        "Publicación de la sentencia."
+      ],
+      "palabras_clave": [
+        "Perfilamiento racial",
+        "Discriminación racial",
+        "Afrodescendientes",
+        "Violencia policial",
+        "Muerte bajo custodia",
+        "Detención arbitraria",
+        "Igualdad ante la ley",
+        "Estereotipos raciales",
+        "Controles policiales",
+        "No discriminación"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_410_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_410.md",
+      "doc_key": "seriec_410"
+    },
+    {
+      "id": "ARG_9",
+      "serie": "Serie C (Argentina)",
+      "numero": 9,
+      "tipo_serie": "C",
+      "caso": "Caso Almeida Vs. Argentina",
+      "core_name": "Almeida",
+      "pais": "Argentina",
+      "anio": 2020,
+      "fecha": "17 de noviembre de 2020",
+      "tipo_fallo": "Reparaciones por terrorismo de Estado, igualdad ante la ley y acceso a indemnizaciones.",
+      "hechos": "Hechos: La Corte declaró responsable a Argentina por negar una reparación adecuada a Rufino Jorge Almeida, víctima de graves violaciones durante la última dictadura militar. Aunque había sido reconocido y compensado por 54 días de detención clandestina, se le negó la indemnización correspondiente al período posterior de “libertad vigilada de facto”, a diferencia de otras personas en idénticas condiciones, incluida su esposa.",
+      "resumen": "Hechos: La Corte declaró responsable a Argentina por negar una reparación adecuada a Rufino Jorge Almeida, víctima de graves violaciones durante la última dictadura militar. Aunque había sido reconocido y compensado por 54 días de detención clandestina, se le negó la indemnización correspondiente al",
+      "decision": "Pago de USD 125.000 por la libertad vigilada de facto no indemnizada.; USD 5.000 por daño material.; USD 20.000 por daño inmaterial.",
+      "materias": [
+        "Garantías judiciales",
+        "Igualdad ante la ley",
+        "Protección judicial",
+        "Dictadura militar",
+        "Reparaciones económicas",
+        "Libertad vigilada",
+        "Igualdad ante la ley.",
+        "Derecho a reparación"
+      ],
+      "materia_principal": "Garantías judiciales",
+      "nombrado": true,
+      "total_citas": 6,
+      "cant_cuadernillos": 3,
+      "cuadernillos": [
+        {
+          "num": 15,
+          "tema": "Justicia Transicional",
+          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
+          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 36,
+          "tema": "Jurisprudência sobre  o  Brasil",
+          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
+          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Garantías judiciales",
+        "Igualdad ante la ley",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.1 (garantías judiciales)",
+        "Artículo 24 (igualdad ante la ley)",
+        "Artículo 25.1 (protección judicial)",
+        "En relación con los artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [
+        "Caso Noro (Corte .Suprema Argentina). .Caso Robasto. .Perrone y Preckel vs. Argentina. .Gomes Lund vs. Brasil."
+      ],
+      "reparaciones_ordenadas": [
+        "Pago de USD 125.000 por la libertad vigilada de facto no indemnizada.",
+        "USD 5.000 por daño material.",
+        "USD 20.000 por daño inmaterial.",
+        "Publicación de la sentencia.",
+        "Revisión administrativa de casos similares."
+      ],
+      "palabras_clave": [
+        "Dictadura militar",
+        "Reparaciones económicas",
+        "Libertad vigilada",
+        "Igualdad ante la ley.",
+        "Derecho a reparación",
+        "Terrorismo de Estado",
+        "Indemnización",
+        "Discriminación",
+        "Acceso a la justicia",
+        "Víctimas de la dictadura"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_416_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_416.md",
+      "doc_key": "seriec_416"
+    },
+    {
+      "id": "ARG_10",
+      "serie": "Serie C (Argentina)",
+      "numero": 10,
+      "tipo_serie": "C",
+      "caso": "Caso Álvarez Vs. Argentina",
+      "core_name": "Álvarez",
+      "pais": "Argentina",
+      "anio": 2023,
+      "fecha": "24 de marzo de 2023",
+      "tipo_fallo": "Debido proceso penal, defensa técnica efectiva y derecho al recurso.",
+      "hechos": "Hechos: La Corte IDH declaró responsable a Argentina por múltiples violaciones al debido proceso sufridas por Guillermo Antonio Álvarez durante un proceso penal que culminó con una condena a reclusión perpetua más una accesoria de reclusión por tiempo indeterminado. La Corte concluyó que se vulneraron garantías judiciales esenciales relacionadas con la defensa técnica, el derecho a recurrir la sentencia y la presunción de inocencia.",
+      "resumen": "Hechos: La Corte IDH declaró responsable a Argentina por múltiples violaciones al debido proceso sufridas por Guillermo Antonio Álvarez durante un proceso penal que culminó con una condena a reclusión perpetua más una accesoria de reclusión por tiempo indeterminado. La Corte concluyó que se vulnerar",
+      "decision": "Revisión amplia de la condena mediante el artículo 366 del Código Procesal Penal Federal.; Publicación de la sentencia.; Adecuación normativa para garantizar recursos efectivos.",
+      "materias": [
+        "Derecho a la presunción de inocencia",
+        "Derecho a designar defensor de confianza",
+        "Derecho a contar con tiempo y medios adecuados para la defensa",
+        "Derecho de la defensa a examinar testigos",
+        "Derecho a una defensa técnica eficaz",
+        "Derecho a recurrir la sentencia condenatoria",
+        "Protección judicial",
+        "Debido proceso"
+      ],
+      "materia_principal": "Derecho a la presunción de inocencia",
+      "nombrado": true,
+      "total_citas": 259,
+      "cant_cuadernillos": 30,
+      "cuadernillos": [
+        {
+          "num": 3,
+          "tema": "Personas en situación de desplazamiento",
+          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
+          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 4,
+          "tema": "Derechos humanos de las mujeres",
+          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 6,
+          "tema": "Desaparición forzada",
+          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
+          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 7,
+          "tema": "Control de convencionalidad",
+          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
+          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 9
+        },
+        {
+          "num": 9,
+          "tema": "Personas privadas de libertad",
+          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
+          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 11,
+          "tema": "Pueblos indígenas y tribales",
+          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
+          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
+          "citas": 7
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 15,
+          "tema": "Justicia Transicional",
+          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
+          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 30
+        },
+        {
+          "num": 17,
+          "tema": "Interacción entre el Derecho Internacional de los Derechos Humanos y el Derecho Internacional Humanitario",
+          "archivo_md": "cidh/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario.pdf",
+          "doc_key": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 18,
+          "tema": "Casos contenciosos sobre El Salvador",
+          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
+          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
+          "citas": 22
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 21,
+          "tema": "Derecho a la vida",
+          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
+          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
+          "citas": 5
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 23,
+          "tema": "Corrupción y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 24,
+          "tema": "Jurisprudencia sobre México",
+          "archivo_md": "cidh/cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
+          "doc_key": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 25,
+          "tema": "Orden público y uso de la fuerza",
+          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
+          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 13
+        },
+        {
+          "num": 29,
+          "tema": "Jurisprudencia sobre Honduras",
+          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
+          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
+          "citas": 51
+        },
+        {
+          "num": 30,
+          "tema": "Personas defensoras de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-30-personas-defensoras-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 31,
+          "tema": "Medidas provisionales emblemáticas de la Corte IDH",
+          "archivo_md": "cidh/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh.pdf",
+          "doc_key": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 74
+        },
+        {
+          "num": 35,
+          "tema": "Jurisprudencia sobre Nicaragua",
+          "archivo_md": "cidh/cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
+          "doc_key": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh",
+          "citas": 8
+        },
+        {
+          "num": 37,
+          "tema": "Independencia judicial",
+          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
+          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 40,
+          "tema": "Jurisprudencia sobre Paraguay",
+          "archivo_md": "cidh/cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-40-jurisprudencia-sobre-paraguay.pdf",
+          "doc_key": "cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la presunción de inocencia",
+        "Derecho a designar defensor de confianza",
+        "Derecho a contar con tiempo y medios adecuados para la defensa",
+        "Derecho de la defensa a examinar testigos",
+        "Derecho a una defensa técnica eficaz",
+        "Derecho a recurrir la sentencia condenatoria",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.1",
+        "Artículo 8.2",
+        "Artículo 8.2.c",
+        "Artículo 8.2.d",
+        "Artículo 8.2.e",
+        "Artículo 8.2.f",
+        "Artículo 8.2.h",
+        "Artículo 25.1",
+        "En relación con los artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [
+        "Herrera Ulloa vs. Costa Rica. .Ruano Torres vs. El Salvador. .Barreto Leiva vs. Venezuela. .Valle Ambrosio vs. Argentina."
+      ],
+      "reparaciones_ordenadas": [
+        "Revisión amplia de la condena mediante el artículo 366 del Código Procesal Penal Federal.",
+        "Publicación de la sentencia.",
+        "Adecuación normativa para garantizar recursos efectivos.",
+        "USD 1.000 por daño material.",
+        "USD 10.000 por daño inmaterial."
+      ],
+      "palabras_clave": [
+        "Debido proceso",
+        "Defensa técnica eficaz",
+        "Presunción de inocencia",
+        "Derecho al recurso",
+        "Defensa pública",
+        "Juicio penal",
+        "Asistencia letrada",
+        "Contrainterrogatorio",
+        "Revisión de condena",
+        "Garantías judiciales"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_480_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_487.md",
+      "doc_key": "seriec_487"
+    },
+    {
+      "id": "ARG_11",
+      "serie": "Serie C (Argentina)",
+      "numero": 11,
+      "tipo_serie": "C",
+      "caso": "Caso Argüelles Y Otros Vs. Argentina",
+      "core_name": "Argüelles Y Otros",
+      "pais": "Argentina",
+      "anio": 2014,
+      "fecha": "20 de noviembre de 2014",
+      "tipo_fallo": "Prisión preventiva excesiva, plazo razonable y garantías judiciales.",
+      "hechos": "Hechos: La Corte declaró responsable a Argentina por mantener a un grupo de oficiales de la Fuerza Aérea en prisión preventiva durante períodos excesivos y por someterlos a procesos militares que se extendieron de forma irrazonable. También concluyó que no contaron con asistencia letrada adecuada durante una parte sustancial del proceso.",
+      "resumen": "Hechos: La Corte declaró responsable a Argentina por mantener a un grupo de oficiales de la Fuerza Aérea en prisión preventiva durante períodos excesivos y por someterlos a procesos militares que se extendieron de forma irrazonable. También concluyó que no contaron con asistencia letrada adecuada du",
+      "decision": "Publicación de la sentencia.; Pago de USD 3.000 por daño inmaterial para cada víctima.; Pago de costas y gastos.",
+      "materias": [
+        "Libertad personal",
+        "Prisión preventiva arbitraria y excesiva",
+        "Violación de la presunción de inocencia",
+        "Garantías judiciales",
+        "Derecho a ser asistido por defensor letrado",
+        "Derecho a ser juzgado dentro de un plazo razonable",
+        "Prisión preventiva",
+        "Plazo razonable"
+      ],
+      "materia_principal": "Libertad personal",
+      "nombrado": true,
+      "total_citas": 8,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 37,
+          "tema": "Independencia judicial",
+          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
+          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Libertad personal",
+        "Prisión preventiva arbitraria y excesiva",
+        "Violación de la presunción de inocencia",
+        "Garantías judiciales",
+        "Derecho a ser asistido por defensor letrado",
+        "Derecho a ser juzgado dentro de un plazo razonable"
+      ],
+      "articulos_cadh": [
+        "Convención Americana",
+        "Artículo 7.1",
+        "Artículo 7.3",
+        "Artículo 7.5",
+        "Artículo 8.1",
+        "Artículo 8.2",
+        "Artículo 8.2.d",
+        "Artículo 8.2.e"
+      ],
+      "precedentes_citados": [
+        "Suárez Rosero vs. Ecuador. .Bayarri vs. Argentina. .Torres Millacura vs. Argentina. .Palamara Iribarne vs. Chile."
+      ],
+      "reparaciones_ordenadas": [
+        "Publicación de la sentencia.",
+        "Pago de USD 3.000 por daño inmaterial para cada víctima.",
+        "Pago de costas y gastos.",
+        "Reintegro al Fondo de Asistencia Legal de Víctimas."
+      ],
+      "palabras_clave": [
+        "Prisión preventiva",
+        "Plazo razonable",
+        "Justicia militar",
+        "Presunción de inocencia",
+        "Defensa técnica",
+        "Privación arbitraria de libertad",
+        "Proceso penal prolongado",
+        "Fuerza Aérea",
+        "Pena anticipada",
+        "Garantías judiciales"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_288_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_288.md",
+      "doc_key": "seriec_288"
+    },
+    {
+      "id": "ARG_12",
+      "serie": "Serie C (Argentina)",
+      "numero": 12,
+      "tipo_serie": "C",
+      "caso": "Caso Argüelles Y Otros Vs. Argentina",
+      "core_name": "Argüelles Y Otros",
+      "pais": "Argentina",
+      "anio": 2015,
+      "fecha": "23 de junio de 2015",
+      "tipo_fallo": "Interpretación de sentencia y alcance de las reparaciones.",
+      "hechos": "Hechos: Los representantes de las víctimas solicitaron aclaraciones respecto a las costas y gastos ordenados en la sentencia de fondo de 2014. La Corte rechazó ambas solicitudes por considerar que pretendían reabrir cuestiones ya decididas.",
+      "resumen": "Hechos: Los representantes de las víctimas solicitaron aclaraciones respecto a las costas y gastos ordenados en la sentencia de fondo de 2014. La Corte rechazó ambas solicitudes por considerar que pretendían reabrir cuestiones ya decididas.",
+      "decision": "",
+      "materias": [
+        "Interpretación de sentencia",
+        "Costas",
+        "Gastos",
+        "Reparaciones",
+        "Alcance de la sentencia",
+        "Cosa juzgada internacional",
+        "Aclaración",
+        "Competencia de la Corte"
+      ],
+      "materia_principal": "Interpretación de sentencia",
+      "nombrado": true,
+      "total_citas": 10,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 37,
+          "tema": "Independencia judicial",
+          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
+          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [],
+      "articulos_cadh": [],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [],
+      "palabras_clave": [
+        "Interpretación de sentencia",
+        "Costas",
+        "Gastos",
+        "Reparaciones",
+        "Alcance de la sentencia",
+        "Cosa juzgada internacional",
+        "Aclaración",
+        "Competencia de la Corte"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_288_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_294.md",
+      "doc_key": "seriec_294"
+    },
+    {
+      "id": "ARG_13",
+      "serie": "Serie C (Argentina)",
+      "numero": 13,
+      "tipo_serie": "C",
+      "caso": "Caso Bayarri vs. Argentina",
+      "core_name": "Bayarri",
+      "pais": "Argentina",
+      "anio": 2008,
+      "fecha": "30 de octubre de 2008",
+      "tipo_fallo": "Tortura, confesión obtenida bajo coacción y prisión preventiva arbitraria.",
+      "hechos": "Hechos:  .Bayarri fue detenido el 18 de noviembre de 1991 en la provincia de Buenos Aires. .Fue arrestado sin orden judicial válida. .Permaneció en un centro clandestino donde recibió golpes, descargas eléctricas y asfixia con bolsa plástica (\"submarino seco\"). .Fue obligado a autoincriminarse. .Permaneció aproximadamente 13 años en prisión preventiva. .El 1 de junio de 2004 fue absuelto y puesto en libertad.",
+      "resumen": "Hechos:  .Bayarri fue detenido el 18 de noviembre de 1991 en la provincia de Buenos Aires. .Fue arrestado sin orden judicial válida. .Permaneció en un centro clandestino donde recibió golpes, descargas eléctricas y asfixia con bolsa plástica (\"submarino seco\"). .Fue obligado a autoincriminarse. .Per",
+      "decision": "Investigación y sanción de los responsables.; Eliminación de antecedentes penales.; Atención médica y odontológica gratuita.",
+      "materias": [
+        " Libertad personal",
+        " Integridad física y psicológica",
+        " Garantías judiciales",
+        " Presunción de inocencia",
+        " Protección judicial",
+        " Derecho a no declarar contra sí mismo",
+        "Tortura",
+        "Confesión forzada"
+      ],
+      "materia_principal": " Libertad personal",
+      "nombrado": true,
+      "total_citas": 2,
+      "cant_cuadernillos": 2,
+      "cuadernillos": [
+        {
+          "num": 9,
+          "tema": "Personas privadas de libertad",
+          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
+          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        " Libertad personal",
+        " Integridad física y psicológica",
+        " Garantías judiciales",
+        " Presunción de inocencia",
+        " Protección judicial",
+        " Derecho a no declarar contra sí mismo"
+      ],
+      "articulos_cadh": [
+        "Artículo 5.1 y 5.2 (integridad personal)",
+        "Artículos 7.1, 7.2 y 7.5 (libertad personal)",
+        "Artículos 8.1, 8.2 y 8.2.g (garantías judiciales y autoincriminación)",
+        "Artículo 25.1 (protección judicial)",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Suárez Rosero vs. Ecuador. .Bulacio vs. Argentina. .Bueno Alves vs. Argentina. .Tibi vs. Ecuador."
+      ],
+      "reparaciones_ordenadas": [
+        "Investigación y sanción de los responsables.",
+        "Eliminación de antecedentes penales.",
+        "Atención médica y odontológica gratuita.",
+        "Publicación de la sentencia.",
+        "Indemnizaciones por daños materiales e inmateriales."
+      ],
+      "palabras_clave": [
+        "Tortura",
+        "Confesión forzada",
+        "Prisión preventiva excesiva",
+        "Detención ilegal",
+        "Integridad personal",
+        "Prueba ilícita",
+        "Debido proceso",
+        "Impunidad",
+        "Investigación de tortura",
+        "Autoincriminación"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_187_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_187.md",
+      "doc_key": "seriec_187"
+    },
+    {
+      "id": "ARG_14",
+      "serie": "Serie C (Argentina)",
+      "numero": 14,
+      "tipo_serie": "C",
+      "caso": "Caso Boleso Vs. Argentina",
+      "core_name": "Boleso",
+      "pais": "Argentina",
+      "anio": 2023,
+      "fecha": "22 de mayo de 2023",
+      "tipo_fallo": "Demora judicial excesiva, tutela judicial efectiva y plazo razonable.",
+      "hechos": "Hechos: .Boleso interpuso acción de amparo el 21 de febrero de 1990. .Reclamaba la reducción de sus remuneraciones debido a la hiperinflación. .El proceso atravesó múltiples recursos, apelaciones y trámites administrativos. .Sólo percibió el pago efectivo en marzo de 2011. .La causa tuvo una duración superior a 21 años.",
+      "resumen": "Hechos: .Boleso interpuso acción de amparo el 21 de febrero de 1990. .Reclamaba la reducción de sus remuneraciones debido a la hiperinflación. .El proceso atravesó múltiples recursos, apelaciones y trámites administrativos. .Sólo percibió el pago efectivo en marzo de 2011. .La causa tuvo una duració",
+      "decision": "",
+      "materias": [
+        "Plazo razonable",
+        "Demora judicial",
+        "Acción de amparo",
+        "Acceso a la justicia",
+        "Recurso efectivo",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Retraso procesal"
+      ],
+      "materia_principal": "Plazo razonable",
+      "nombrado": true,
+      "total_citas": 1,
+      "cant_cuadernillos": 1,
+      "cuadernillos": [
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [],
+      "articulos_cadh": [
+        "Artículo 8.1 (plazo razonable)",
+        "Artículo 25.1 (recurso sencillo y rápido)",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Garantías judiciales. .Protección judicial."
+      ],
+      "reparaciones_ordenadas": [],
+      "palabras_clave": [
+        "Plazo razonable",
+        "Demora judicial",
+        "Acción de amparo",
+        "Acceso a la justicia",
+        "Recurso efectivo",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Retraso procesal",
+        "Intangibilidad salarial",
+        "Tutela judicial efectiva"
+      ],
+      "nota_jurisprudencial": "Plazo razonable y demora judicial de 21 años",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_483_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_490.md",
+      "doc_key": "seriec_490"
+    },
+    {
+      "id": "ARG_15",
+      "serie": "Serie C (Argentina)",
+      "numero": 15,
+      "tipo_serie": "C",
+      "caso": "Caso Brítez Arce Y Otros Vs. Argentina",
+      "core_name": "Brítez Arce Y Otros",
+      "pais": "Argentina",
+      "anio": 2022,
+      "fecha": "16 de noviembre de 2022",
+      "tipo_fallo": "Derecho a la salud, violencia obstétrica y mortalidad materna prevenible.",
+      "hechos": "Hechos:La Corte declaró responsable a Argentina por la muerte de Cristina Brítez Arce, una mujer embarazada de más de 40 semanas que falleció en un hospital público de Buenos Aires en 1992 como consecuencia de una atención médica deficiente. El Tribunal consideró que el Estado vulneró sus derechos a la salud, a la vida y a la integridad personal, y desarrolló por primera vez de manera amplia el concepto de violencia obstétrica en su jurisprudencia.",
+      "resumen": "Hechos:La Corte declaró responsable a Argentina por la muerte de Cristina Brítez Arce, una mujer embarazada de más de 40 semanas que falleció en un hospital público de Buenos Aires en 1992 como consecuencia de una atención médica deficiente. El Tribunal consideró que el Estado vulneró sus derechos a",
+      "decision": "Publicación de la sentencia.; Campaña nacional sobre derechos durante embarazo, parto y posparto.; Campaña de prevención de violencia obstétrica.",
+      "materias": [
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la salud",
+        "Violencia obstétrica",
+        "Salud materna",
+        "Muerte materna",
+        "Embarazo de riesgo",
+        "Atención médica deficiente"
+      ],
+      "materia_principal": "Derecho a la vida",
+      "nombrado": true,
+      "total_citas": 18,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 4,
+          "tema": "Derechos humanos de las mujeres",
+          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 21,
+          "tema": "Derecho a la vida",
+          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
+          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 11
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la salud"
+      ],
+      "articulos_cadh": [
+        "Artículo 4.1 (vida)",
+        "Artículo 5.1 (integridad personal)",
+        "Artículo 26 (salud)",
+        "Artículos 8.1 y 25.1",
+        "Artículo 17.1 (familia)",
+        "Artículo 19 (niñez)",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "I.V. vs. Bolivia. .Manuela y otros vs. El Salvador. .Comunidad Xákmok Kásek vs. Paraguay. .Caso Alyne da Silva Pimentel Teixeira (CEDAW). .Jurisprudencia del TEDH sobre salud materna."
+      ],
+      "reparaciones_ordenadas": [
+        "Publicación de la sentencia.",
+        "Campaña nacional sobre derechos durante embarazo, parto y posparto.",
+        "Campaña de prevención de violencia obstétrica.",
+        "USD 5.000 para tratamiento psicológico de cada hijo.",
+        "USD 64.000 por ingresos dejados de percibir por la víctima.",
+        "USD 60.000 por daño inmaterial de la víctima.",
+        "USD 25.000 para cada hijo por daño inmaterial."
+      ],
+      "palabras_clave": [
+        "Violencia obstétrica",
+        "Salud materna",
+        "Muerte materna",
+        "Embarazo de riesgo",
+        "Derecho a la salud",
+        "Atención médica deficiente",
+        "Consentimiento informado",
+        "Integridad personal",
+        "Convención Belém do Pará",
+        "Discriminación por género"
+      ],
+      "nota_jurisprudencial": "Salud materna, violencia obstétrica y mortalidad prevenible",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_469_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_474.md",
+      "doc_key": "seriec_474"
+    },
+    {
+      "id": "ARG_16",
+      "serie": "Serie C (Argentina)",
+      "numero": 16,
+      "tipo_serie": "C",
+      "caso": "Caso Bueno Alves Vs. Argentina",
+      "core_name": "Bueno Alves",
+      "pais": "Argentina",
+      "anio": 2007,
+      "fecha": "11 de mayo de 2007",
+      "tipo_fallo": "Tortura policial e investigación deficiente de actos de tortura.",
+      "hechos": "Hechos: Juan Francisco Bueno Alves, ciudadano uruguayo radicado en Argentina, se vio involucrado en un conflicto derivado de una operación inmobiliaria. Mientras se investigaban denuncias cruzadas entre las partes, fue detenido el 5 de abril de 1988 por personal de la División Defraudaciones y Estafas de la Policía Federal. Durante custodia policial sufrió agresiones físicas que tenían como finalidad obtener una declaración en contra de su abogado defensor.  Las lesiones más graves se produjeron mediante golpes con las manos sobre ambos oídos, lo que le ocasionó una perforación timpánica y secuelas auditivas permanentes. Además fue golpeado en el abdomen, insultado por su nacionalidad y privado de medicación que necesitaba para una afección gástrica.",
+      "resumen": "Hechos: Juan Francisco Bueno Alves, ciudadano uruguayo radicado en Argentina, se vio involucrado en un conflicto derivado de una operación inmobiliaria. Mientras se investigaban denuncias cruzadas entre las partes, fue detenido el 5 de abril de 1988 por personal de la División Defraudaciones y Estaf",
+      "decision": "Investigación y sanción de los responsables.; Publicación de la sentencia.; Indemnización por daños materiales.",
+      "materias": [
+        "Derecho a la integridad personal",
+        "Prohibición de la tortura",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Tortura policial",
+        "Integridad personal",
+        "Coacción",
+        "Declaración forzada"
+      ],
+      "materia_principal": "Derecho a la integridad personal",
+      "nombrado": true,
+      "total_citas": 8,
+      "cant_cuadernillos": 5,
+      "cuadernillos": [
+        {
+          "num": 4,
+          "tema": "Derechos humanos de las mujeres",
+          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 9,
+          "tema": "Personas privadas de libertad",
+          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
+          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 24,
+          "tema": "Jurisprudencia sobre México",
+          "archivo_md": "cidh/cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
+          "doc_key": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la integridad personal",
+        "Prohibición de la tortura",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 5.1",
+        "Artículo 5.2",
+        "Artículo 8.1",
+        "Artículo 25",
+        "En relación con el artículo 1.1",
+        "Artículos 1, 6 y 8"
+      ],
+      "precedentes_citados": [
+        "Cantoral Benavides vs. Perú. .Bámaca Velásquez vs. Guatemala. .Maritza Urrutia vs. Guatemala. .Tibi vs. Ecuador. .Gómez Paquiyauri vs. Perú."
+      ],
+      "reparaciones_ordenadas": [
+        "Investigación y sanción de los responsables.",
+        "Publicación de la sentencia.",
+        "Indemnización por daños materiales.",
+        "Indemnización por daños inmateriales.",
+        "Atención médica y psicológica para la víctima."
+      ],
+      "palabras_clave": [
+        "Tortura policial",
+        "Integridad personal",
+        "Coacción",
+        "Declaración forzada",
+        "Investigación efectiva",
+        "Impunidad",
+        "Jus cogens",
+        "Tratos crueles",
+        "Violencia policial",
+        "Convención contra la Tortura"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_164_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_164.md",
+      "doc_key": "seriec_164"
+    },
+    {
+      "id": "ARG_17",
+      "serie": "Serie C (Argentina)",
+      "numero": 17,
+      "tipo_serie": "C",
+      "caso": "Caso Bulacio Vs. Argentina",
+      "core_name": "Bulacio",
+      "pais": "Argentina",
+      "anio": 2003,
+      "fecha": "18 de septiembre de 2003",
+      "tipo_fallo": "Detención arbitraria de menores, violencia policial y responsabilidad estatal por muerte bajo custodia.",
+      "hechos": "Hechos:   El 19 de abril de 1991 la Policía Federal Argentina realizó una de las llamadas razzias en las inmediaciones del estadio Obras Sanitarias, donde se celebraba un recital de rock. Durante ese operativo fueron detenidos más de ochenta jóvenes, entre ellos Walter David Bulacio, que tenía diecisiete años.  Walter fue trasladado a una dependencia policial sin que se comunicara su detención al juez competente ni a sus padres. Durante custodia sufrió golpes y malos tratos. Al día siguiente fue llevado a un hospital con graves lesiones craneales y una semana después falleció.  Durante más de una década la investigación judicial se caracterizó por demoras, conflictos de competencia y recursos que impidieron alcanzar una sentencia definitiva. La impunidad subsistió durante años y finalmente Argentina reconoció su responsabilidad internacional ante la Corte.",
+      "resumen": "Hechos:   El 19 de abril de 1991 la Policía Federal Argentina realizó una de las llamadas razzias en las inmediaciones del estadio Obras Sanitarias, donde se celebraba un recital de rock. Durante ese operativo fueron detenidos más de ochenta jóvenes, entre ellos Walter David Bulacio, que tenía dieci",
+      "decision": "Investigación y sanción de responsables.; Adecuación normativa.; Publicación de la sentencia.",
+      "materias": [
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Derechos del niño",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Razzias policiales",
+        "Menores de edad"
+      ],
+      "materia_principal": "Derecho a la vida",
+      "nombrado": true,
+      "total_citas": 10,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 25,
+          "tema": "Orden público y uso de la fuerza",
+          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
+          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 29,
+          "tema": "Jurisprudencia sobre Honduras",
+          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
+          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Derechos del niño",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 4",
+        "Artículo 5",
+        "Artículo 7",
+        "Artículo 8",
+        "Artículo 19",
+        "Artículo 25",
+        "Artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [
+        "Condición Jurídica y Derechos Humanos del Niño (OC-17). .Convención sobre los Derechos del Niño. .Reglas de Beijing. .Reglas de Tokio."
+      ],
+      "reparaciones_ordenadas": [
+        "Investigación y sanción de responsables.",
+        "Adecuación normativa.",
+        "Publicación de la sentencia.",
+        "Indemnizaciones a familiares.",
+        "Reformas destinadas a evitar nuevas detenciones arbitrarias de menores. Y como"
+      ],
+      "palabras_clave": [
+        "Razzias policiales",
+        "Menores de edad",
+        "Detención arbitraria",
+        "Muerte bajo custodia",
+        "Violencia policial",
+        "Derechos del niño",
+        "Libertad personal",
+        "Protección especial",
+        "Investigación eficaz",
+        "Responsabilidad estatal"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_100_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_100.md",
+      "doc_key": "seriec_100"
+    },
+    {
+      "id": "ARG_18",
+      "serie": "Serie C (Argentina)",
+      "numero": 18,
+      "tipo_serie": "C",
+      "caso": "Caso Cantos Vs. Argentina",
+      "core_name": "Cantos",
+      "pais": "Argentina",
+      "anio": 2002,
+      "fecha": "28 de noviembre de 2002",
+      "tipo_fallo": "Acceso a la justicia, tutela judicial efectiva, costas judiciales y derecho de propiedad.",
+      "hechos": "Hechos: En 1986 promovió una demanda ante la Corte Suprema argentina reclamando indemnizaciones por los daños sufridos. El litigio se extendió durante una década y finalmente fue rechazado. Como consecuencia de la regulación de la tasa de justicia y de los honorarios profesionales, Cantos quedó enfrentado a obligaciones económicas que ascendían a decenas de millones de dólares, situación que derivó incluso en embargos e inhibiciones sobre sus bienes.  La Corte IDH entendió que, más allá del resultado del juicio, semejante carga económica transformó al sistema judicial en una barrera para el acceso a la justicia.",
+      "resumen": "Hechos: En 1986 promovió una demanda ante la Corte Suprema argentina reclamando indemnizaciones por los daños sufridos. El litigio se extendió durante una década y finalmente fue rechazado. Como consecuencia de la regulación de la tasa de justicia y de los honorarios profesionales, Cantos quedó enfr",
+      "decision": "Eliminación del cobro de la tasa judicial.; Eliminación de la multa aplicada.; Redeterminación razonable de honorarios.",
+      "materias": [
+        "Derecho de acceso a la justicia",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Acceso a la justicia",
+        "tasas judiciales",
+        "costas",
+        "honorarios profesionales",
+        "tutela judicial efectiva"
+      ],
+      "materia_principal": "Derecho de acceso a la justicia",
+      "nombrado": true,
+      "total_citas": 7,
+      "cant_cuadernillos": 5,
+      "cuadernillos": [
+        {
+          "num": 4,
+          "tema": "Derechos humanos de las mujeres",
+          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 39,
+          "tema": "Jurisprudencia sobre Bolivia",
+          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
+          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
+          "citas": 3
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho de acceso a la justicia",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.1",
+        "Artículo 25",
+        "Artículo 1.2"
+      ],
+      "precedentes_citados": [
+        "Velásquez Rodríguez vs. Honduras. .Cantoral Benavides vs. Perú. .Comunidad Mayagna Awas Tingni vs. Nicaragua"
+      ],
+      "reparaciones_ordenadas": [
+        "Eliminación del cobro de la tasa judicial.",
+        "Eliminación de la multa aplicada.",
+        "Redeterminación razonable de honorarios.",
+        "Levantamiento de embargos e inhibiciones.",
+        "Pago de costas del proceso internacional."
+      ],
+      "palabras_clave": [
+        "Acceso a la justicia",
+        "tasas judiciales",
+        "costas",
+        "honorarios profesionales",
+        "tutela judicial efectiva",
+        "plazo razonable",
+        "barreras económicas",
+        "garantías judiciales."
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_97_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_097.md",
+      "doc_key": "seriec_097"
+    },
+    {
+      "id": "ARG_19",
+      "serie": "Serie C (Argentina)",
+      "numero": 19,
+      "tipo_serie": "C",
+      "caso": "Caso Comunidades Indígenas Miembros De La Asociación Lhaka Honhat (Nuestra Tierra) Vs. Argentina",
+      "core_name": "Comunidades Indígenas Miembros De La Asociación Lhaka Honhat (Nuestra Tierra)",
+      "pais": "Argentina",
+      "anio": 2020,
+      "fecha": "6 de febrero de 2020",
+      "tipo_fallo": "Propiedad comunitaria indígena, derechos ambientales, consulta previa y derechos DESCA.",
+      "hechos": "Hechos: Las comunidades indígenas habitaban históricamente una enorme extensión territorial en el Chaco salteño. Aunque el Estado reconoció progresivamente la legitimidad de los reclamos, durante décadas no logró entregar un título de propiedad definitivo ni asegurar el control efectivo del territorio.  Mientras el conflicto continuaba, persistió la presencia de pobladores criollos, la ganadería extensiva, la tala ilegal y la instalación de alambrados. Estas actividades alteraron la disponibilidad de agua, afectaron la fauna y la flora utilizadas tradicionalmente por las comunidades y modificaron sus prácticas culturales y alimentarias.",
+      "resumen": "Hechos: Las comunidades indígenas habitaban históricamente una enorme extensión territorial en el Chaco salteño. Aunque el Estado reconoció progresivamente la legitimidad de los reclamos, durante décadas no logró entregar un título de propiedad definitivo ni asegurar el control efectivo del territor",
+      "decision": "Delimitación y titulación de 400.000 hectáreas.; Traslado de población criolla fuera del territorio indígena.; Remoción de alambrados y ganado.",
+      "materias": [
+        "Propiedad comunitaria indígena",
+        "Participación política y consulta previa",
+        "Medio ambiente sano",
+        "Alimentación adecuada",
+        "Agua",
+        "Identidad cultural",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "materia_principal": "Propiedad comunitaria indígena",
+      "nombrado": true,
+      "total_citas": 37,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 11,
+          "tema": "Pueblos indígenas y tribales",
+          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
+          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
+          "citas": 8
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 15
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 43,
+          "tema": "Ambiente y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
+          "citas": 8
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Propiedad comunitaria indígena",
+        "Participación política y consulta previa",
+        "Medio ambiente sano",
+        "Alimentación adecuada",
+        "Agua",
+        "Identidad cultural",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 21",
+        "Artículo 23.1",
+        "Artículo 26",
+        "Artículo 8.1",
+        "Artículo 25.1",
+        "Artículos 1.1 y 2 "
+      ],
+      "precedentes_citados": [
+        "Comunidad Mayagna (Awas Tingni) vs. Nicaragua. .Yakye Axa vs. Paraguay. .Sawhoyamaxa vs. Paraguay. .Saramaka vs. Surinam. .Sarayaku vs. Ecuador. .Xucuru vs. Brasil"
+      ],
+      "reparaciones_ordenadas": [
+        "Delimitación y titulación de 400.000 hectáreas.",
+        "Traslado de población criolla fuera del territorio indígena.",
+        "Remoción de alambrados y ganado.",
+        "Medidas para garantizar agua potable.",
+        "Medidas de recuperación ambiental.",
+        "Fondo de desarrollo comunitario de USD 2.000.000.",
+        "Reformas legislativas sobre propiedad comunitaria indígena.",
+        "Consulta previa en futuros proyectos."
+      ],
+      "palabras_clave": [
+        "Pueblos indígenas",
+        "propiedad comunitaria",
+        "territorio ancestral",
+        "consulta previa",
+        "medio ambiente sano",
+        "agua",
+        "alimentación adecuada",
+        "identidad cultural",
+        "DESCA."
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_400_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_400.md",
+      "doc_key": "seriec_400"
+    },
+    {
+      "id": "ARG_20",
+      "serie": "Serie C (Argentina)",
+      "numero": 20,
+      "tipo_serie": "C",
+      "caso": "Caso Comunidades Indígenas Miembros De La Asociación Lhaka Honhat (Nuestra Tierra) Vs. Argentina",
+      "core_name": "Comunidades Indígenas Miembros De La Asociación Lhaka Honhat (Nuestra Tierra)",
+      "pais": "Argentina",
+      "anio": 2020,
+      "fecha": "24 de noviembre de 2020",
+      "tipo_fallo": "Interpretación de sentencia y alcance de la consulta previa indígena.",
+      "hechos": "Hechos: Luego de la sentencia de fondo de febrero de 2020, los representantes solicitaron que la Corte aclarara si la obligación de reformar la legislación sobre propiedad comunitaria indígena incluía necesariamente regular el derecho a la consulta previa.  La Corte respondió que sí: la consulta previa, libre e informada forma parte esencial del derecho de propiedad comunitaria indígena y debe ser incorporada en las medidas legislativas ordenadas al Estado.",
+      "resumen": "Hechos: Luego de la sentencia de fondo de febrero de 2020, los representantes solicitaron que la Corte aclarara si la obligación de reformar la legislación sobre propiedad comunitaria indígena incluía necesariamente regular el derecho a la consulta previa.  La Corte respondió que sí: la consulta pre",
+      "decision": "",
+      "materias": [
+        "Propiedad comunitaria indígena",
+        "Consulta previa, libre e informada",
+        "Participación indígena",
+        "Interpretación de sentencia",
+        "consulta previa",
+        "pueblos indígenas",
+        "participación",
+        "propiedad comunitaria"
+      ],
+      "materia_principal": "Propiedad comunitaria indígena",
+      "nombrado": true,
+      "total_citas": 39,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 11,
+          "tema": "Pueblos indígenas y tribales",
+          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
+          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
+          "citas": 15
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 12
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 43,
+          "tema": "Ambiente y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
+          "citas": 6
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Propiedad comunitaria indígena",
+        "Consulta previa, libre e informada",
+        "Participación indígena"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [
+        "Saramaka vs. Surinam. .Sarayaku vs. Ecuador. .Kaliña y Lokono vs. Surinam. .Loayza Tamayo vs. Perú."
+      ],
+      "reparaciones_ordenadas": [],
+      "palabras_clave": [
+        "Interpretación de sentencia",
+        "consulta previa",
+        "pueblos indígenas",
+        "participación",
+        "propiedad comunitaria",
+        "seguridad jurídica",
+        "territorio ancestral."
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_400_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_420.md",
+      "doc_key": "seriec_420"
+    },
+    {
+      "id": "ARG_21",
+      "serie": "Serie C (Argentina)",
+      "numero": 21,
+      "tipo_serie": "C",
+      "caso": "Caso Familia Julien Grisonas Vs. Argentina",
+      "core_name": "Familia Julien Grisonas",
+      "pais": "Argentina",
+      "anio": 2021,
+      "fecha": "23 de septiembre de 2021",
+      "tipo_fallo": "Desaparición forzada, Operación Cóndor, apropiación de niños y reparación por crímenes de lesa humanidad",
+      "hechos": "Hechos: El caso se refiere a la desaparición forzada de Mario Roger Julien Cáceres y Victoria Lucía Grisonas Andrijauskaite, ocurrida durante la dictadura argentina en 1976, en el marco de la coordinación represiva conocida como Operación Cóndor. Sus hijos pequeños, Anatole y Victoria, fueron secuestrados, trasladados clandestinamente por Argentina, Uruguay y Chile, y posteriormente adoptados en este último país. La Corte concluyó que Argentina era responsable por las desapariciones forzadas, la falta de esclarecimiento completo de los hechos, las demoras en la investigación y las deficiencias para garantizar reparaciones adecuadas a las víctimas. También reconoció el derecho de los hijos a conocer la verdad sobre el destino de sus padres.",
+      "resumen": "Hechos: El caso se refiere a la desaparición forzada de Mario Roger Julien Cáceres y Victoria Lucía Grisonas Andrijauskaite, ocurrida durante la dictadura argentina en 1976, en el marco de la coordinación represiva conocida como Operación Cóndor. Sus hijos pequeños, Anatole y Victoria, fueron secues",
+      "decision": "Continuar la investigación de los hechos.; Búsqueda y localización de las víctimas desaparecidas.; Acto público de reconocimiento de responsabilidad.",
+      "materias": [
+        "Respecto de Mario Julien y Victoria Grisonas",
+        "Derecho al reconocimiento de la personalidad jurídica",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Protección contra la desaparición forzada",
+        "Respecto de Anatole y Victoria Larrabeiti Yáñez",
+        "Garantías judiciales"
+      ],
+      "materia_principal": "Respecto de Mario Julien y Victoria Grisonas",
+      "nombrado": true,
+      "total_citas": 1,
+      "cant_cuadernillos": 1,
+      "cuadernillos": [
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Respecto de Mario Julien y Victoria Grisonas",
+        "Derecho al reconocimiento de la personalidad jurídica",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Protección contra la desaparición forzada",
+        "Respecto de Anatole y Victoria Larrabeiti Yáñez",
+        "Derecho a la integridad personal",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derecho a conocer la verdad",
+        "Derecho a obtener reparaciones efectivas"
+      ],
+      "articulos_cadh": [
+        "Convención Americana",
+        "Artículo 3",
+        "Artículo 4.1",
+        "Artículos 5.1 y 5.2",
+        "Artículo 7.1",
+        "Artículos 8.1 y 25.1",
+        "En relación con los artículos 1.1 y 2",
+        "Convención Interamericana sobre Desaparición Forzada",
+        "Artículo I.a",
+        "Artículo I.b",
+        "Artículo III"
+      ],
+      "precedentes_citados": [
+        "Velásquez Rodríguez vs. Honduras. .Gelman vs. Uruguay. .Goiburú y otros vs. .Paraguay. .La Cantuta vs. Perú. .Órdenes Guerra y otros vs. Chile."
+      ],
+      "reparaciones_ordenadas": [
+        "Continuar la investigación de los hechos.",
+        "Búsqueda y localización de las víctimas desaparecidas.",
+        "Acto público de reconocimiento de responsabilidad.",
+        "Publicación de la sentencia.",
+        "Producción de un documental sobre los hechos y la Operación Cóndor.",
+        "Creación de mecanismos de cooperación interestatal.",
+        "Indemnizaciones por daño material e inmaterial.",
+        "Tratamiento psicológico para las víctimas."
+      ],
+      "palabras_clave": [
+        "Desaparición forzada",
+        "Operación Cóndor",
+        "terrorismo de Estado;",
+        "apropiación de niños",
+        "derecho a la identidad",
+        "derecho a la verdad",
+        "lesa humanidad",
+        "imprescriptibilidad",
+        "memoria",
+        "justicia transicional."
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_462_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_437.md",
+      "doc_key": "seriec_437"
+    },
+    {
+      "id": "ARG_22",
+      "serie": "Serie C (Argentina)",
+      "numero": 22,
+      "tipo_serie": "C",
+      "caso": "Caso Familia Julien Grisonas Vs. Argentina",
+      "core_name": "Familia Julien Grisonas",
+      "pais": "Argentina",
+      "anio": 2022,
+      "fecha": "24 de noviembre de 2022",
+      "tipo_fallo": "Interpretación de sentencia, proyecto de vida y daño inmaterial.",
+      "hechos": "Hechos: Los representantes de las víctimas solicitaron aclaraciones respecto de dos cuestiones: si la indemnización otorgada por daño inmaterial incluía la afectación al proyecto de vida de las víctimas y si correspondía reconocer una reparación vinculada al Decreto N.º 1025/96.  La Corte rechazó ambos planteos, indicando que la sentencia de fondo ya había resuelto esas cuestiones y que una solicitud de interpretación no puede utilizarse para modificar o ampliar reparaciones previamente otorgadas.",
+      "resumen": "Hechos: Los representantes de las víctimas solicitaron aclaraciones respecto de dos cuestiones: si la indemnización otorgada por daño inmaterial incluía la afectación al proyecto de vida de las víctimas y si correspondía reconocer una reparación vinculada al Decreto N.º 1025/96.  La Corte rechazó am",
+      "decision": "",
+      "materias": [
+        "Interpretación de sentencia",
+        "proyecto de vida;",
+        "daño inmaterial",
+        "reparaciones",
+        "aclaración",
+        "cosa juzgada internacional."
+      ],
+      "materia_principal": "Interpretación de sentencia",
+      "nombrado": false,
+      "total_citas": 0,
+      "cant_cuadernillos": 0,
+      "cuadernillos": [],
+      "paginas": null,
+      "derechos_vulnerados": [],
+      "articulos_cadh": [],
+      "precedentes_citados": [
+        "Loayza Tamayo vs. Perú. .Salvador Chiriboga vs. Ecuador. .Escher y otros vs. Brasil. .Manuela y otros vs. El Salvador."
+      ],
+      "reparaciones_ordenadas": [],
+      "palabras_clave": [
+        "Interpretación de sentencia",
+        "proyecto de vida;",
+        "daño inmaterial",
+        "reparaciones",
+        "aclaración",
+        "cosa juzgada internacional."
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_462_esp.pdf",
+      "fuente_excel": true
+    },
+    {
+      "id": "ARG_23",
+      "serie": "Serie C (Argentina)",
+      "numero": 23,
+      "tipo_serie": "C",
+      "caso": "Caso Fernández Prieto Y Tumbeiro Vs. Argentina",
+      "core_name": "Fernández Prieto Y Tumbeiro",
+      "pais": "Argentina",
+      "anio": 2020,
+      "fecha": "Caso fernández prieto y tumbeiro vs. argentina \nsentencia de 1 de septiembre de 2020",
+      "tipo_fallo": "Detenciones arbitrarias, requisas policiales, perfilamiento discriminatorio y libertad personal.",
+      "hechos": "Hechos: La Corte examinó dos casos paradigmáticos de la década de 1990 vinculados al llamado “olfato policial”. Carlos Alberto Fernández Prieto fue detenido tras una requisa de su vehículo basada únicamente en una supuesta “actitud sospechosa”. Carlos Alejandro Tumbeiro fue detenido para identificación porque su vestimenta y conducta fueron consideradas sospechosas por agentes policiales.  La Corte concluyó que ambas intervenciones policiales fueron ilegales y arbitrarias porque no se apoyaron en criterios objetivos verificables. Además, en el caso de Tumbeiro detectó un componente discriminatorio basado en prejuicios sobre la apariencia personal.",
+      "resumen": "Hechos: La Corte examinó dos casos paradigmáticos de la década de 1990 vinculados al llamado “olfato policial”. Carlos Alberto Fernández Prieto fue detenido tras una requisa de su vehículo basada únicamente en una supuesta “actitud sospechosa”. Carlos Alejandro Tumbeiro fue detenido para identificac",
+      "decision": "Publicación de la sentencia.; Adecuación normativa de las reglas sobre detenciones y requisas.; Capacitación de policías, fiscales y jueces.",
+      "materias": [
+        "Libertad personal",
+        "Vida privada",
+        "Garantías judiciales",
+        "Protección judicial",
+        "detención arbitraria",
+        "perfilamiento policial",
+        "discriminación",
+        "requisa"
+      ],
+      "materia_principal": "Libertad personal",
+      "nombrado": true,
+      "total_citas": 9,
+      "cant_cuadernillos": 4,
+      "cuadernillos": [
+        {
+          "num": 7,
+          "tema": "Control de convencionalidad",
+          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
+          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Libertad personal",
+        "Vida privada",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículos 7.1, 7.2 y 7.3",
+        "Artículo 11",
+        "Artículos 8.1, 8.2.h y 25.1",
+        "Artículo 24 (respecto de Tumbeiro)",
+        "En relación con los artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [
+        "Bulacio vs. Argentina. .Servellón García vs. Honduras. .Azul Rojas Marín vs. Perú. .Norín Catrimán vs. Chile."
+      ],
+      "reparaciones_ordenadas": [
+        "Publicación de la sentencia.",
+        "Adecuación normativa de las reglas sobre detenciones y requisas.",
+        "Capacitación de policías, fiscales y jueces.",
+        "Sistema estadístico sobre detenciones y requisas.",
+        "Indemnizaciones por daños materiales e inmateriales."
+      ],
+      "palabras_clave": [
+        "detención arbitraria",
+        "perfilamiento policial",
+        "discriminación",
+        "requisa",
+        "libertad personal",
+        "vida privada",
+        "sospecha razonable",
+        "igualdad ante la ley",
+        "control policial."
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_411_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_411.md",
+      "doc_key": "seriec_411"
+    },
+    {
+      "id": "ARG_24",
+      "serie": "Serie C (Argentina)",
+      "numero": 24,
+      "tipo_serie": "C",
+      "caso": "Caso Fontevecchia Y D’Amico Vs. Argentina",
+      "core_name": "Fontevecchia Y D’Amico",
+      "pais": "Argentina",
+      "anio": 2012,
+      "fecha": "31 de agosto de 2012",
+      "tipo_fallo": "Libertad de expresión, libertad de prensa y responsabilidad ulterior de periodistas.",
+      "hechos": "Hechos:",
+      "resumen": "Hechos:",
+      "decision": "Dejar sin efecto sentencia interna; Restitución; Publicación de sentencia",
+      "materias": [
+        "Libertad de pensamiento y expresión",
+        "Vida privada",
+        "Derecho a informar",
+        "Derecho a recibir información",
+        "Libertad periodística",
+        "Derecho a la identidad",
+        "Adopción",
+        "Vínculo biológico"
+      ],
+      "materia_principal": "Libertad de pensamiento y expresión",
+      "nombrado": true,
+      "total_citas": 15,
+      "cant_cuadernillos": 3,
+      "cuadernillos": [
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 13
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Libertad de pensamiento y expresión",
+        "Vida privada",
+        "Derecho a informar",
+        "Derecho a recibir información",
+        "Libertad periodística"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Dejar sin efecto sentencia interna",
+        "Restitución",
+        "Publicación de sentencia",
+        "Costas y gastos"
+      ],
+      "palabras_clave": [
+        "Derecho a la identidad",
+        "Adopción",
+        "Vínculo biológico",
+        "Protección de la familia",
+        "Derechos del niño"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_243_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_238.md",
+      "doc_key": "seriec_238"
+    },
+    {
+      "id": "ARG_25",
+      "serie": "Serie C (Argentina)",
+      "numero": 25,
+      "tipo_serie": "C",
+      "caso": "Caso Forneron E Hija Vs. Argentina",
+      "core_name": "Forneron E Hija",
+      "pais": "Argentina",
+      "anio": 2012,
+      "fecha": "27 de abril de 2012",
+      "tipo_fallo": "Derecho a la identidad, protección de la familia, adopción irregular y derechos del niño.",
+      "hechos": "Hechos:",
+      "resumen": "Hechos:",
+      "decision": "Proceso de vinculación padre-hija; Capacitación judicial; Reforma legislativa",
+      "materias": [
+        "Protección judicial",
+        "Garantías judiciales",
+        "Protección familiar",
+        "Interés superior del niño",
+        "Derecho a ser oído",
+        "Derecho a la identidad"
+      ],
+      "materia_principal": "Protección judicial",
+      "nombrado": true,
+      "total_citas": 14,
+      "cant_cuadernillos": 4,
+      "cuadernillos": [
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 9
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 3
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Protección judicial",
+        "Garantías judiciales",
+        "Protección familiar",
+        "Interés superior del niño",
+        "Derecho a ser oído",
+        "Derecho a la identidad"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Proceso de vinculación padre-hija",
+        "Capacitación judicial",
+        "Reforma legislativa",
+        "Investigación de funcionarios",
+        "Indemnizaciones"
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_242_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_242.md",
+      "doc_key": "seriec_242"
+    },
+    {
+      "id": "ARG_26",
+      "serie": "Serie C (Argentina)",
+      "numero": 26,
+      "tipo_serie": "C",
+      "caso": "Caso Furlan Y Familiares Vs. Argentina",
+      "core_name": "Furlan Y Familiares",
+      "pais": "Argentina",
+      "anio": 1996,
+      "fecha": "2 de febrero de 1996",
+      "tipo_fallo": "Acceso a la justicia, discapacidad, niñez y plazo razonable.",
+      "hechos": "Hechos:",
+      "resumen": "Hechos:",
+      "decision": "Atención médica y psicológica; Grupo interdisciplinario; Carta de derechos",
+      "materias": [
+        "Integridad personal",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Protección especial a la niñez",
+        "Derecho de propiedad",
+        "Igualdad y no discriminación"
+      ],
+      "materia_principal": "Integridad personal",
+      "nombrado": true,
+      "total_citas": 29,
+      "cant_cuadernillos": 11,
+      "cuadernillos": [
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 5
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 14,
+          "tema": "Igualdad y no Discriminación",
+          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
+          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
+          "citas": 5
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 42,
+          "tema": "Derechos humanos de las personas con discapacidad",
+          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
+          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
+          "citas": 6
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Integridad personal",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Protección especial a la niñez",
+        "Derecho de propiedad",
+        "Igualdad y no discriminación"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Atención médica y psicológica",
+        "Grupo interdisciplinario",
+        "Carta de derechos",
+        "Capacitación estatal",
+        "Indemnización material e inmaterial"
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_246_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_246.md",
+      "doc_key": "seriec_246"
+    },
+    {
+      "id": "ARG_27",
+      "serie": "Serie C (Argentina)",
+      "numero": 27,
+      "tipo_serie": "C",
+      "caso": "Caso Garrido y Baigorria Vs. Argentina",
+      "core_name": "Garrido y Baigorria",
+      "pais": "Argentina",
+      "anio": 1997,
+      "fecha": "2 de febrero de 1997",
+      "tipo_fallo": "Desaparición forzada, responsabilidad estatal y denegación de justicia.",
+      "hechos": "Hechos: El caso se refiere a la desaparición de Adolfo Garrido y Raúl Baigorria, quienes fueron vistos por última vez el 28 de abril de 1990 cuando eran detenidos por efectivos de la Policía de Mendoza. A partir de ese momento no volvió a conocerse su paradero. Los familiares realizaron búsquedas, promovieron acciones de hábeas corpus y formularon denuncias ante distintas autoridades, sin obtener resultados. Durante el trámite internacional, Argentina reconoció los hechos expuestos por la Comisión Interamericana y aceptó su responsabilidad internacional por las desapariciones y por la falta de esclarecimiento del destino de las víctimas. La Corte tuvo por acreditado ese reconocimiento y declaró la responsabilidad estatal, dejando la cuestión de las reparaciones para una etapa posterior.",
+      "resumen": "Hechos: El caso se refiere a la desaparición de Adolfo Garrido y Raúl Baigorria, quienes fueron vistos por última vez el 28 de abril de 1990 cuando eran detenidos por efectivos de la Policía de Mendoza. A partir de ese momento no volvió a conocerse su paradero. Los familiares realizaron búsquedas, p",
+      "decision": "La Corte difirió la determinación de las reparaciones y otorgó a las partes un plazo para intentar alcanzar un acuerdo.",
+      "materias": [
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "materia_principal": "Derecho a la vida",
+      "nombrado": true,
+      "total_citas": 3,
+      "cant_cuadernillos": 2,
+      "cuadernillos": [
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 4",
+        "Artículo 5",
+        "Artículo 7",
+        "Artículo 8.1",
+        "Artículo 25",
+        "Artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Velásquez Rodríguez vs. Honduras. .Jurisprudencia inicial de desaparición forzada desarrollada por la Corte IDH."
+      ],
+      "reparaciones_ordenadas": [
+        "La Corte difirió la determinación de las reparaciones y otorgó a las partes un plazo para intentar alcanzar un acuerdo."
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_39_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_026.md",
+      "doc_key": "seriec_026"
+    },
+    {
+      "id": "ARG_28",
+      "serie": "Serie C (Argentina)",
+      "numero": 28,
+      "tipo_serie": "C",
+      "caso": "Caso Garrido y Baigorria Vs. Argentina",
+      "core_name": "Garrido y Baigorria",
+      "pais": "Argentina",
+      "anio": 1998,
+      "fecha": "27 de agosto de 1998",
+      "tipo_fallo": "Reparaciones por desaparición forzada y obligación estatal de investigar.",
+      "hechos": "Hechos: Después del reconocimiento de responsabilidad por parte del Estado, se constituyó un tribunal arbitral en Mendoza para calcular las indemnizaciones y una comisión ad hoc para investigar los hechos. Sin embargo, las conclusiones de esos mecanismos no fueron aceptadas por todos los involucrados.  Ante la falta de acuerdo, la Corte asumió directamente la tarea de fijar las reparaciones y analizar quiénes eran los beneficiarios de las indemnizaciones derivadas de la desaparición de Garrido y Baigorria.",
+      "resumen": "Hechos: Después del reconocimiento de responsabilidad por parte del Estado, se constituyó un tribunal arbitral en Mendoza para calcular las indemnizaciones y una comisión ad hoc para investigar los hechos. Sin embargo, las conclusiones de esos mecanismos no fueron aceptadas por todos los involucrado",
+      "decision": "Indemnizaciones a familiares.; Pago de costas y honorarios.; Búsqueda de los hijos de Baigorria.",
+      "materias": [
+        "Derecho a la reparación integral",
+        "Derecho a la verdad",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Reparación integral",
+        "Desaparición forzada",
+        "Responsabilidad estatal"
+      ],
+      "materia_principal": "Derecho a la reparación integral",
+      "nombrado": true,
+      "total_citas": 2,
+      "cant_cuadernillos": 2,
+      "cuadernillos": [
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la reparación integral",
+        "Derecho a la verdad",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Derecho a la reparación integral",
+        "Derecho a la verdad",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "precedentes_citados": [
+        "Indemnizaciones a familiares. .Pago de costas y honorarios. .Búsqueda de los hijos de Baigorria. .Investigación y sanción de responsables. .Supervisión de cumplimiento por la Corte."
+      ],
+      "reparaciones_ordenadas": [
+        "Indemnizaciones a familiares.",
+        "Pago de costas y honorarios.",
+        "Búsqueda de los hijos de Baigorria.",
+        "Investigación y sanción de responsables.",
+        "Supervisión de cumplimiento por la Corte."
+      ],
+      "palabras_clave": [
+        "Reparación integral",
+        "Desaparición forzada",
+        "Responsabilidad estatal"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_39_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_039.md",
+      "doc_key": "seriec_039"
+    },
+    {
+      "id": "ARG_29",
+      "serie": "Serie C (Argentina)",
+      "numero": 29,
+      "tipo_serie": "C",
+      "caso": "Caso Gorigoitía Vs. Argentina",
+      "core_name": "Gorigoitía",
+      "pais": "Argentina",
+      "anio": 2019,
+      "fecha": "Sentencia 2 de septiembre de 2019",
+      "tipo_fallo": "Debido proceso penal, doble conforme y derecho a recurrir la sentencia condenatoria.",
+      "hechos": "Hechos: Gorigoitía fue condenado a 14 años de prisión por un homicidio cometido durante una persecución policial en Mendoza. Su defensa cuestionó especialmente la valoración de la prueba y la interpretación del dolo eventual utilizada para fundamentar la condena.  Sin embargo, los tribunales superiores rechazaron los recursos sin efectuar una revisión integral de esas cuestiones, apoyándose en una concepción extremadamente restrictiva del recurso de casación vigente en aquella época.",
+      "resumen": "Hechos: Gorigoitía fue condenado a 14 años de prisión por un homicidio cometido durante una persecución policial en Mendoza. Su defensa cuestionó especialmente la valoración de la prueba y la interpretación del dolo eventual utilizada para fundamentar la condena.  Sin embargo, los tribunales superio",
+      "decision": "Garantizar una revisión amplia de la condena.; Suspender los efectos jurídicos de la condena mientras se revisa.; Publicación de la sentencia.",
+      "materias": [
+        "Derecho a recurrir el fallo",
+        "Garantías judiciales",
+        "Debido proceso",
+        "Derecho a recurrir",
+        "Defensa en juicio",
+        "Doble conforme",
+        "Debido proceso penal",
+        "Recurso de casación"
+      ],
+      "materia_principal": "Derecho a recurrir el fallo",
+      "nombrado": true,
+      "total_citas": 4,
+      "cant_cuadernillos": 2,
+      "cuadernillos": [
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a recurrir el fallo",
+        "Garantías judiciales",
+        "Debido proceso",
+        "Derecho a recurrir",
+        "Garantías judiciales",
+        "Defensa en juicio"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.2.h",
+        "Artículo 2",
+        "Artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Herrera Ulloa vs. Costa Rica. .Mohamed vs. Argentina. .Mendoza y otros vs. Argentina. .Amrhein y otros vs. Costa Rica"
+      ],
+      "reparaciones_ordenadas": [
+        "Garantizar una revisión amplia de la condena.",
+        "Suspender los efectos jurídicos de la condena mientras se revisa.",
+        "Publicación de la sentencia.",
+        "Adecuación legislativa.",
+        "USD 30.000 por daño inmaterial.",
+        "USD 15.000 por costas y gastos."
+      ],
+      "palabras_clave": [
+        "Doble conforme",
+        "Debido proceso penal",
+        "Recurso de casación"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_392_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_382.md",
+      "doc_key": "seriec_382"
+    },
+    {
+      "id": "ARG_30",
+      "serie": "Serie C (Argentina)",
+      "numero": 30,
+      "tipo_serie": "C",
+      "caso": "Caso Grande Vs. Argentina",
+      "core_name": "Grande",
+      "pais": "Argentina",
+      "anio": 2021,
+      "fecha": "31 de agosto de 2021",
+      "tipo_fallo": "Debido proceso, plazo razonable, competencia temporal y admisibilidad ante el sistema interamericano",
+      "hechos": "Hechos: En 1980 la Policía Federal allanó una cooperativa de crédito donde trabajaba Grande y secuestró documentación sin autorización judicial. Con base en ese material se inició un proceso penal en su contra y permaneció detenido durante dos semanas. Años después la Cámara Federal declaró nulos los allanamientos y todas las pruebas derivadas de ellos, lo que llevó a su sobreseimiento definitivo.  Tras el cierre de la causa penal, Grande demandó al Estado por daños y perjuicios alegando que había sido sometido a un proceso irregular. Aunque obtuvo una sentencia favorable en primera instancia, las instancias superiores rechazaron su reclamo. Ante esa situación acudió al sistema interamericano.",
+      "resumen": "Hechos: En 1980 la Policía Federal allanó una cooperativa de crédito donde trabajaba Grande y secuestró documentación sin autorización judicial. Con base en ese material se inició un proceso penal en su contra y permaneció detenido durante dos semanas. Años después la Cámara Federal declaró nulos lo",
+      "decision": "No se ordenaron reparaciones",
+      "materias": [
+        "Garantías judiciales",
+        "Protección judicial",
+        "Competencia temporal",
+        "Admisibilidad",
+        "Debido proceso internacional"
+      ],
+      "materia_principal": "Garantías judiciales",
+      "nombrado": true,
+      "total_citas": 68,
+      "cant_cuadernillos": 25,
+      "cuadernillos": [
+        {
+          "num": 3,
+          "tema": "Personas en situación de desplazamiento",
+          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
+          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 6,
+          "tema": "Desaparición forzada",
+          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
+          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 9,
+          "tema": "Personas privadas de libertad",
+          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
+          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 11,
+          "tema": "Pueblos indígenas y tribales",
+          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
+          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
+          "citas": 8
+        },
+        {
+          "num": 14,
+          "tema": "Igualdad y no Discriminación",
+          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
+          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 17,
+          "tema": "Interacción entre el Derecho Internacional de los Derechos Humanos y el Derecho Internacional Humanitario",
+          "archivo_md": "cidh/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario.pdf",
+          "doc_key": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 18,
+          "tema": "Casos contenciosos sobre El Salvador",
+          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
+          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 19,
+          "tema": "Derechos humanos de las personas LGBTI",
+          "archivo_md": "cidh/cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-19-derechos-humanos-de-las-personas-lgbti.pdf",
+          "doc_key": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 25,
+          "tema": "Orden público y uso de la fuerza",
+          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
+          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 27,
+          "tema": "Jurisprudencia sobre Panamá",
+          "archivo_md": "cidh/cuadernillo-27-jurisprudencia-sobre-panama-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-27-jurisprudencia-sobre-panama.pdf",
+          "doc_key": "cuadernillo-27-jurisprudencia-sobre-panama-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 5
+        },
+        {
+          "num": 29,
+          "tema": "Jurisprudencia sobre Honduras",
+          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
+          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 31,
+          "tema": "Medidas provisionales emblemáticas de la Corte IDH",
+          "archivo_md": "cidh/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh.pdf",
+          "doc_key": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 7
+        },
+        {
+          "num": 36,
+          "tema": "Jurisprudência sobre  o  Brasil",
+          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
+          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
+          "citas": 15
+        },
+        {
+          "num": 41,
+          "tema": "Jurisprudencia sobre Costa Rica",
+          "archivo_md": "cidh/cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-41-jurisprudencia-sobre-costa-rica.pdf",
+          "doc_key": "cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 42,
+          "tema": "Derechos humanos de las personas con discapacidad",
+          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
+          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.1",
+        "Artículo 25",
+        "Artículo 1.1"
+      ],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "No se ordenaron reparaciones"
+      ],
+      "palabras_clave": [
+        "Competencia temporal",
+        "Admisibilidad",
+        "Debido proceso internacional"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_433_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_231.md",
+      "doc_key": "seriec_231"
+    },
+    {
+      "id": "ARG_31",
+      "serie": "Serie C (Argentina)",
+      "numero": 31,
+      "tipo_serie": "C",
+      "caso": "Caso Gutiérrez Y Familia Vs. Argentina",
+      "core_name": "Gutiérrez Y Familia",
+      "pais": "Argentina",
+      "anio": 2013,
+      "fecha": "25 de noviembre de 2013",
+      "tipo_fallo": "Ejecución extrajudicial, encubrimiento policial e impunidad.",
+      "hechos": "Hechos:",
+      "resumen": "Hechos:",
+      "decision": "Continuar e impulsar las investigaciones.; Acto público de reconocimiento.; Publicación de la sentencia.",
+      "materias": [
+        "Respecto de Jorge Omar Gutiérrez",
+        "Derecho a la vida",
+        "Respecto de sus familiares",
+        "Integridad personal",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "materia_principal": "Respecto de Jorge Omar Gutiérrez",
+      "nombrado": true,
+      "total_citas": 8,
+      "cant_cuadernillos": 5,
+      "cuadernillos": [
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 23,
+          "tema": "Corrupción y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 25,
+          "tema": "Orden público y uso de la fuerza",
+          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
+          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 30,
+          "tema": "Personas defensoras de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-30-personas-defensoras-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 37,
+          "tema": "Independencia judicial",
+          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
+          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Respecto de Jorge Omar Gutiérrez",
+        "Derecho a la vida",
+        "Respecto de sus familiares",
+        "Integridad personal",
+        "Garantías judiciales",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 4.1",
+        "Artículo 5.1",
+        "Artículo 8.1",
+        "Artículo 25",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Bulacio vs. Argentina. .Velásquez Rodríguez vs. Honduras. .Mapiripán vs. Colombia. .Kawas Fernández vs. Honduras"
+      ],
+      "reparaciones_ordenadas": [
+        "Continuar e impulsar las investigaciones.",
+        "Acto público de reconocimiento.",
+        "Publicación de la sentencia.",
+        "Conservación y señalización de sitios vinculados al caso.",
+        "Capacitación de fuerzas policiales.",
+        "Indemnizaciones a los familiares.",
+        "Medidas de protección de testigos e investigación."
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_271_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_271.md",
+      "doc_key": "seriec_271"
+    },
+    {
+      "id": "ARG_32",
+      "serie": "Serie C (Argentina)",
+      "numero": 32,
+      "tipo_serie": "C",
+      "caso": "Caso Habbal Y Otros Vs. Argentina",
+      "core_name": "Habbal Y Otros",
+      "pais": "Argentina",
+      "anio": 2022,
+      "fecha": "31 de agosto de 2022",
+      "tipo_fallo": "Nacionalidad, migración, apatridia y debido proceso administrativo.",
+      "hechos": "Hechos: El caso se originó a partir de la decisión de las autoridades argentinas de anular la residencia permanente de Raghda Habbal y de sus hijas menores, disponer su expulsión y posteriormente cancelar la ciudadanía argentina obtenida por naturalización. La controversia surgió en el contexto de las investigaciones vinculadas a Monzer Al Kassar, esposo de Habbal, a quien se atribuían diversos delitos.  La Comisión sostuvo que la anulación de la nacionalidad y de la residencia se realizó sin respetar el debido proceso y sin considerar el riesgo de apatridia. Sin embargo, la Corte concluyó finalmente que Argentina no era internacionalmente responsable porque las medidas cuestionadas fueron dejadas sin efecto antes de la sentencia y porque no se acreditó una afectación material concreta de los derechos alegados.",
+      "resumen": "Hechos: El caso se originó a partir de la decisión de las autoridades argentinas de anular la residencia permanente de Raghda Habbal y de sus hijas menores, disponer su expulsión y posteriormente cancelar la ciudadanía argentina obtenida por naturalización. La controversia surgió en el contexto de l",
+      "decision": "Revocación de la resolución migratoria; Cese de las medidas cuestionadas; Reparación por vía interna previa a la sentencia",
+      "materias": [
+        "Nacionalidad",
+        "Libertad de circulación y residencia",
+        "Debido proceso",
+        "Protección judicial",
+        "Derechos de niños y niñas",
+        "Libertad personal",
+        "Migración",
+        "Apatridia"
+      ],
+      "materia_principal": "Nacionalidad",
+      "nombrado": true,
+      "total_citas": 8,
+      "cant_cuadernillos": 4,
+      "cuadernillos": [
+        {
+          "num": 2,
+          "tema": "Personas  en  situación  de migración  o  refugio",
+          "archivo_md": "cidh/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio.pdf",
+          "doc_key": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh",
+          "citas": 5
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Nacionalidad",
+        "Libertad de circulación y residencia",
+        "Debido proceso",
+        "Protección judicial",
+        "Derechos de niños y niñas",
+        "Libertad personal"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [
+        "Niñas Yean y Bosico vs. República Dominicana. .Personas Dominicanas y .Haitianas Expulsadas vs. .República Dominicana. .Vélez Loor vs. Panamá. .Opinión Consultiva OC-21/14 sobre niñez migrante."
+      ],
+      "reparaciones_ordenadas": [
+        "Revocación de la resolución migratoria",
+        "Cese de las medidas cuestionadas",
+        "Reparación por vía interna previa a la sentencia"
+      ],
+      "palabras_clave": [
+        "Nacionalidad",
+        "Migración",
+        "Apatridia"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_463_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_463.md",
+      "doc_key": "seriec_463"
+    },
+    {
+      "id": "ARG_33",
+      "serie": "Serie C (Argentina)",
+      "numero": 33,
+      "tipo_serie": "C",
+      "caso": "Caso Hernández Vs. Argentina",
+      "core_name": "Hernández",
+      "pais": "Argentina",
+      "anio": 2019,
+      "fecha": "22 de noviembre de 2019",
+      "tipo_fallo": "Derechos de las personas privadas de libertad, derecho a la salud, integridad personal y prisión preventiva.",
+      "hechos": "Hechos: Hernández fue detenido el 7 de febrero de 1989 por tentativa de robo agravado y permaneció inicialmente alojado en la Comisaría de Monte Grande. Desde los primeros meses de detención existieron denuncias sobre hacinamiento, falta de higiene y problemas sanitarios. Su madre alertó reiteradamente a las autoridades acerca del deterioro de su salud y de la necesidad de atención médica especializada.  Recién en agosto de 1990 fue trasladado a una unidad penitenciaria y posteriormente internado en hospitales públicos cuando ya presentaba un cuadro grave de meningitis tuberculosa. El tratamiento llegó tardíamente y las secuelas resultaron irreversibles. Años después promovió una acción civil de daños y perjuicios, que fue rechazada por considerarse prescripta.",
+      "resumen": "Hechos: Hernández fue detenido el 7 de febrero de 1989 por tentativa de robo agravado y permaneció inicialmente alojado en la Comisaría de Monte Grande. Desde los primeros meses de detención existieron denuncias sobre hacinamiento, falta de higiene y problemas sanitarios. Su madre alertó reiteradame",
+      "decision": "Indemnización; Atención médica; Publicación de la sentencia",
+      "materias": [
+        "Derecho a la integridad personal",
+        "Derecho a la salud",
+        "Libertad personal",
+        "Presunción de inocencia",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Integridad personal de su madre"
+      ],
+      "materia_principal": "Derecho a la integridad personal",
+      "nombrado": true,
+      "total_citas": 474,
+      "cant_cuadernillos": 41,
+      "cuadernillos": [
+        {
+          "num": 1,
+          "tema": "Pena de muerte",
+          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
+          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 2,
+          "tema": "Personas  en  situación  de migración  o  refugio",
+          "archivo_md": "cidh/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio.pdf",
+          "doc_key": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 3,
+          "tema": "Personas en situación de desplazamiento",
+          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
+          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 4,
+          "tema": "Derechos humanos de las mujeres",
+          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
+          "citas": 11
+        },
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 11
+        },
+        {
+          "num": 6,
+          "tema": "Desaparición forzada",
+          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
+          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
+          "citas": 19
+        },
+        {
+          "num": 7,
+          "tema": "Control de convencionalidad",
+          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
+          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
+          "citas": 10
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 9,
+          "tema": "Personas privadas de libertad",
+          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
+          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 17
+        },
+        {
+          "num": 11,
+          "tema": "Pueblos indígenas y tribales",
+          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
+          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 10
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 14,
+          "tema": "Igualdad y no Discriminación",
+          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
+          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
+          "citas": 8
+        },
+        {
+          "num": 15,
+          "tema": "Justicia Transicional",
+          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
+          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
+          "citas": 5
+        },
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 17,
+          "tema": "Interacción entre el Derecho Internacional de los Derechos Humanos y el Derecho Internacional Humanitario",
+          "archivo_md": "cidh/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario.pdf",
+          "doc_key": "cuadernillo-17-interaccion-entre-el-derecho-internacional-de-los-derechos-humanos-y-el-derecho-internacional-humanitario-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 18,
+          "tema": "Casos contenciosos sobre El Salvador",
+          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
+          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
+          "citas": 22
+        },
+        {
+          "num": 19,
+          "tema": "Derechos humanos de las personas LGBTI",
+          "archivo_md": "cidh/cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-19-derechos-humanos-de-las-personas-lgbti.pdf",
+          "doc_key": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh",
+          "citas": 62
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 21,
+          "tema": "Derecho a la vida",
+          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
+          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
+          "citas": 35
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 23,
+          "tema": "Corrupción y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 24,
+          "tema": "Jurisprudencia sobre México",
+          "archivo_md": "cidh/cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
+          "doc_key": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh",
+          "citas": 15
+        },
+        {
+          "num": 25,
+          "tema": "Orden público y uso de la fuerza",
+          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
+          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
+          "citas": 12
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 27,
+          "tema": "Jurisprudencia sobre Panamá",
+          "archivo_md": "cidh/cuadernillo-27-jurisprudencia-sobre-panama-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-27-jurisprudencia-sobre-panama.pdf",
+          "doc_key": "cuadernillo-27-jurisprudencia-sobre-panama-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 29,
+          "tema": "Jurisprudencia sobre Honduras",
+          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
+          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
+          "citas": 100
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 6
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 44
+        },
+        {
+          "num": 35,
+          "tema": "Jurisprudencia sobre Nicaragua",
+          "archivo_md": "cidh/cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
+          "doc_key": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 36,
+          "tema": "Jurisprudência sobre  o  Brasil",
+          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
+          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
+          "citas": 35
+        },
+        {
+          "num": 37,
+          "tema": "Independencia judicial",
+          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
+          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 38,
+          "tema": "Jurisprudencia sobre Uruguay",
+          "archivo_md": "cidh/cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-38-jurisprudencia-sobre-uruguay.pdf",
+          "doc_key": "cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 39,
+          "tema": "Jurisprudencia sobre Bolivia",
+          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
+          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 40,
+          "tema": "Jurisprudencia sobre Paraguay",
+          "archivo_md": "cidh/cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-40-jurisprudencia-sobre-paraguay.pdf",
+          "doc_key": "cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 41,
+          "tema": "Jurisprudencia sobre Costa Rica",
+          "archivo_md": "cidh/cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-41-jurisprudencia-sobre-costa-rica.pdf",
+          "doc_key": "cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 42,
+          "tema": "Derechos humanos de las personas con discapacidad",
+          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
+          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 43,
+          "tema": "Ambiente y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a la integridad personal",
+        "Derecho a la salud",
+        "Libertad personal",
+        "Presunción de inocencia",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Integridad personal de su madre"
+      ],
+      "articulos_cadh": [
+        "Artículo 5.1",
+        "Artículo 5.2",
+        "Artículo 7.1",
+        "Artículo 7.3",
+        "Artículo 8.2",
+        "Artículo 25.1",
+        "Artículo 26 (derecho a la salud)",
+        "En relación con los artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Indemnización",
+        "Atención médica",
+        "Publicación de la sentencia"
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_395_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_395.md",
+      "doc_key": "seriec_395"
+    },
+    {
+      "id": "ARG_34",
+      "serie": "Serie C (Argentina)",
+      "numero": 34,
+      "tipo_serie": "C",
+      "caso": "Caso López y otros Vs. Argentina",
+      "core_name": "López y otros",
+      "pais": "Argentina",
+      "anio": 2019,
+      "fecha": "25 de noviembre de 2019",
+      "tipo_fallo": "Derechos de las personas privadas de libertad, acercamiento familiar y finalidad resocializadora de la pena.",
+      "hechos": "Hechos: Los cuatro internos cumplían condenas impuestas por tribunales de Neuquén. Debido a que la provincia no contaba con establecimientos penitenciarios considerados adecuados para determinados regímenes de ejecución, fueron trasladados a cárceles federales ubicadas en Rawson, Chaco y otros puntos alejados de su lugar de residencia habitual.  A lo largo de varios años promovieron hábeas corpus, pedidos administrativos y recursos judiciales solicitando acercamiento familiar. Aunque ocasionalmente obtuvieron visitas extraordinarias o traslados temporales, la situación estructural se mantuvo durante extensos períodos. La lejanía dificultó gravemente las visitas familiares y el contacto con abogados defensores y jueces de ejecución penal.",
+      "resumen": "Hechos: Los cuatro internos cumplían condenas impuestas por tribunales de Neuquén. Debido a que la provincia no contaba con establecimientos penitenciarios considerados adecuados para determinados regímenes de ejecución, fueron trasladados a cárceles federales ubicadas en Rawson, Chaco y otros punto",
+      "decision": "Publicación de la sentencia.; Adecuación de políticas penitenciarias.; Fortalecimiento de mecanismos de acercamiento familiar.",
+      "materias": [
+        "Integridad personal",
+        "Protección de la familia",
+        "Vida familiar",
+        "Finalidad resocializadora de la pena",
+        "Derecho a no sufrir afectaciones derivadas de la pena impuesta a terceros",
+        "Acercamiento familiar",
+        "Ejecución penal",
+        "Resocialización"
+      ],
+      "materia_principal": "Integridad personal",
+      "nombrado": true,
+      "total_citas": 416,
+      "cant_cuadernillos": 40,
+      "cuadernillos": [
+        {
+          "num": 1,
+          "tema": "Pena de muerte",
+          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
+          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
+          "citas": 7
+        },
+        {
+          "num": 2,
+          "tema": "Personas  en  situación  de migración  o  refugio",
+          "archivo_md": "cidh/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-02-personas-en-situacion-de-migracion-o-refugio.pdf",
+          "doc_key": "cuadernillo-02-personas-en-situacion-de-migracion-o-refugio-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 3,
+          "tema": "Personas en situación de desplazamiento",
+          "archivo_md": "cidh/cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-03-personas-en-situacion-de-desplazamiento.pdf",
+          "doc_key": "cuadernillo-03-personas-en-situacion-de-desplazamiento-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 4,
+          "tema": "Derechos humanos de las mujeres",
+          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
+          "citas": 19
+        },
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 12
+        },
+        {
+          "num": 6,
+          "tema": "Desaparición forzada",
+          "archivo_md": "cidh/cuadernillo-06-desaparicion-forzada-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-06-desaparicion-forzada.pdf",
+          "doc_key": "cuadernillo-06-desaparicion-forzada-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 7,
+          "tema": "Control de convencionalidad",
+          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
+          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 8
+        },
+        {
+          "num": 9,
+          "tema": "Personas privadas de libertad",
+          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
+          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 20
+        },
+        {
+          "num": 11,
+          "tema": "Pueblos indígenas y tribales",
+          "archivo_md": "cidh/cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-11-pueblos-indigenas-y-tribales.pdf",
+          "doc_key": "cuadernillo-11-pueblos-indigenas-y-tribales-corte-idh",
+          "citas": 6
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 28
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 14,
+          "tema": "Igualdad y no Discriminación",
+          "archivo_md": "cidh/cuadernillo-14-igualdad-y-no-discriminacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-14-igualdad-y-no-discriminacion.pdf",
+          "doc_key": "cuadernillo-14-igualdad-y-no-discriminacion-corte-idh",
+          "citas": 11
+        },
+        {
+          "num": 15,
+          "tema": "Justicia Transicional",
+          "archivo_md": "cidh/cuadernillo-15-justicia-transicional-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-15-justicia-transicional.pdf",
+          "doc_key": "cuadernillo-15-justicia-transicional-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 17
+        },
+        {
+          "num": 18,
+          "tema": "Casos contenciosos sobre El Salvador",
+          "archivo_md": "cidh/cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-18-casos-contenciosos-sobre-el-salvador.pdf",
+          "doc_key": "cuadernillo-18-casos-contenciosos-sobre-el-salvador-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 19,
+          "tema": "Derechos humanos de las personas LGBTI",
+          "archivo_md": "cidh/cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-19-derechos-humanos-de-las-personas-lgbti.pdf",
+          "doc_key": "cuadernillo-19-derechos-humanos-de-las-personas-lgbti-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 38
+        },
+        {
+          "num": 21,
+          "tema": "Derecho a la vida",
+          "archivo_md": "cidh/cuadernillo-21-derecho-a-la-vida-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-21-derecho-a-la-vida.pdf",
+          "doc_key": "cuadernillo-21-derecho-a-la-vida-corte-idh",
+          "citas": 13
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 6
+        },
+        {
+          "num": 23,
+          "tema": "Corrupción y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
+          "citas": 35
+        },
+        {
+          "num": 25,
+          "tema": "Orden público y uso de la fuerza",
+          "archivo_md": "cidh/cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-25-orden-publico-y-uso-de-la-fuerza.pdf",
+          "doc_key": "cuadernillo-25-orden-publico-y-uso-de-la-fuerza-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 27,
+          "tema": "Jurisprudencia sobre Panamá",
+          "archivo_md": "cidh/cuadernillo-27-jurisprudencia-sobre-panama-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-27-jurisprudencia-sobre-panama.pdf",
+          "doc_key": "cuadernillo-27-jurisprudencia-sobre-panama-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 8
+        },
+        {
+          "num": 29,
+          "tema": "Jurisprudencia sobre Honduras",
+          "archivo_md": "cidh/cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-29-jurisprudencia-sobre-honduras.pdf",
+          "doc_key": "cuadernillo-29-jurisprudencia-sobre-honduras-corte-idh",
+          "citas": 91
+        },
+        {
+          "num": 30,
+          "tema": "Personas defensoras de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-30-personas-defensoras-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-30-personas-defensoras-de-derechos-humanos-corte-idh",
+          "citas": 14
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 27
+        },
+        {
+          "num": 35,
+          "tema": "Jurisprudencia sobre Nicaragua",
+          "archivo_md": "cidh/cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
+          "doc_key": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 36,
+          "tema": "Jurisprudência sobre  o  Brasil",
+          "archivo_md": "cidh/cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-36-jurisprudencia-sobre-o-brasil.pdf",
+          "doc_key": "cuadernillo-36-jurisprudencia-sobre-o-brasil-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 37,
+          "tema": "Independencia judicial",
+          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
+          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
+          "citas": 5
+        },
+        {
+          "num": 38,
+          "tema": "Jurisprudencia sobre Uruguay",
+          "archivo_md": "cidh/cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-38-jurisprudencia-sobre-uruguay.pdf",
+          "doc_key": "cuadernillo-38-jurisprudencia-sobre-uruguay-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 39,
+          "tema": "Jurisprudencia sobre Bolivia",
+          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
+          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 40,
+          "tema": "Jurisprudencia sobre Paraguay",
+          "archivo_md": "cidh/cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-40-jurisprudencia-sobre-paraguay.pdf",
+          "doc_key": "cuadernillo-40-jurisprudencia-sobre-paraguay-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 41,
+          "tema": "Jurisprudencia sobre Costa Rica",
+          "archivo_md": "cidh/cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-41-jurisprudencia-sobre-costa-rica.pdf",
+          "doc_key": "cuadernillo-41-jurisprudencia-sobre-costa-rica-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 42,
+          "tema": "Derechos humanos de las personas con discapacidad",
+          "archivo_md": "cidh/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad.pdf",
+          "doc_key": "cuadernillo-42-derechos-humanos-de-las-personas-con-discapacidad-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 43,
+          "tema": "Ambiente y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-43-ambiente-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-43-ambiente-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-43-ambiente-y-derechos-humanos-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Integridad personal",
+        "Protección de la familia",
+        "Vida familiar",
+        "Finalidad resocializadora de la pena",
+        "Derecho a no sufrir afectaciones derivadas de la pena impuesta a terceros"
+      ],
+      "articulos_cadh": [
+        "Artículo 5.1",
+        "Artículo 5.6",
+        "Artículo 11.2",
+        "Artículo 17.1",
+        "Artículo 25.1",
+        "En relación con los artículos 1.1 y 2"
+      ],
+      "precedentes_citados": [
+        "Instituto de Reeducación del Menor vs. Paraguay. .Loayza Tamayo vs. Perú. .Jurisprudencia interamericana sobre personas privadas de libertad."
+      ],
+      "reparaciones_ordenadas": [
+        "Publicación de la sentencia.",
+        "Adecuación de políticas penitenciarias.",
+        "Fortalecimiento de mecanismos de acercamiento familiar.",
+        "Indemnizaciones por daño material e inmaterial."
+      ],
+      "palabras_clave": [
+        "Acercamiento familiar",
+        "Ejecución penal",
+        "Resocialización",
+        "Derechos penitenciarios"
+      ],
+      "nota_jurisprudencial": "Es el principal caso argentino de la Corte IDH sobre acercamiento familiar en contexto penitenciario. Consolidó la idea de que el mantenimiento de vínculos familiares forma parte de la finalidad resocializadora de la pena y constituye un elemento esencial para una ejecución penal compatible con los derechos humanos.",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_396_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_396.md",
+      "doc_key": "seriec_396"
+    },
+    {
+      "id": "ARG_35",
+      "serie": "Serie C (Argentina)",
+      "numero": 35,
+      "tipo_serie": "C",
+      "caso": "Caso Maqueda Vs. Argentina",
+      "core_name": "Maqueda",
+      "pais": "Argentina",
+      "anio": 1995,
+      "fecha": "Resolución de 17 de enero 1995",
+      "tipo_fallo": "Solución amistosa, desistimiento y sobreseimiento ante la Corte IDH",
+      "hechos": "Hechos: Maqueda fue condenado por hechos relacionados con el ataque al cuartel de La Tablada de enero de 1989. Los peticionarios sostenían que el procedimiento previsto por la Ley 23.077 no garantizaba adecuadamente el derecho al recurso y otras garantías judiciales.  Mientras el caso se encontraba ante la Corte IDH, las partes llegaron a un acuerdo. El gobierno dictó el Decreto 1680/94 que redujo la condena y permitió la libertad condicional inmediata de Maqueda. Una vez concretada la liberación, la Comisión solicitó formalmente desistir de la acción",
+      "resumen": "Hechos: Maqueda fue condenado por hechos relacionados con el ataque al cuartel de La Tablada de enero de 1989. Los peticionarios sostenían que el procedimiento previsto por la Ley 23.077 no garantizaba adecuadamente el derecho al recurso y otras garantías judiciales.  Mientras el caso se encontraba ",
+      "decision": "Reducción de pena; Libertad condicional; Archivo del caso",
+      "materias": [
+        "Juez imparcial",
+        "Presunción de inocencia",
+        "Derecho al recurso",
+        "Garantías judiciales"
+      ],
+      "materia_principal": "Juez imparcial",
+      "nombrado": false,
+      "total_citas": 0,
+      "cant_cuadernillos": 0,
+      "cuadernillos": [],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Juez imparcial",
+        "Presunción de inocencia",
+        "Derecho al recurso",
+        "Garantías judiciales"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.1",
+        "Artículo 8.2",
+        "Artículo 8.2.h",
+        "Artículo 25",
+        "Artículo 2",
+        "Artículo 1.2"
+      ],
+      "precedentes_citados": [],
+      "reparaciones_ordenadas": [
+        "Reducción de pena",
+        "Libertad condicional",
+        "Archivo del caso",
+        "Renuncia a indemnizaciones futuras"
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_18_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_018.md",
+      "doc_key": "seriec_018"
+    },
+    {
+      "id": "ARG_36",
+      "serie": "Serie C (Argentina)",
+      "numero": 36,
+      "tipo_serie": "C",
+      "caso": "Caso María Y Otros Vs. Argentina",
+      "core_name": "María Y Otros",
+      "pais": "Argentina",
+      "anio": 2023,
+      "fecha": "22 de agosto de 2023",
+      "tipo_fallo": "Derecho a la identidad, adopción irregular, derechos de la niñez, maternidad adolescente y violencia institucional por razones de género",
+      "hechos": "Hechos: El caso involucra a María, una niña de 13 años que quedó embarazada y fue atendida en una maternidad pública. Durante el embarazo y después del nacimiento de su hijo Mariano, diversos organismos estatales impulsaron la entrega del niño en adopción sin garantizar adecuadamente que la voluntad de María fuera libre e informada y sin adoptar medidas para preservar el vínculo materno-filial.  Tras el nacimiento, Mariano fue entregado a una familia guardadora y se inició un complejo proceso judicial que se prolongó durante años. María manifestó reiteradamente que quería recuperar a su hijo, pero sus reclamos fueron ignorados o demorados. La Corte concluyó que el Estado vulneró los derechos de María, de Mariano y de la madre de María al no proteger adecuadamente el derecho a la familia, la identidad, la niñez y el acceso efectivo a la justicia.",
+      "resumen": "Hechos: El caso involucra a María, una niña de 13 años que quedó embarazada y fue atendida en una maternidad pública. Durante el embarazo y después del nacimiento de su hijo Mariano, diversos organismos estatales impulsaron la entrega del niño en adopción sin garantizar adecuadamente que la voluntad",
+      "decision": "Solución definitiva para la situación jurídica de Mariano.; Atención psicológica.; Becas educativas.",
+      "materias": [
+        "Respecto de María",
+        "Integridad personal",
+        "Vida familiar",
+        "Protección de la familia",
+        "Igualdad y no discriminación",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derecho a vivir libre de violencia"
+      ],
+      "materia_principal": "Respecto de María",
+      "nombrado": true,
+      "total_citas": 20,
+      "cant_cuadernillos": 6,
+      "cuadernillos": [
+        {
+          "num": 4,
+          "tema": "Derechos humanos de las mujeres",
+          "archivo_md": "cidh/cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-04-derechos-humanos-de-las-mujeres.pdf",
+          "doc_key": "cuadernillo-04-derechos-humanos-de-las-mujeres-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 10
+        },
+        {
+          "num": 10,
+          "tema": "Integridad Personal",
+          "archivo_md": "cidh/cuadernillo-10-integridad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-10-integridad-personal.pdf",
+          "doc_key": "cuadernillo-10-integridad-personal-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 3
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Respecto de María",
+        "Integridad personal",
+        "Vida familiar",
+        "Protección de la familia",
+        "Igualdad y no discriminación",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derecho a vivir libre de violencia",
+        "Respecto de Mariano",
+        "Derechos de la niñez",
+        "Derecho a la identidad",
+        "Protección de la familia",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Respecto de la madre de María",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Protección de la familia",
+        "Vida familiar"
+      ],
+      "articulos_cadh": [
+        "Convención Americana",
+        "Artículo 5",
+        "Artículo 8.1",
+        "Artículo 11.2",
+        "Artículo 17",
+        "Artículo 19",
+        "Artículo 24",
+        "Artículo 25.1",
+        "En relación con el artículo 1.1",
+        "Convención de Belém do Pará",
+        "Artículo 7"
+      ],
+      "precedentes_citados": [
+        "Fornerón e hija vs. Argentina. .Atala Riffo vs. Chile. .Gelman vs. Uruguay. .Jurisprudencia sobre interés superior del niño y derecho a la identidad."
+      ],
+      "reparaciones_ordenadas": [
+        "Solución definitiva para la situación jurídica de Mariano.",
+        "Atención psicológica.",
+        "Becas educativas.",
+        "Publicación de la sentencia.",
+        "Investigación de los hechos.",
+        "Garantías de no repetición.",
+        "Indemnizaciones."
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "fallos/serie_c/seriec_494.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_494.md",
+      "doc_key": "seriec_494"
+    },
+    {
+      "id": "ARG_37",
+      "serie": "Serie C (Argentina)",
+      "numero": 37,
+      "tipo_serie": "C",
+      "caso": "Caso Mémoli Vs. Argentina",
+      "core_name": "Mémoli",
+      "pais": "Argentina",
+      "anio": 2013,
+      "fecha": "22 de agosto de 2013",
+      "tipo_fallo": "Libertad de expresión, protección del honor, plazo razonable y procesos civiles prolongados.",
+      "hechos": "Hechos: Los Mémoli realizaron publicaciones y declaraciones cuestionando la actuación de una asociación mutual vinculada a la administración de un cementerio. Como respuesta fueron denunciados penalmente por injurias y posteriormente condenados.  Además se inició una demanda civil por daños y perjuicios que permaneció abierta durante más de quince años. Durante gran parte de ese período los afectados estuvieron sometidos a una medida cautelar que les impedía disponer libremente de sus bienes.  La Corte analizó tanto la condena penal como los efectos de la prolongada duración de los procesos judiciales.",
+      "resumen": "Hechos: Los Mémoli realizaron publicaciones y declaraciones cuestionando la actuación de una asociación mutual vinculada a la administración de un cementerio. Como respuesta fueron denunciados penalmente por injurias y posteriormente condenados.  Además se inició una demanda civil por daños y perjui",
+      "decision": "Levantar restricciones patrimoniales pendientes.; Resolver definitivamente el proceso civil.; Publicación de la sentencia.",
+      "materias": [
+        "Garantías judiciales",
+        "Derecho al plazo razonable",
+        "Derecho de propiedad privada",
+        "Libertad de expresión",
+        "Honor",
+        "Plazo razonable",
+        "Propiedad privada"
+      ],
+      "materia_principal": "Garantías judiciales",
+      "nombrado": true,
+      "total_citas": 18,
+      "cant_cuadernillos": 4,
+      "cuadernillos": [
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 16,
+          "tema": "Libertad de Pensamiento y de Expresión",
+          "archivo_md": "cidh/cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-16-libertad-de-pensamiento-y-de-expresion.pdf",
+          "doc_key": "cuadernillo-16-libertad-de-pensamiento-y-de-expresion-corte-idh",
+          "citas": 11
+        },
+        {
+          "num": 23,
+          "tema": "Corrupción y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 3
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Garantías judiciales",
+        "Derecho al plazo razonable",
+        "Derecho de propiedad privada"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.1",
+        "Artículo 21",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Kimel vs. Argentina. Herrera Ulloa vs. Costa Rica. .Jurisprudencia sobre libertad de expresión y honor."
+      ],
+      "reparaciones_ordenadas": [
+        "Levantar restricciones patrimoniales pendientes.",
+        "Resolver definitivamente el proceso civil.",
+        "Publicación de la sentencia.",
+        "Indemnizaciones.",
+        "Costas y gastos."
+      ],
+      "palabras_clave": [
+        "Libertad de expresión",
+        "Honor",
+        "Plazo razonable",
+        "Propiedad privada"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_265_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_265.md",
+      "doc_key": "seriec_265"
+    },
+    {
+      "id": "ARG_38",
+      "serie": "Serie C (Argentina)",
+      "numero": 38,
+      "tipo_serie": "C",
+      "caso": "Caso Mendoza Y Otros Vs. Argentina",
+      "core_name": "Mendoza Y Otros",
+      "pais": "Argentina",
+      "anio": 2013,
+      "fecha": "14 de mayo de 2013",
+      "tipo_fallo": "Justicia penal juvenil, prisión perpetua para menores de edad, tortura y condiciones de detención.",
+      "hechos": "Hechos: Los cinco jóvenes fueron condenados por delitos graves cometidos durante la adolescencia. Las condenas consistieron en penas perpetuas o equivalentes, aplicadas bajo el régimen previsto en la Ley 22.278.  Durante su encarcelamiento varios sufrieron condiciones de detención incompatibles con estándares internacionales. Lucas Matías Mendoza perdió gran parte de la visión sin recibir tratamiento adecuado; él y Claudio David Núñez denunciaron torturas; y Ricardo David Videla Fernández murió mientras permanecía privado de libertad.  Además, la Corte observó limitaciones para impugnar eficazmente las condenas y cuestionó aspectos estructurales del régimen penal juvenil argentino.",
+      "resumen": "Hechos: Los cinco jóvenes fueron condenados por delitos graves cometidos durante la adolescencia. Las condenas consistieron en penas perpetuas o equivalentes, aplicadas bajo el régimen previsto en la Ley 22.278.  Durante su encarcelamiento varios sufrieron condiciones de detención incompatibles con ",
+      "decision": "Revisar las condenas.; Adecuar el régimen penal juvenil.; Garantizar recursos efectivos.",
+      "materias": [
+        "Integridad personal",
+        "Libertad personal",
+        "Derechos del niño",
+        "Derecho a recurrir la sentencia",
+        "Derecho de defensa",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derecho a la vida (respecto de Videla Fernández)"
+      ],
+      "materia_principal": "Integridad personal",
+      "nombrado": true,
+      "total_citas": 87,
+      "cant_cuadernillos": 16,
+      "cuadernillos": [
+        {
+          "num": 1,
+          "tema": "Pena de muerte",
+          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
+          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 5,
+          "tema": "Derechos de los niños, niñas y adolescentes",
+          "archivo_md": "cidh/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes.pdf",
+          "doc_key": "cuadernillo-05-derechos-de-los-ninos-ninas-y-adolescentes-corte-idh",
+          "citas": 9
+        },
+        {
+          "num": 7,
+          "tema": "Control de convencionalidad",
+          "archivo_md": "cidh/cuadernillo-07-control-de-convencionalidad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-07-control-de-convencionalidad.pdf",
+          "doc_key": "cuadernillo-07-control-de-convencionalidad-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 9,
+          "tema": "Personas privadas de libertad",
+          "archivo_md": "cidh/cuadernillo-09-personas-privadas-de-libertad-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-09-personas-privadas-de-libertad.pdf",
+          "doc_key": "cuadernillo-09-personas-privadas-de-libertad-corte-idh",
+          "citas": 6
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 20,
+          "tema": "Derechos Políticos",
+          "archivo_md": "cidh/cuadernillo-20-derechos-politicos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-20-derechos-politicos.pdf",
+          "doc_key": "cuadernillo-20-derechos-politicos-corte-idh",
+          "citas": 21
+        },
+        {
+          "num": 22,
+          "tema": "Derechos Económicos, Sociales, Culturales y Ambientales",
+          "archivo_md": "cidh/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales.pdf",
+          "doc_key": "cuadernillo-22-derechos-economicos-sociales-culturales-y-ambientales-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 23,
+          "tema": "Corrupción y Derechos Humanos",
+          "archivo_md": "cidh/cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-23-corrupcion-y-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-23-corrupcion-y-derechos-humanos-corte-idh",
+          "citas": 13
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 28,
+          "tema": "Derecho a la salud",
+          "archivo_md": "cidh/cuadernillo-28-derecho-a-la-salud-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-28-derecho-a-la-salud.pdf",
+          "doc_key": "cuadernillo-28-derecho-a-la-salud-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 31,
+          "tema": "Medidas provisionales emblemáticas de la Corte IDH",
+          "archivo_md": "cidh/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh.pdf",
+          "doc_key": "cuadernillo-31-medidas-provisionales-emblematicas-de-la-corte-idh-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 4
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 9
+        },
+        {
+          "num": 39,
+          "tema": "Jurisprudencia sobre Bolivia",
+          "archivo_md": "cidh/cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-39-jurisprudencia-sobre-bolivia.pdf",
+          "doc_key": "cuadernillo-39-jurisprudencia-sobre-bolivia-corte-idh",
+          "citas": 3
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Integridad personal",
+        "Libertad personal",
+        "Derechos del niño",
+        "Derecho a recurrir la sentencia",
+        "Derecho de defensa",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derecho a la vida (respecto de Videla Fernández)"
+      ],
+      "articulos_cadh": [
+        "Convención Americana",
+        "Artículo 4.1",
+        "Artículo 5.1",
+        "Artículo 5.2",
+        "Artículo 5.6",
+        "Artículo 7.3",
+        "Artículo 8.1",
+        "Artículo 8.2.d",
+        "Artículo 8.2.e",
+        "Artículo 8.2.h",
+        "Artículo 19",
+        "Artículo 25",
+        "Artículo 2",
+        "Artículo 1.1",
+        "Convención Interamericana contra la Tortura",
+        "Artículos 1",
+        "Artículos 6",
+        "Artículos 8"
+      ],
+      "precedentes_citados": [
+        "Instituto de Reeducación del Menor vs. Paraguay. .Bulacio vs. Argentina. .Opinión Consultiva sobre Derechos del Niño."
+      ],
+      "reparaciones_ordenadas": [
+        "Revisar las condenas.",
+        "Adecuar el régimen penal juvenil.",
+        "Garantizar recursos efectivos.",
+        "Atención médica y psicológica.",
+        "Investigación de torturas.",
+        "Investigación de la muerte de Videla Fernández.",
+        "Publicación de la sentencia.",
+        "Programas de capacitación.",
+        "Indemnizaciones."
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_260_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_260.md",
+      "doc_key": "seriec_260"
+    },
+    {
+      "id": "ARG_39",
+      "serie": "Serie C (Argentina)",
+      "numero": 39,
+      "tipo_serie": "C",
+      "caso": "Caso Mohamed Vs. Argentina",
+      "core_name": "Mohamed",
+      "pais": "Argentina",
+      "anio": 2012,
+      "fecha": "23 de noviembre de 2012",
+      "tipo_fallo": "Debido proceso penal, doble conforme y derecho a recurrir una condena penal.",
+      "hechos": "Hechos:  El caso se originó a partir de la condena penal de Oscar Alberto Mohamed, conductor de transporte público involucrado en un accidente de tránsito ocurrido en 1992 en el que falleció una peatona. Inicialmente fue absuelto por un juzgado correccional, pero posteriormente la Cámara de Apelaciones revocó esa absolución y lo condenó por homicidio culposo.  El problema central no fue la culpabilidad o inocencia de Mohamed, sino que la condena fue impuesta por primera vez en segunda instancia y el sistema procesal argentino no le brindó un recurso amplio que permitiera revisar integralmente esa sentencia condenatoria.  La Corte concluyó que Argentina violó el derecho a recurrir el fallo porque el recurso extraordinario federal y el recurso de queja no permitían una revisión suficiente de hechos, prueba y derecho",
+      "resumen": "Hechos:  El caso se originó a partir de la condena penal de Oscar Alberto Mohamed, conductor de transporte público involucrado en un accidente de tránsito ocurrido en 1992 en el que falleció una peatona. Inicialmente fue absuelto por un juzgado correccional, pero posteriormente la Cámara de Apelacio",
+      "decision": "Garantizar a Mohamed un recurso que permita revisar la condena.; Suspender los efectos jurídicos de la condena mientras se realiza esa revisión.; Publicar la sentencia.",
+      "materias": [
+        "Derecho a recurrir del fallo",
+        "Garantías judiciales",
+        "Debido proceso penal",
+        "Doble conforme",
+        "Recurso penal",
+        "Debido proceso",
+        "Condena en segunda instancia"
+      ],
+      "materia_principal": "Derecho a recurrir del fallo",
+      "nombrado": true,
+      "total_citas": 6,
+      "cant_cuadernillos": 4,
+      "cuadernillos": [
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 13,
+          "tema": "Protección Judicial",
+          "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
+          "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 32,
+          "tema": "Medidas de Reparación",
+          "archivo_md": "cidh/cuadernillo-32-medidas-de-reparacion-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-32-medidas-de-reparacion.pdf",
+          "doc_key": "cuadernillo-32-medidas-de-reparacion-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a recurrir del fallo",
+        "Garantías judiciales",
+        "Debido proceso penal"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.2.h (derecho a recurrir del fallo)",
+        "Artículo 1.1",
+        "Artículo 2"
+      ],
+      "precedentes_citados": [
+        "Herrera Ulloa vs. Costa Rica. .Barreto Leiva vs. Venezuela. .Jurisprudencia del Comité de Derechos Humanos de Naciones Unidas sobre el artículo 14.5 del PIDCP."
+      ],
+      "reparaciones_ordenadas": [
+        "Garantizar a Mohamed un recurso que permita revisar la condena.",
+        "Suspender los efectos jurídicos de la condena mientras se realiza esa revisión.",
+        "Publicar la sentencia.",
+        "USD 50.000 por daño material e inmaterial.",
+        "USD 3.000 por costas y gastos."
+      ],
+      "palabras_clave": [
+        "Doble conforme",
+        "Recurso penal",
+        "Debido proceso",
+        "Condena en segunda instancia"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_255_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_255.md",
+      "doc_key": "seriec_255"
+    },
+    {
+      "id": "ARG_40",
+      "serie": "Serie C (Argentina)",
+      "numero": 40,
+      "tipo_serie": "C",
+      "caso": "Caso Perrone Y Preckel Vs. Argentina",
+      "core_name": "Perrone Y Preckel",
+      "pais": "Argentina",
+      "anio": 2019,
+      "fecha": "8 de octubre de 2019",
+      "tipo_fallo": "Plazo razonable, acceso a la justicia y reparaciones derivadas de la dictadura militar.",
+      "hechos": "Hechos: Ambas víctimas trabajaban en la Dirección General Impositiva cuando fueron detenidas por las autoridades militares en 1976. Tras recuperar su libertad e incorporarse nuevamente a la administración pública reclamaron el pago de los salarios que dejaron de percibir durante la detención y demás consecuencias laborales derivadas de esos hechos.  Los reclamos transitaron por numerosas instancias administrativas y judiciales. Incluso algunos organismos estatales emitieron dictámenes favorables reconociendo la viabilidad de los reclamos. Sin embargo, finalmente las autoridades rechazaron las solicitudes fundándose en la regla general de que no corresponde el pago de salarios por servicios no prestados.  Los procedimientos se extendieron durante aproximadamente trece años en el caso de Perrone y más de diez años en el caso de Preckel.",
+      "resumen": "Hechos: Ambas víctimas trabajaban en la Dirección General Impositiva cuando fueron detenidas por las autoridades militares en 1976. Tras recuperar su libertad e incorporarse nuevamente a la administración pública reclamaron el pago de los salarios que dejaron de percibir durante la detención y demás",
+      "decision": "Publicación de la sentencia.; USD 15.000 para cada víctima por daño inmaterial.; USD 10.000 por costas y gastos",
+      "materias": [
+        "Garantía del plazo razonable",
+        "lazo razonable",
+        "Reparaciones por dictadura",
+        "Acceso a la justicia"
+      ],
+      "materia_principal": "Garantía del plazo razonable",
+      "nombrado": true,
+      "total_citas": 41,
+      "cant_cuadernillos": 3,
+      "cuadernillos": [
+        {
+          "num": 1,
+          "tema": "Pena de muerte",
+          "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
+          "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
+          "citas": 7
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 34,
+          "tema": "Jurisprudencia sobre Guatemala",
+          "archivo_md": "cidh/cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
+          "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
+          "citas": 33
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Garantía del plazo razonable"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.1 (plazo razonable)",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "García Lucero vs. Chile. .Furlan y familiares vs. Argentina. .Velásquez Rodríguez vs. Honduras."
+      ],
+      "reparaciones_ordenadas": [
+        "Publicación de la sentencia.",
+        "USD 15.000 para cada víctima por daño inmaterial.",
+        "USD 10.000 por costas y gastos"
+      ],
+      "palabras_clave": [
+        "lazo razonable",
+        "Reparaciones por dictadura",
+        "Acceso a la justicia"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_383_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_385.md",
+      "doc_key": "seriec_385"
+    },
+    {
+      "id": "ARG_41",
+      "serie": "Serie C (Argentina)",
+      "numero": 41,
+      "tipo_serie": "C",
+      "caso": "Caso Rico Vs. Argentina",
+      "core_name": "Rico",
+      "pais": "Argentina",
+      "anio": 2019,
+      "fecha": "2 de septiembre 2019",
+      "tipo_fallo": "Destitución de magistrados, juicio político judicial e independencia judicial.",
+      "hechos": "Hechos: En 1999 el Colegio de Abogados de San Isidro presentó una denuncia contra Rico por diversas conductas vinculadas con el ejercicio de sus funciones judiciales. A raíz de esa denuncia intervino un Jurado de Enjuiciamiento previsto por la Constitución de la Provincia de Buenos Aires.  El procedimiento concluyó con la destitución del magistrado por considerar acreditadas conductas vinculadas a incumplimientos funcionales, demoras procesales, conflictos institucionales dentro del tribunal y otras irregularidades. Posteriormente presentó recursos judiciales ante la Suprema Corte bonaerense y la Corte Suprema de la Nación, sin éxito.  Ante el sistema interamericano sostuvo que las decisiones carecían de imparcialidad y que no contó con una revisión judicial efectiva de la destitución.",
+      "resumen": "Hechos: En 1999 el Colegio de Abogados de San Isidro presentó una denuncia contra Rico por diversas conductas vinculadas con el ejercicio de sus funciones judiciales. A raíz de esa denuncia intervino un Jurado de Enjuiciamiento previsto por la Constitución de la Provincia de Buenos Aires.  El proced",
+      "decision": "No se ordenaron reparaciones.; Archivo del expediente.",
+      "materias": [
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derechos políticos",
+        "Principio de legalidad",
+        "Independencia judicial"
+      ],
+      "materia_principal": "Garantías judiciales",
+      "nombrado": true,
+      "total_citas": 5,
+      "cant_cuadernillos": 3,
+      "cuadernillos": [
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 33,
+          "tema": "Excepciones Preliminares",
+          "archivo_md": "cidh/cuadernillo-33-excepciones-preliminares-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-33-excepciones-preliminares.pdf",
+          "doc_key": "cuadernillo-33-excepciones-preliminares-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 37,
+          "tema": "Independencia judicial",
+          "archivo_md": "cidh/cuadernillo-37-independencia-judicial-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-37-independencia-judicial.pdf",
+          "doc_key": "cuadernillo-37-independencia-judicial-corte-idh",
+          "citas": 3
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Garantías judiciales",
+        "Protección judicial",
+        "Derechos políticos",
+        "Principio de legalidad",
+        "Independencia judicial"
+      ],
+      "articulos_cadh": [],
+      "precedentes_citados": [
+        "Tribunal Constitucional vs. Perú. .Apitz Barbera vs. Venezuela. .López Lone vs. Honduras. .Reverón Trujillo vs. Venezuela."
+      ],
+      "reparaciones_ordenadas": [
+        "No se ordenaron reparaciones.",
+        "Archivo del expediente."
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_387_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_383.md",
+      "doc_key": "seriec_383"
+    },
+    {
+      "id": "ARG_42",
+      "serie": "Serie C (Argentina)",
+      "numero": 42,
+      "tipo_serie": "C",
+      "caso": "Romero Feris Vs. Argentina",
+      "core_name": "Romero Feris",
+      "pais": "Argentina",
+      "anio": 2019,
+      "fecha": "15 de octubre 2019",
+      "tipo_fallo": "Prisión preventiva arbitraria, presunción de inocencia y libertad personal en procesos de corrupción pública.",
+      "hechos": "Hechos: El caso se refiere al ex gobernador y ex intendente de Corrientes, Raúl Rolando Romero Feris, quien fue sometido a numerosos procesos penales por delitos vinculados al ejercicio de funciones públicas. En 1999 fue detenido preventivamente y permaneció privado de libertad durante más de tres años.  La Corte no analizó si era culpable o inocente de los delitos investigados. La cuestión central fue determinar si la prisión preventiva había sido aplicada conforme a los estándares de la Convención Americana. El Tribunal concluyó que la medida se prolongó más allá de los límites legales y que los argumentos utilizados para justificar el supuesto riesgo de fuga eran insuficientes y arbitrarios.",
+      "resumen": "Hechos: El caso se refiere al ex gobernador y ex intendente de Corrientes, Raúl Rolando Romero Feris, quien fue sometido a numerosos procesos penales por delitos vinculados al ejercicio de funciones públicas. En 1999 fue detenido preventivamente y permaneció privado de libertad durante más de tres a",
+      "decision": "Indemnización; Publicación; Costas",
+      "materias": [
+        "Libertad personal",
+        "Presunción de inocencia",
+        "Derecho a no sufrir prisión preventiva arbitraria",
+        "Derecho a recurrir la legalidad de la detención"
+      ],
+      "materia_principal": "Libertad personal",
+      "nombrado": true,
+      "total_citas": 8,
+      "cant_cuadernillos": 2,
+      "cuadernillos": [
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 2
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 6
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Libertad personal",
+        "Presunción de inocencia",
+        "Derecho a no sufrir prisión preventiva arbitraria",
+        "Derecho a recurrir la legalidad de la detención"
+      ],
+      "articulos_cadh": [
+        "Artículo 7.1",
+        "Artículo 7.2",
+        "Artículo 7.3",
+        "Artículo 7.5",
+        "Artículo 7.6",
+        "Artículo 8.2",
+        "En relación con el artículo 1.1"
+      ],
+      "precedentes_citados": [
+        "Bayarri vs. Argentina. .Suárez Rosero vs. Ecuador. .Chaparro Álvarez y Lapo Íñiguez vs. Ecuador. .Barreto Leiva vs. Venezuela. .Argüelles y otros vs. Argentina"
+      ],
+      "reparaciones_ordenadas": [
+        "Indemnización",
+        "Publicación",
+        "Costas"
+      ],
+      "palabras_clave": [],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_391_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_391.md",
+      "doc_key": "seriec_391"
+    },
+    {
+      "id": "ARG_44",
+      "serie": "Serie C (Argentina)",
+      "numero": 44,
+      "tipo_serie": "C",
+      "caso": "Caso Torres Millacura Y Otros Vs. Argentina",
+      "core_name": "Torres Millacura Y Otros",
+      "pais": "Argentina",
+      "anio": 2011,
+      "fecha": "26 de agosto de 2011",
+      "tipo_fallo": "Desaparición forzada, violencia policial, tortura e impunidad",
+      "hechos": "Hechos: Torres Millacura era un joven de escasos recursos que vivía con su familia en Comodoro Rivadavia. Según la prueba reunida en el expediente, había sido detenido reiteradamente por la policía provincial utilizando normas de identificación y averiguación de antecedentes.  En septiembre de 2003 fue trasladado al lugar conocido como “Km. 8”, donde fue golpeado, obligado a desnudarse y sometido a un simulacro de fusilamiento. La Corte calificó estos hechos como tortura.  La noche del 2 al 3 de octubre de 2003 fue visto por última vez luego del paso de un móvil policial. Diversos testimonios indicaron que estuvo detenido en dependencias policiales y posteriormente desapareció. A pesar de las múltiples investigaciones realizadas durante años, su paradero continúa sin conocerse",
+      "resumen": "Hechos: Torres Millacura era un joven de escasos recursos que vivía con su familia en Comodoro Rivadavia. Según la prueba reunida en el expediente, había sido detenido reiteradamente por la policía provincial utilizando normas de identificación y averiguación de antecedentes.  En septiembre de 2003 ",
+      "decision": "Continuar la búsqueda de Iván Torres Millacura.; Investigar y sancionar responsables.; Capacitación policial obligatoria.",
+      "materias": [
+        "Personalidad jurídica",
+        "Vida",
+        "Integridad personal",
+        "Libertad personal",
+        "Protección contra la desaparición forzada",
+        "Desaparición forzada",
+        "Violencia policial",
+        "Tortura"
+      ],
+      "materia_principal": "Personalidad jurídica",
+      "nombrado": true,
+      "total_citas": 1,
+      "cant_cuadernillos": 1,
+      "cuadernillos": [
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 1
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Personalidad jurídica",
+        "Vida",
+        "Integridad personal",
+        "Libertad personal",
+        "Protección contra la desaparición forzada"
+      ],
+      "articulos_cadh": [
+        "Artículo 3",
+        "Artículo 4.1",
+        "Artículos 5.1 y 5.2",
+        "Artículos 7.1, 7.2 y 7.3",
+        "Artículos 8.1 y 25.1",
+        "Artículo 1.1",
+        "Artículo 2"
+      ],
+      "precedentes_citados": [
+        "Velásquez Rodríguez vs. Honduras. .Goiburú y otros vs. Paraguay. .Anzualdo Castro vs. Perú. .Radilla Pacheco vs. México. .Gelman vs. Uruguay"
+      ],
+      "reparaciones_ordenadas": [
+        "Continuar la búsqueda de Iván Torres Millacura.",
+        "Investigar y sancionar responsables.",
+        "Capacitación policial obligatoria.",
+        "Indemnizaciones a familiares.",
+        "Costas y gastos.",
+        "Reintegro al Fondo de Asistencia Legal."
+      ],
+      "palabras_clave": [
+        "Desaparición forzada",
+        "Violencia policial",
+        "Tortura",
+        "Impunidad"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_229_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_229.md",
+      "doc_key": "seriec_229"
+    },
+    {
+      "id": "ARG_45",
+      "serie": "Serie C (Argentina)",
+      "numero": 45,
+      "tipo_serie": "C",
+      "caso": "CASO Valle Ambrosio y otro vs. Argentina",
+      "core_name": "Valle Ambrosio y otro",
+      "pais": "Argentina",
+      "anio": 2020,
+      "fecha": "20 de julio de 2020",
+      "tipo_fallo": "Derecho a recurrir la condena penal, doble conforme y adecuación de recursos de casación.",
+      "hechos": "Hechos: El caso se refiere a Julio César Ramón del Valle Ambrosio y Carlos Eduardo Domínguez Linares, condenados por la Cámara Novena del Crimen de Córdoba a tres años y seis meses de prisión por el delito de defraudación por administración fraudulenta. Ambos intentaron impugnar la condena mediante recursos de casación, recursos extraordinarios y recursos de queja, pero ninguno de ellos permitió una revisión real de los hechos, la prueba y los fundamentos de la sentencia condenatoria.  La Corte concluyó que la legislación procesal vigente en Córdoba impedía una revisión amplia de la condena penal y que los recursos fueron rechazados de manera formal sin examinar el fondo de los agravios planteados. En consecuencia, Argentina violó el derecho a recurrir el fallo previsto por el artículo 8.2.h de la Convención Americana.",
+      "resumen": "Hechos: El caso se refiere a Julio César Ramón del Valle Ambrosio y Carlos Eduardo Domínguez Linares, condenados por la Cámara Novena del Crimen de Córdoba a tres años y seis meses de prisión por el delito de defraudación por administración fraudulenta. Ambos intentaron impugnar la condena mediante ",
+      "decision": "Publicación de la sentencia.; Adecuación de la legislación procesal penal de Córdoba.; USD 20.000 para Valle Ambrosio por daño inmaterial.",
+      "materias": [
+        "Derecho a recurrir la sentencia condenatoria",
+        "Garantías judiciales",
+        "Debido proceso penal",
+        "Doble conforme",
+        "Recurso de casación",
+        "Derecho a recurrir"
+      ],
+      "materia_principal": "Derecho a recurrir la sentencia condenatoria",
+      "nombrado": true,
+      "total_citas": 2,
+      "cant_cuadernillos": 1,
+      "cuadernillos": [
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Derecho a recurrir la sentencia condenatoria",
+        "Garantías judiciales",
+        "Debido proceso penal"
+      ],
+      "articulos_cadh": [
+        "Artículo 8.2.h",
+        "Artículo 1.1",
+        "Artículo 2"
+      ],
+      "precedentes_citados": [
+        "Herrera Ulloa vs. Costa Rica. .Mohamed vs. Argentina. .Mendoza y otros vs. Argentina. .Gorigoitía vs. Argentina. .Ruiz Fuentes vs. Guatemala."
+      ],
+      "reparaciones_ordenadas": [
+        "Publicación de la sentencia.",
+        "Adecuación de la legislación procesal penal de Córdoba.",
+        "USD 20.000 para Valle Ambrosio por daño inmaterial.",
+        "USD 20.000 para Domínguez Linares por daño inmaterial."
+      ],
+      "palabras_clave": [
+        "Doble conforme",
+        "Recurso de casación",
+        "Debido proceso penal",
+        "Derecho a recurrir"
+      ],
+      "nota_jurisprudencial": "",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_421_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_408.md",
+      "doc_key": "seriec_408"
+    },
+    {
+      "id": "ARG_46",
+      "serie": "Serie C (Argentina)",
+      "numero": 46,
+      "tipo_serie": "C",
+      "caso": "Caso Zambrano, Rodríguez Y Otros Vs. Argentina",
+      "core_name": "Zambrano, Rodríguez Y Otros",
+      "pais": "Argentina",
+      "anio": 2026,
+      "fecha": "28 de agosto de 2026",
+      "tipo_fallo": "Desaparición forzada, ejecución extrajudicial, impunidad y derecho a la verdad.",
+      "hechos": "Hechos: El caso trata sobre la desaparición forzada y posterior ejecución de José Segundo Zambrano y Pablo Marcelo Rodríguez, ocurrida en marzo de 2000 en Mendoza. La Corte concluyó que agentes de la Policía de Mendoza participaron directamente en los hechos y que, pese al tiempo transcurrido, el Estado no logró esclarecer completamente lo sucedido ni sancionar a los responsables.  Las víctimas permanecieron desaparecidas durante más de tres meses hasta que sus cuerpos fueron hallados semienterrados en Godoy Cruz. Durante más de veinticinco años las investigaciones estuvieron marcadas por irregularidades, inactividad y fracaso institucional. La Corte declaró la responsabilidad internacional de Argentina por la desaparición forzada, la impunidad y la violación de los derechos de sus familiares",
+      "resumen": "Hechos: El caso trata sobre la desaparición forzada y posterior ejecución de José Segundo Zambrano y Pablo Marcelo Rodríguez, ocurrida en marzo de 2000 en Mendoza. La Corte concluyó que agentes de la Policía de Mendoza participaron directamente en los hechos y que, pese al tiempo transcurrido, el Es",
+      "decision": "Continuar e impulsar la investigación penal.; Remover obstáculos que mantengan la impunidad.; Investigar responsabilidades de funcionarios involucrados.",
+      "materias": [
+        "Respecto de José Segundo Zambrano y Pablo Rodríguez",
+        "Derecho al reconocimiento de la personalidad jurídica",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Protección contra la desaparición forzada",
+        "Respecto de sus familiares",
+        "Integridad personal"
+      ],
+      "materia_principal": "Respecto de José Segundo Zambrano y Pablo Rodríguez",
+      "nombrado": false,
+      "total_citas": 0,
+      "cant_cuadernillos": 0,
+      "cuadernillos": [],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Respecto de José Segundo Zambrano y Pablo Rodríguez",
+        "Derecho al reconocimiento de la personalidad jurídica",
+        "Derecho a la vida",
+        "Derecho a la integridad personal",
+        "Derecho a la libertad personal",
+        "Protección contra la desaparición forzada",
+        "Respecto de sus familiares",
+        "Integridad personal",
+        "Derecho a la verdad",
+        "Garantías judiciales",
+        "Protección judicial",
+        "Proyecto de vida"
+      ],
+      "articulos_cadh": [
+        "Co ]nvención Americana",
+        "Artículo 3",
+        "Artículo 4.1",
+        "Artículo 5.1",
+        "Artículo 7.1",
+        "Artículo 8.1",
+        "Artículo 13.1",
+        "Artículo 25.1",
+        "Artículo 1.1",
+        "Convención Interamericana sobre Desaparición Forzada",
+        "Artículo I.a",
+        "Artículo I.b"
+      ],
+      "precedentes_citados": [
+        "Velásquez Rodríguez vs. Honduras. .Goiburú y otros vs. Paraguay. .Anzualdo Castro vs. Perú. .Radilla Pacheco vs. México. .Familia Julien Grisonas vs. Argentina. .Movilla Galarcio vs. Colombia."
+      ],
+      "reparaciones_ordenadas": [
+        "Continuar e impulsar la investigación penal.",
+        "Remover obstáculos que mantengan la impunidad.",
+        "Investigar responsabilidades de funcionarios involucrados.",
+        "Tratamiento médico, psicológico y psiquiátrico para familiares.",
+        "Acto público de reconocimiento de responsabilidad.",
+        "Publicación y difusión de la sentencia.",
+        "Indemnizaciones por daño material.",
+        "Indemnizaciones por daño inmaterial.",
+        "Pago de costas y gastos."
+      ],
+      "palabras_clave": [
+        "Desaparición forzada",
+        "Ejecución extrajudicial",
+        "Impunidad",
+        "Derecho a la verdad"
+      ],
+      "nota_jurisprudencial": "Es uno de los fallos argentinos más importantes en materia de desaparición forzada ocurrida en democracia. La Corte reafirmó el carácter permanente de este crimen, fortaleció los estándares sobre derecho a la verdad y desarrolló nuevamente la noción de afectación al proyecto de vida de los familiares de personas desaparecidas",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_499_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_564.md",
+      "doc_key": "seriec_564"
+    },
+    {
+      "id": "ARG_47",
+      "serie": "Serie C (Argentina)",
+      "numero": 47,
+      "tipo_serie": "C",
+      "caso": "Caso Jenkins Vs. Argentina",
+      "core_name": "Jenkins",
+      "pais": "Argentina",
+      "anio": 2019,
+      "fecha": "26 de noviembre de 2019",
+      "tipo_fallo": "Prisión preventiva arbitraria, plazo razonable, igualdad ante la ley y reparación por detención indebida.",
+      "hechos": "Hechos: El 8 de junio de 1994 Jenkins fue detenido durante una investigación por tráfico de estupefacientes y asociación ilícita. Poco después se dictó su prisión preventiva. Aunque interpuso múltiples recursos para recuperar su libertad, los tribunales rechazaron sistemáticamente sus planteos.  La legislación argentina vigente en ese momento excluía a los imputados por narcotráfico del beneficio de los límites máximos de prisión preventiva. Como consecuencia, Jenkins permaneció detenido durante tres años y cinco meses sin que los jueces analizaran periódicamente si persistían los riesgos procesales que justificaban la medida.  En noviembre de 1997 el fiscal pidió su absolución debido a la insuficiencia de pruebas y fue inmediatamente liberado. Posteriormente inició una acción de daños y perjuicios contra el Estado, proceso que se extendió durante más de ocho años sin obtener una reparación efectiva.",
+      "resumen": "Hechos: El 8 de junio de 1994 Jenkins fue detenido durante una investigación por tráfico de estupefacientes y asociación ilícita. Poco después se dictó su prisión preventiva. Aunque interpuso múltiples recursos para recuperar su libertad, los tribunales rechazaron sistemáticamente sus planteos.  La ",
+      "decision": "Tratamiento psicológico gratuito.; Publicación de la sentencia.; USD 5.000 por daño emergente.",
+      "materias": [
+        "Libertad personal",
+        "Presunción de inocencia",
+        "Igualdad ante la ley",
+        "Garantías judiciales",
+        "Derecho al plazo razonable",
+        "Protección judicial",
+        "Prisión preventiva",
+        "Narcotráfico"
+      ],
+      "materia_principal": "Libertad personal",
+      "nombrado": true,
+      "total_citas": 6,
+      "cant_cuadernillos": 3,
+      "cuadernillos": [
+        {
+          "num": 8,
+          "tema": "Libertad personal",
+          "archivo_md": "cidh/cuadernillo-08-libertad-personal-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-08-libertad-personal.pdf",
+          "doc_key": "cuadernillo-08-libertad-personal-corte-idh",
+          "citas": 3
+        },
+        {
+          "num": 12,
+          "tema": "Debido Proceso",
+          "archivo_md": "cidh/cuadernillo-12-debido-proceso-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-12-debido-proceso.pdf",
+          "doc_key": "cuadernillo-12-debido-proceso-corte-idh",
+          "citas": 1
+        },
+        {
+          "num": 26,
+          "tema": "Restricción y suspensión de derechos humanos",
+          "archivo_md": "cidh/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh.md",
+          "archivo_pdf": "cidh/pdf/cuadernillo-26-restriccion-y-suspension-de-derechos-humanos.pdf",
+          "doc_key": "cuadernillo-26-restriccion-y-suspension-de-derechos-humanos-corte-idh",
+          "citas": 2
+        }
+      ],
+      "paginas": null,
+      "derechos_vulnerados": [
+        "Libertad personal",
+        "Presunción de inocencia",
+        "Igualdad ante la ley",
+        "Garantías judiciales",
+        "Derecho al plazo razonable",
+        "Protección judicial"
+      ],
+      "articulos_cadh": [
+        "Artículo 7.1",
+        "Artículo 7.3",
+        "Artículo 7.5",
+        "Artículo 7.6",
+        "Artículo 8.1",
+        "Artículo 8.2",
+        "Artículo 24",
+        "Artículo 1.1",
+        "Artículo 3"
+      ],
+      "precedentes_citados": [
+        "Bayarri vs. Argentina. .Argüelles y otros vs. Argentina. .Suárez Rosero vs. Ecuador. .Chaparro Álvarez y Lapo Íñiguez vs. Ecuador. .Amrhein y otros vs. Costa Rica."
+      ],
+      "reparaciones_ordenadas": [
+        "Tratamiento psicológico gratuito.",
+        "Publicación de la sentencia.",
+        "USD 5.000 por daño emergente.",
+        "USD 10.000 por lucro cesante.",
+        "USD 20.000 por daño inmaterial.",
+        "USD 10.000 por costas y gastos.",
+        "Reintegro al Fondo de Asistencia Legal de Víctimas."
+      ],
+      "palabras_clave": [
+        "Prisión preventiva",
+        "Libertad personal",
+        "Igualdad ante la ley",
+        "Narcotráfico",
+        "Debido proceso"
+      ],
+      "nota_jurisprudencial": ".Incompatibilidad de exclusiones automáticas para imputados por narcotráfico\n.Aplicación del principio de igualdad a medidas cautelares penale",
+      "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_397_esp.pdf",
+      "fuente_excel": true,
+      "archivo_md": "fallos/serie_c/seriec_397.md",
+      "doc_key": "seriec_397"
     }
   ],
   "stats": {
-    "total_fallos": 626,
-    "total_serie_c": 596,
+    "total_fallos": 628,
+    "total_serie_c": 598,
     "total_serie_a": 30,
     "nombrados_en_cuadernillos": 571,
-    "no_nombrados": 55,
-    "porcentaje_cobertura": 91.2,
+    "no_nombrados": 57,
+    "porcentaje_cobertura": 90.9,
     "total_cuadernillos": 43,
     "distribucion_paises": [
       {
@@ -45277,7 +46883,7 @@ window.PORTAL_DATA = {
       },
       {
         "pais": "Argentina",
-        "total": 47
+        "total": 49
       },
       {
         "pais": "Venezuela",
@@ -45308,11 +46914,11 @@ window.PORTAL_DATA = {
         "total": 18
       },
       {
-        "pais": "Paraguay",
+        "pais": "El Salvador",
         "total": 17
       },
       {
-        "pais": "El Salvador",
+        "pais": "Paraguay",
         "total": 17
       },
       {
@@ -45324,15 +46930,15 @@ window.PORTAL_DATA = {
         "total": 10
       },
       {
+        "pais": "Costa Rica",
+        "total": 7
+      },
+      {
         "pais": "Panamá",
         "total": 7
       },
       {
         "pais": "Trinidad y Tobago",
-        "total": 7
-      },
-      {
-        "pais": "Costa Rica",
         "total": 7
       },
       {
@@ -45358,10 +46964,10 @@ window.PORTAL_DATA = {
     ],
     "distribucion_decadas": {
       "1980s": 10,
-      "1990s": 55,
-      "2000s": 174,
-      "2010s": 58,
-      "2020s": 53
+      "1990s": 56,
+      "2000s": 168,
+      "2010s": 72,
+      "2020s": 72
     },
     "distribucion_materias": [
       {
@@ -45531,60 +47137,29 @@ window.PORTAL_DATA = {
     ],
     "top_citados": [
       {
-        "id": "C_395",
-        "serie": "Serie C No. 395",
-        "numero": 395,
+        "id": "ARG_33",
+        "serie": "Serie C (Argentina)",
+        "numero": 33,
         "tipo_serie": "C",
-        "caso": "CASO HERNÁNDEZ VS. ARGENTINA",
-        "core_name": "HERNÁNDEZ",
+        "caso": "Caso Hernández Vs. Argentina",
+        "core_name": "Hernández",
         "pais": "Argentina",
-        "anio": null,
-        "fecha": "",
-        "tipo_fallo": "Fondo y Reparaciones",
-        "resumen": "sometió a la jurisdicción de la Corte el caso “José Luis Hernández” contra la República de Argentina (en adelante, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la violación a la integridad personal de José Luis Hernández mientras se encontraba privado de libertad debi...",
-        "hechos": "sometió a la jurisdicción de la Corte el caso “José Luis Hernández” contra la República de Argentina (en adelante, “el Estado” o “Argentina”). De acuerdo con lo indicado por la Comisión, el caso se relaciona con la violación a la integridad personal de José Luis Hernández mientras se encontraba privado de libertad debido a que la enfermedad que adquirió mientras estuvo detenido no se trató oportunamente, ni en condiciones de equivalencia a una persona no privada de libertad, lo cual tuvo secuelas neurológicas como la pérdida absoluta de visión en un ojo, incapacidad parcial y permanente de un brazo, y pérdida de memoria; la violación a su lib",
-        "decision": "1. Desestimar la excepción preliminar planteada por el Estado, por resultar extemporánea, de conformidad con los párrafos 15 a 20 de la presente Sentencia. DECLARA: Por 5 votos a favor y uno en contra, que: 2. El Estado es responsable por la violación al derecho a la integridad personal en los artículos 5.1 y 5.2 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo instrumento, en perjuicio del señor José Luis Hernández, en los términos de los párrafos 54 al 61 de la presente Sentencia. Disiente el juez L. Patricio Pazmiño Freire. Por 4 votos a favor y 2 en contra, que: 3. El Estado es responsable por l",
+        "anio": 2019,
+        "fecha": "22 de noviembre de 2019",
+        "tipo_fallo": "Derechos de las personas privadas de libertad, derecho a la salud, integridad personal y prisión preventiva.",
+        "hechos": "Hechos: Hernández fue detenido el 7 de febrero de 1989 por tentativa de robo agravado y permaneció inicialmente alojado en la Comisaría de Monte Grande. Desde los primeros meses de detención existieron denuncias sobre hacinamiento, falta de higiene y problemas sanitarios. Su madre alertó reiteradamente a las autoridades acerca del deterioro de su salud y de la necesidad de atención médica especializada.  Recién en agosto de 1990 fue trasladado a una unidad penitenciaria y posteriormente internado en hospitales públicos cuando ya presentaba un cuadro grave de meningitis tuberculosa. El tratamiento llegó tardíamente y las secuelas resultaron irreversibles. Años después promovió una acción civil de daños y perjuicios, que fue rechazada por considerarse prescripta.",
+        "resumen": "Hechos: Hernández fue detenido el 7 de febrero de 1989 por tentativa de robo agravado y permaneció inicialmente alojado en la Comisaría de Monte Grande. Desde los primeros meses de detención existieron denuncias sobre hacinamiento, falta de higiene y problemas sanitarios. Su madre alertó reiteradame",
+        "decision": "Indemnización; Atención médica; Publicación de la sentencia",
         "materias": [
-          "Control de Convencionalidad",
-          "Corrupción y Derechos Humanos",
-          "Debido Proceso y Justicia",
-          "Derecho Internacional Humanitario",
-          "Derecho a la Vida y Pena de Muerte",
-          "Derechos LGBTI+",
-          "Derechos Políticos",
-          "Derechos de la Niñez",
-          "Derechos de las Mujeres y Género",
-          "Desaparición Forzada",
-          "Desplazamiento Forzado",
-          "Excepciones Preliminares",
-          "Igualdad y No Discriminación",
-          "Independencia Judicial",
-          "Integridad Personal y Tortura",
-          "Jurisprudencia Bolivia",
-          "Jurisprudencia Brasil",
-          "Jurisprudencia Costa Rica",
-          "Jurisprudencia El Salvador",
-          "Jurisprudencia Guatemala",
-          "Jurisprudencia Honduras",
-          "Jurisprudencia México",
-          "Jurisprudencia Nicaragua",
-          "Jurisprudencia Panamá",
-          "Jurisprudencia Paraguay",
-          "Jurisprudencia Uruguay",
-          "Justicia Transicional y Amnistías",
-          "Libertad Personal",
-          "Libertad de Expresión",
-          "Medio Ambiente y Derechos Humanos",
-          "Migración y Refugio",
-          "Orden Público y Uso de la Fuerza",
-          "Personas Privadas de Libertad",
-          "Personas con Discapacidad",
-          "Pueblos Indígenas y Tribales",
-          "Reparaciones y Costas",
-          "Restricción y Suspensión de Derechos",
-          "Salud y DESCA"
+          "Derecho a la integridad personal",
+          "Derecho a la salud",
+          "Libertad personal",
+          "Presunción de inocencia",
+          "Garantías judiciales",
+          "Protección judicial",
+          "Integridad personal de su madre"
         ],
-        "materia_principal": "Control de Convencionalidad",
+        "materia_principal": "Derecho a la integridad personal",
         "nombrado": true,
         "total_citas": 474,
         "cant_cuadernillos": 41,
@@ -45918,64 +47493,64 @@ window.PORTAL_DATA = {
             "citas": 2
           }
         ],
+        "paginas": null,
+        "derechos_vulnerados": [
+          "Derecho a la integridad personal",
+          "Derecho a la salud",
+          "Libertad personal",
+          "Presunción de inocencia",
+          "Garantías judiciales",
+          "Protección judicial",
+          "Integridad personal de su madre"
+        ],
+        "articulos_cadh": [
+          "Artículo 5.1",
+          "Artículo 5.2",
+          "Artículo 7.1",
+          "Artículo 7.3",
+          "Artículo 8.2",
+          "Artículo 25.1",
+          "Artículo 26 (derecho a la salud)",
+          "En relación con los artículos 1.1 y 2"
+        ],
+        "precedentes_citados": [],
+        "reparaciones_ordenadas": [
+          "Indemnización",
+          "Atención médica",
+          "Publicación de la sentencia"
+        ],
+        "palabras_clave": [],
+        "nota_jurisprudencial": "",
+        "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_395_esp.pdf",
+        "fuente_excel": true,
         "archivo_md": "fallos/serie_c/seriec_395.md",
-        "archivo_pdf": "fallos/serie_c/seriec_395.pdf",
         "doc_key": "seriec_395"
       },
       {
-        "id": "C_396",
-        "serie": "Serie C No. 396",
-        "numero": 396,
+        "id": "ARG_34",
+        "serie": "Serie C (Argentina)",
+        "numero": 34,
         "tipo_serie": "C",
-        "caso": "CASO LÓPEZ Y OTROS VS. ARGENTINA",
-        "core_name": "LÓPEZ",
+        "caso": "Caso López y otros Vs. Argentina",
+        "core_name": "López y otros",
         "pais": "Argentina",
-        "anio": null,
-        "fecha": "",
-        "tipo_fallo": "Excepciones Preliminares, Fondo y Reparaciones",
-        "resumen": "La controversia versa sobre la alegada responsabilidad internacional del Estado por los traslados de Rolando Néstor Horacio López, Miguel Ángel González Mendoza, José Heriberto Muñoz Zabala y Hugo Alberto Blanco a centros de detención ubicados a distancias entre 800 y 2000 kilómetros de sus familias, de las autoridades...",
-        "hechos": "La controversia versa sobre la alegada responsabilidad internacional del Estado por los traslados de Rolando Néstor Horacio López, Miguel Ángel González Mendoza, José Heriberto Muñoz Zabala y Hugo Alberto Blanco a centros de detención ubicados a distancias entre 800 y 2000 kilómetros de sus familias, de las autoridades judiciales a cargo de la ejecución de la pena y de sus defensores. La Comisión consideró que el Estado violó el derecho a una pena con fines de resocialización, así como el derecho a la protección de la familia. Además, concluyó que el Estado violó el derecho a un trato digno y a respetar la integridad psíquica y moral de las p",
-        "decision": "1. Desestimar la excepción preliminar interpuesta por el Estado relativa a la incompetencia de la Corte por no agotamiento de los recursos internos, en los términos de los párrafos 20 a 24 de la presente Sentencia. Disiente el juez Eduardo Vio Grossi. Por cuatro votos a favor y uno en contra, 2. Desestimar la excepción preliminar interpuesta por el Estado relativa al incumplimiento del mandato contemplado por el artículo 48.1.b de la Convención Americana, en los términos de los párrafos 28 y 29 de la presente Sentencia. Disiente el juez Eduardo Vio Grossi. DECLARA, Por cuatro votos a favor y uno en contra, 3. El Estado es responsable por la v",
+        "anio": 2019,
+        "fecha": "25 de noviembre de 2019",
+        "tipo_fallo": "Derechos de las personas privadas de libertad, acercamiento familiar y finalidad resocializadora de la pena.",
+        "hechos": "Hechos: Los cuatro internos cumplían condenas impuestas por tribunales de Neuquén. Debido a que la provincia no contaba con establecimientos penitenciarios considerados adecuados para determinados regímenes de ejecución, fueron trasladados a cárceles federales ubicadas en Rawson, Chaco y otros puntos alejados de su lugar de residencia habitual.  A lo largo de varios años promovieron hábeas corpus, pedidos administrativos y recursos judiciales solicitando acercamiento familiar. Aunque ocasionalmente obtuvieron visitas extraordinarias o traslados temporales, la situación estructural se mantuvo durante extensos períodos. La lejanía dificultó gravemente las visitas familiares y el contacto con abogados defensores y jueces de ejecución penal.",
+        "resumen": "Hechos: Los cuatro internos cumplían condenas impuestas por tribunales de Neuquén. Debido a que la provincia no contaba con establecimientos penitenciarios considerados adecuados para determinados regímenes de ejecución, fueron trasladados a cárceles federales ubicadas en Rawson, Chaco y otros punto",
+        "decision": "Publicación de la sentencia.; Adecuación de políticas penitenciarias.; Fortalecimiento de mecanismos de acercamiento familiar.",
         "materias": [
-          "Control de Convencionalidad",
-          "Corrupción y Derechos Humanos",
-          "Debido Proceso y Justicia",
-          "Defensores de Derechos Humanos",
-          "Derecho a la Vida y Pena de Muerte",
-          "Derechos LGBTI+",
-          "Derechos Políticos",
-          "Derechos de la Niñez",
-          "Derechos de las Mujeres y Género",
-          "Desaparición Forzada",
-          "Desplazamiento Forzado",
-          "Excepciones Preliminares",
-          "Igualdad y No Discriminación",
-          "Independencia Judicial",
-          "Integridad Personal y Tortura",
-          "Jurisprudencia Bolivia",
-          "Jurisprudencia Brasil",
-          "Jurisprudencia Costa Rica",
-          "Jurisprudencia El Salvador",
-          "Jurisprudencia Guatemala",
-          "Jurisprudencia Honduras",
-          "Jurisprudencia Nicaragua",
-          "Jurisprudencia Panamá",
-          "Jurisprudencia Paraguay",
-          "Jurisprudencia Uruguay",
-          "Justicia Transicional y Amnistías",
-          "Libertad Personal",
-          "Libertad de Expresión",
-          "Medio Ambiente y Derechos Humanos",
-          "Migración y Refugio",
-          "Orden Público y Uso de la Fuerza",
-          "Personas Privadas de Libertad",
-          "Personas con Discapacidad",
-          "Pueblos Indígenas y Tribales",
-          "Reparaciones y Costas",
-          "Restricción y Suspensión de Derechos",
-          "Salud y DESCA"
+          "Integridad personal",
+          "Protección de la familia",
+          "Vida familiar",
+          "Finalidad resocializadora de la pena",
+          "Derecho a no sufrir afectaciones derivadas de la pena impuesta a terceros",
+          "Acercamiento familiar",
+          "Ejecución penal",
+          "Resocialización"
         ],
-        "materia_principal": "Control de Convencionalidad",
+        "materia_principal": "Integridad personal",
         "nombrado": true,
         "total_citas": 416,
         "cant_cuadernillos": 40,
@@ -46301,8 +47876,41 @@ window.PORTAL_DATA = {
             "citas": 2
           }
         ],
+        "paginas": null,
+        "derechos_vulnerados": [
+          "Integridad personal",
+          "Protección de la familia",
+          "Vida familiar",
+          "Finalidad resocializadora de la pena",
+          "Derecho a no sufrir afectaciones derivadas de la pena impuesta a terceros"
+        ],
+        "articulos_cadh": [
+          "Artículo 5.1",
+          "Artículo 5.6",
+          "Artículo 11.2",
+          "Artículo 17.1",
+          "Artículo 25.1",
+          "En relación con los artículos 1.1 y 2"
+        ],
+        "precedentes_citados": [
+          "Instituto de Reeducación del Menor vs. Paraguay. .Loayza Tamayo vs. Perú. .Jurisprudencia interamericana sobre personas privadas de libertad."
+        ],
+        "reparaciones_ordenadas": [
+          "Publicación de la sentencia.",
+          "Adecuación de políticas penitenciarias.",
+          "Fortalecimiento de mecanismos de acercamiento familiar.",
+          "Indemnizaciones por daño material e inmaterial."
+        ],
+        "palabras_clave": [
+          "Acercamiento familiar",
+          "Ejecución penal",
+          "Resocialización",
+          "Derechos penitenciarios"
+        ],
+        "nota_jurisprudencial": "Es el principal caso argentino de la Corte IDH sobre acercamiento familiar en contexto penitenciario. Consolidó la idea de que el mantenimiento de vínculos familiares forma parte de la finalidad resocializadora de la pena y constituye un elemento esencial para una ejecución penal compatible con los derechos humanos.",
+        "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_396_esp.pdf",
+        "fuente_excel": true,
         "archivo_md": "fallos/serie_c/seriec_396.md",
-        "archivo_pdf": "fallos/serie_c/seriec_396.pdf",
         "doc_key": "seriec_396"
       },
       {
@@ -46583,52 +48191,30 @@ window.PORTAL_DATA = {
         "doc_key": "seriec_436"
       },
       {
-        "id": "C_487",
-        "serie": "Serie C No. 487",
-        "numero": 487,
+        "id": "ARG_10",
+        "serie": "Serie C (Argentina)",
+        "numero": 10,
         "tipo_serie": "C",
-        "caso": "CASO ÁLVAREZ VS. ARGENTINA",
-        "core_name": "ÁLVAREZ",
+        "caso": "Caso Álvarez Vs. Argentina",
+        "core_name": "Álvarez",
         "pais": "Argentina",
-        "anio": null,
-        "fecha": "",
-        "tipo_fallo": "Fondo y Reparaciones",
-        "resumen": "sometió a la jurisdicción de la Corte el caso “Guillermo Antonio Álvarez” contra la República Argentina (en adelante también “Estado”, “Estado argentino” o “Argentina”). De acuerdo con la Comisión, el caso se relaciona con la alegada responsabilidad internacional del Estado argentino por una serie de violaciones que se...",
-        "hechos": "sometió a la jurisdicción de la Corte el caso “Guillermo Antonio Álvarez” contra la República Argentina (en adelante también “Estado”, “Estado argentino” o “Argentina”). De acuerdo con la Comisión, el caso se relaciona con la alegada responsabilidad internacional del Estado argentino por una serie de violaciones que se habrían cometido en el marco del proceso penal seguido contra el señor Guillermo Antonio Álvarez, en virtud del cual le fue impuesta la “pena única de reclusión perpetua, más la accesoria de reclusión por tiempo indeterminado de efectivo cumplimiento”. Sostuvo la Comisión que, tras la revocación del patrocinio a los abogados de",
-        "decision": "1. El Estado es responsable por la violación de los derechos a las garantías judiciales y a la protección judicial reconocidos, respectivamente, en los artículos 8.1, 8.2, 8.2.c, 8.2.d, 8.2.e, 8.2.f y 25.1 de la Convención Americana sobre Derechos Humanos, en relación con las obligaciones de respetar y garantizar los derechos que establece el artículo 1.1 del mismo instrumento internacional, así como en el artículo 8.2.h de la Convención, en relación con las obligaciones de respetar y garantizar los derechos y de adoptar disposiciones de Derecho interno que establecen los artículos 1.1 y 2 del mismo instrumento, en perjuicio del señor Guiller",
+        "anio": 2023,
+        "fecha": "24 de marzo de 2023",
+        "tipo_fallo": "Debido proceso penal, defensa técnica efectiva y derecho al recurso.",
+        "hechos": "Hechos: La Corte IDH declaró responsable a Argentina por múltiples violaciones al debido proceso sufridas por Guillermo Antonio Álvarez durante un proceso penal que culminó con una condena a reclusión perpetua más una accesoria de reclusión por tiempo indeterminado. La Corte concluyó que se vulneraron garantías judiciales esenciales relacionadas con la defensa técnica, el derecho a recurrir la sentencia y la presunción de inocencia.",
+        "resumen": "Hechos: La Corte IDH declaró responsable a Argentina por múltiples violaciones al debido proceso sufridas por Guillermo Antonio Álvarez durante un proceso penal que culminó con una condena a reclusión perpetua más una accesoria de reclusión por tiempo indeterminado. La Corte concluyó que se vulnerar",
+        "decision": "Revisión amplia de la condena mediante el artículo 366 del Código Procesal Penal Federal.; Publicación de la sentencia.; Adecuación normativa para garantizar recursos efectivos.",
         "materias": [
-          "Control de Convencionalidad",
-          "Corrupción y Derechos Humanos",
-          "Debido Proceso y Justicia",
-          "Defensores de Derechos Humanos",
-          "Derecho Internacional Humanitario",
-          "Derecho a la Vida y Pena de Muerte",
-          "Derechos Políticos",
-          "Derechos de la Niñez",
-          "Derechos de las Mujeres y Género",
-          "Desaparición Forzada",
-          "Desplazamiento Forzado",
-          "Excepciones Preliminares",
-          "Independencia Judicial",
-          "Integridad Personal y Tortura",
-          "Jurisprudencia El Salvador",
-          "Jurisprudencia Guatemala",
-          "Jurisprudencia Honduras",
-          "Jurisprudencia México",
-          "Jurisprudencia Nicaragua",
-          "Jurisprudencia Paraguay",
-          "Justicia Transicional y Amnistías",
-          "Libertad Personal",
-          "Libertad de Expresión",
-          "Medidas Provisionales",
-          "Orden Público y Uso de la Fuerza",
-          "Personas Privadas de Libertad",
-          "Pueblos Indígenas y Tribales",
-          "Reparaciones y Costas",
-          "Restricción y Suspensión de Derechos",
-          "Salud y DESCA"
+          "Derecho a la presunción de inocencia",
+          "Derecho a designar defensor de confianza",
+          "Derecho a contar con tiempo y medios adecuados para la defensa",
+          "Derecho de la defensa a examinar testigos",
+          "Derecho a una defensa técnica eficaz",
+          "Derecho a recurrir la sentencia condenatoria",
+          "Protección judicial",
+          "Debido proceso"
         ],
-        "materia_principal": "Control de Convencionalidad",
+        "materia_principal": "Derecho a la presunción de inocencia",
         "nombrado": true,
         "total_citas": 259,
         "cant_cuadernillos": 30,
@@ -46874,8 +48460,53 @@ window.PORTAL_DATA = {
             "citas": 2
           }
         ],
+        "paginas": null,
+        "derechos_vulnerados": [
+          "Derecho a la presunción de inocencia",
+          "Derecho a designar defensor de confianza",
+          "Derecho a contar con tiempo y medios adecuados para la defensa",
+          "Derecho de la defensa a examinar testigos",
+          "Derecho a una defensa técnica eficaz",
+          "Derecho a recurrir la sentencia condenatoria",
+          "Protección judicial"
+        ],
+        "articulos_cadh": [
+          "Artículo 8.1",
+          "Artículo 8.2",
+          "Artículo 8.2.c",
+          "Artículo 8.2.d",
+          "Artículo 8.2.e",
+          "Artículo 8.2.f",
+          "Artículo 8.2.h",
+          "Artículo 25.1",
+          "En relación con los artículos 1.1 y 2"
+        ],
+        "precedentes_citados": [
+          "Herrera Ulloa vs. Costa Rica. .Ruano Torres vs. El Salvador. .Barreto Leiva vs. Venezuela. .Valle Ambrosio vs. Argentina."
+        ],
+        "reparaciones_ordenadas": [
+          "Revisión amplia de la condena mediante el artículo 366 del Código Procesal Penal Federal.",
+          "Publicación de la sentencia.",
+          "Adecuación normativa para garantizar recursos efectivos.",
+          "USD 1.000 por daño material.",
+          "USD 10.000 por daño inmaterial."
+        ],
+        "palabras_clave": [
+          "Debido proceso",
+          "Defensa técnica eficaz",
+          "Presunción de inocencia",
+          "Derecho al recurso",
+          "Defensa pública",
+          "Juicio penal",
+          "Asistencia letrada",
+          "Contrainterrogatorio",
+          "Revisión de condena",
+          "Garantías judiciales"
+        ],
+        "nota_jurisprudencial": "",
+        "archivo_pdf": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_480_esp.pdf",
+        "fuente_excel": true,
         "archivo_md": "fallos/serie_c/seriec_487.md",
-        "archivo_pdf": "fallos/serie_c/seriec_487.pdf",
         "doc_key": "seriec_487"
       },
       {
@@ -48428,7 +50059,7 @@ window.PORTAL_DATA = {
       "archivo_md": "cidh/cuadernillo-01-pena-de-muerte-corte-idh.md",
       "archivo_pdf": "cidh/pdf/cuadernillo-01-pena-de-muerte.pdf",
       "doc_key": "cuadernillo-01-pena-de-muerte-corte-idh",
-      "tamano_md_kb": 160.0,
+      "tamano_md_kb": 160,
       "tamano_pdf_mb": 12.86
     },
     {
@@ -48548,7 +50179,7 @@ window.PORTAL_DATA = {
       "archivo_md": "cidh/cuadernillo-13-proteccion-judicial-corte-idh.md",
       "archivo_pdf": "cidh/pdf/cuadernillo-13-proteccion-judicial.pdf",
       "doc_key": "cuadernillo-13-proteccion-judicial-corte-idh",
-      "tamano_md_kb": 391.0,
+      "tamano_md_kb": 391,
       "tamano_pdf_mb": 1.72
     },
     {
@@ -48658,7 +50289,7 @@ window.PORTAL_DATA = {
       "archivo_md": "cidh/cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh.md",
       "archivo_pdf": "cidh/pdf/cuadernillo-24-jurisprudencia-sobre-mexico.pdf",
       "doc_key": "cuadernillo-24-jurisprudencia-sobre-mexico-corte-idh",
-      "tamano_md_kb": 618.0,
+      "tamano_md_kb": 618,
       "tamano_pdf_mb": 1.96
     },
     {
@@ -48759,7 +50390,7 @@ window.PORTAL_DATA = {
       "archivo_pdf": "cidh/pdf/cuadernillo-34-jurisprudencia-sobre-guatemala.pdf",
       "doc_key": "cuadernillo-34-jurisprudencia-sobre-guatemala-corte-idh",
       "tamano_md_kb": 1932.9,
-      "tamano_pdf_mb": 16.0
+      "tamano_pdf_mb": 16
     },
     {
       "num": 35,
@@ -48768,7 +50399,7 @@ window.PORTAL_DATA = {
       "archivo_md": "cidh/cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh.md",
       "archivo_pdf": "cidh/pdf/cuadernillo-35-jurisprudencia-sobre-nicaragua.pdf",
       "doc_key": "cuadernillo-35-jurisprudencia-sobre-nicaragua-corte-idh",
-      "tamano_md_kb": 405.0,
+      "tamano_md_kb": 405,
       "tamano_pdf_mb": 12.26
     },
     {
